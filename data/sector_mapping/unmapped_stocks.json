@@ -1,0 +1,84 @@
+{
+  "description": "Stocks flagged for manual verification due to missing official sector taxonomy",
+  "count": 6,
+  "unmapped_stocks": [
+    {
+      "symbol": "GODREJIND",
+      "company_name": "Godrej Industries Ltd.",
+      "industry": "Diversified",
+      "primary_sector_id": "UNCLASSIFIED",
+      "primary_sector_name": "Pending Verification",
+      "official_sector_indices": [],
+      "all_assigned_sectors": [
+        "UNCLASSIFIED"
+      ],
+      "mapping_source": "UNVERIFIED_FLAG",
+      "is_verified": false
+    },
+    {
+      "symbol": "KPRMILL",
+      "company_name": "K.P.R. Mill Ltd.",
+      "industry": "Textiles",
+      "primary_sector_id": "UNCLASSIFIED",
+      "primary_sector_name": "Pending Verification",
+      "official_sector_indices": [],
+      "all_assigned_sectors": [
+        "UNCLASSIFIED"
+      ],
+      "mapping_source": "UNVERIFIED_FLAG",
+      "is_verified": false
+    },
+    {
+      "symbol": "PAGEIND",
+      "company_name": "Page Industries Ltd.",
+      "industry": "Textiles",
+      "primary_sector_id": "UNCLASSIFIED",
+      "primary_sector_name": "Pending Verification",
+      "official_sector_indices": [],
+      "all_assigned_sectors": [
+        "UNCLASSIFIED"
+      ],
+      "mapping_source": "UNVERIFIED_FLAG",
+      "is_verified": false
+    },
+    {
+      "symbol": "TRIDENT",
+      "company_name": "Trident Ltd.",
+      "industry": "Textiles",
+      "primary_sector_id": "UNCLASSIFIED",
+      "primary_sector_name": "Pending Verification",
+      "official_sector_indices": [],
+      "all_assigned_sectors": [
+        "UNCLASSIFIED"
+      ],
+      "mapping_source": "UNVERIFIED_FLAG",
+      "is_verified": false
+    },
+    {
+      "symbol": "VTL",
+      "company_name": "Vardhman Textiles Ltd.",
+      "industry": "Textiles",
+      "primary_sector_id": "UNCLASSIFIED",
+      "primary_sector_name": "Pending Verification",
+      "official_sector_indices": [],
+      "all_assigned_sectors": [
+        "UNCLASSIFIED"
+      ],
+      "mapping_source": "UNVERIFIED_FLAG",
+      "is_verified": false
+    },
+    {
+      "symbol": "WELSPUNLIV",
+      "company_name": "Welspun Living Ltd.",
+      "industry": "Textiles",
+      "primary_sector_id": "UNCLASSIFIED",
+      "primary_sector_name": "Pending Verification",
+      "official_sector_indices": [],
+      "all_assigned_sectors": [
+        "UNCLASSIFIED"
+      ],
+      "mapping_source": "UNVERIFIED_FLAG",
+      "is_verified": false
+    }
+  ]
+}

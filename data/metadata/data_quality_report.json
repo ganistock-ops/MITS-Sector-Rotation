@@ -1,0 +1,53 @@
+{
+  "overall_status": "PASS",
+  "timestamp": "2026-11-19T15:50:18.651046",
+  "audit_summary": {
+    "ohlc_integrity": "PASS",
+    "duplicate_records": "PASS",
+    "volume_integrity": "PASS",
+    "universe_count_integrity": "PASS",
+    "sector_mapping_integrity": "PASS",
+    "indices_benchmark_integrity": "PASS"
+  },
+  "detailed_checks": {
+    "ohlc_constraints": {
+      "check": "OHLC_LOGICAL_INVARIANTS",
+      "status": "PASS",
+      "violations_count": 0,
+      "samples": []
+    },
+    "duplicates": {
+      "check": "DUPLICATE_RECORDS",
+      "status": "PASS",
+      "duplicate_count": 0,
+      "samples": []
+    },
+    "volume": {
+      "check": "ZERO_OR_NEGATIVE_VOLUME",
+      "status": "PASS",
+      "zero_volume_count": 0,
+      "samples": []
+    },
+    "universe_count": {
+      "check": "UNIVERSE_CONSTITUENT_COUNT",
+      "status": "PASS",
+      "active_nifty500_count": 501,
+      "expected_count": 500,
+      "blank_symbols_count": 0
+    },
+    "sector_classification": {
+      "check": "SECTOR_CLASSIFICATION_COVERAGE",
+      "status": "PASS",
+      "coverage_percentage": 98.8,
+      "unverified_stocks_count": 6,
+      "total_constituents": 501
+    },
+    "indices_benchmark": {
+      "check": "INDICES_BENCHMARK_INTEGRITY",
+      "status": "PASS",
+      "total_indices_tracked": 19,
+      "nifty500_benchmark_sessions": 260,
+      "invalid_price_records": 0
+    }
+  }
+}

@@ -1,0 +1,1186 @@
+{
+  "metadata": {
+    "system": "MITS 360\u00b0 Historical Rotation Backtest Engine",
+    "benchmark": "NIFTY 500",
+    "total_sessions_analyzed": 247,
+    "warm_up_sessions": 20,
+    "start_date": "2025-12-17",
+    "end_date": "2026-11-19",
+    "total_observations": 3859,
+    "sectors_tracked": 17,
+    "execution_time_seconds": 8.0,
+    "computed_at": "2026-11-19T15:16:43.412929"
+  },
+  "quadrant_performance": {
+    "LEADING": {
+      "sample_count": 1491,
+      "horizons": {
+        "5d": {
+          "evaluable_samples": 1449,
+          "mean_forward_return": 0.19,
+          "mean_forward_alpha": 0.17,
+          "outperformance_rate_pct": 50.9,
+          "underperformance_rate_pct": 49.1,
+          "std_alpha": 2.16,
+          "information_ratio": 0.08,
+          "min_alpha": -10.16,
+          "max_alpha": 10.17
+        },
+        "10d": {
+          "evaluable_samples": 1416,
+          "mean_forward_return": 0.24,
+          "mean_forward_alpha": 0.29,
+          "outperformance_rate_pct": 51.7,
+          "underperformance_rate_pct": 48.3,
+          "std_alpha": 3.19,
+          "information_ratio": 0.09,
+          "min_alpha": -16.8,
+          "max_alpha": 16.23
+        },
+        "20d": {
+          "evaluable_samples": 1346,
+          "mean_forward_return": -0.5,
+          "mean_forward_alpha": 0.26,
+          "outperformance_rate_pct": 52.7,
+          "underperformance_rate_pct": 47.3,
+          "std_alpha": 4.43,
+          "information_ratio": 0.06,
+          "min_alpha": -24.2,
+          "max_alpha": 18.46
+        },
+        "60d": {
+          "evaluable_samples": 1081,
+          "mean_forward_return": -0.21,
+          "mean_forward_alpha": 0.85,
+          "outperformance_rate_pct": 51.9,
+          "underperformance_rate_pct": 48.1,
+          "std_alpha": 7.04,
+          "information_ratio": 0.12,
+          "min_alpha": -24.67,
+          "max_alpha": 20.15
+        }
+      }
+    },
+    "IMPROVING": {
+      "sample_count": 417,
+      "horizons": {
+        "5d": {
+          "evaluable_samples": 413,
+          "mean_forward_return": 0.42,
+          "mean_forward_alpha": 0.38,
+          "outperformance_rate_pct": 55.4,
+          "underperformance_rate_pct": 44.6,
+          "std_alpha": 1.84,
+          "information_ratio": 0.21,
+          "min_alpha": -6.11,
+          "max_alpha": 6.75
+        },
+        "10d": {
+          "evaluable_samples": 411,
+          "mean_forward_return": 0.74,
+          "mean_forward_alpha": 0.47,
+          "outperformance_rate_pct": 55.5,
+          "underperformance_rate_pct": 44.5,
+          "std_alpha": 2.51,
+          "information_ratio": 0.19,
+          "min_alpha": -7.07,
+          "max_alpha": 10.39
+        },
+        "20d": {
+          "evaluable_samples": 395,
+          "mean_forward_return": 1.36,
+          "mean_forward_alpha": 1.04,
+          "outperformance_rate_pct": 55.2,
+          "underperformance_rate_pct": 44.8,
+          "std_alpha": 4.0,
+          "information_ratio": 0.26,
+          "min_alpha": -9.97,
+          "max_alpha": 18.59
+        },
+        "60d": {
+          "evaluable_samples": 316,
+          "mean_forward_return": 1.01,
+          "mean_forward_alpha": 1.49,
+          "outperformance_rate_pct": 56.0,
+          "underperformance_rate_pct": 44.0,
+          "std_alpha": 5.27,
+          "information_ratio": 0.28,
+          "min_alpha": -12.19,
+          "max_alpha": 18.81
+        }
+      }
+    },
+    "WEAKENING": {
+      "sample_count": 487,
+      "horizons": {
+        "5d": {
+          "evaluable_samples": 484,
+          "mean_forward_return": -0.2,
+          "mean_forward_alpha": 0.09,
+          "outperformance_rate_pct": 51.4,
+          "underperformance_rate_pct": 48.6,
+          "std_alpha": 2.05,
+          "information_ratio": 0.04,
+          "min_alpha": -8.11,
+          "max_alpha": 8.12
+        },
+        "10d": {
+          "evaluable_samples": 479,
+          "mean_forward_return": -0.53,
+          "mean_forward_alpha": -0.08,
+          "outperformance_rate_pct": 51.1,
+          "underperformance_rate_pct": 48.9,
+          "std_alpha": 3.01,
+          "information_ratio": -0.03,
+          "min_alpha": -12.41,
+          "max_alpha": 10.46
+        },
+        "20d": {
+          "evaluable_samples": 458,
+          "mean_forward_return": -0.62,
+          "mean_forward_alpha": 0.15,
+          "outperformance_rate_pct": 55.5,
+          "underperformance_rate_pct": 44.5,
+          "std_alpha": 4.05,
+          "information_ratio": 0.04,
+          "min_alpha": -22.57,
+          "max_alpha": 13.38
+        },
+        "60d": {
+          "evaluable_samples": 376,
+          "mean_forward_return": -0.39,
+          "mean_forward_alpha": 0.44,
+          "outperformance_rate_pct": 45.7,
+          "underperformance_rate_pct": 54.3,
+          "std_alpha": 6.93,
+          "information_ratio": 0.06,
+          "min_alpha": -23.57,
+          "max_alpha": 17.61
+        }
+      }
+    },
+    "LAGGING": {
+      "sample_count": 1464,
+      "horizons": {
+        "5d": {
+          "evaluable_samples": 1428,
+          "mean_forward_return": 0.17,
+          "mean_forward_alpha": 0.01,
+          "outperformance_rate_pct": 47.5,
+          "underperformance_rate_pct": 52.5,
+          "std_alpha": 2.09,
+          "information_ratio": 0.0,
+          "min_alpha": -9.28,
+          "max_alpha": 9.15
+        },
+        "10d": {
+          "evaluable_samples": 1383,
+          "mean_forward_return": 0.5,
+          "mean_forward_alpha": 0.26,
+          "outperformance_rate_pct": 52.0,
+          "underperformance_rate_pct": 48.0,
+          "std_alpha": 3.09,
+          "information_ratio": 0.08,
+          "min_alpha": -15.95,
+          "max_alpha": 17.22
+        },
+        "20d": {
+          "evaluable_samples": 1320,
+          "mean_forward_return": 0.78,
+          "mean_forward_alpha": 0.61,
+          "outperformance_rate_pct": 52.2,
+          "underperformance_rate_pct": 47.8,
+          "std_alpha": 4.15,
+          "information_ratio": 0.15,
+          "min_alpha": -21.85,
+          "max_alpha": 20.69
+        },
+        "60d": {
+          "evaluable_samples": 1066,
+          "mean_forward_return": 0.7,
+          "mean_forward_alpha": 1.16,
+          "outperformance_rate_pct": 53.8,
+          "underperformance_rate_pct": 46.2,
+          "std_alpha": 6.18,
+          "information_ratio": 0.19,
+          "min_alpha": -22.86,
+          "max_alpha": 23.36
+        }
+      }
+    }
+  },
+  "transition_performance": {
+    "total_transitions_detected": 1416,
+    "transition_counts": {
+      "WEAKENING_TO_LEADING": 134,
+      "LAGGING_TO_WEAKENING": 44,
+      "IMPROVING_TO_LEADING": 119,
+      "LEADING_TO_LAGGING": 192,
+      "LAGGING_TO_LEADING": 210,
+      "LEADING_TO_WEAKENING": 219,
+      "LAGGING_TO_IMPROVING": 198,
+      "WEAKENING_TO_LAGGING": 131,
+      "IMPROVING_TO_LAGGING": 124,
+      "LEADING_TO_IMPROVING": 45
+    },
+    "transition_probability_matrix_pct": {
+      "LEADING": {
+        "LEADING": 0.0,
+        "IMPROVING": 9.9,
+        "WEAKENING": 48.0,
+        "LAGGING": 42.1
+      },
+      "IMPROVING": {
+        "LEADING": 49.0,
+        "IMPROVING": 0.0,
+        "WEAKENING": 0.0,
+        "LAGGING": 51.0
+      },
+      "WEAKENING": {
+        "LEADING": 50.6,
+        "IMPROVING": 0.0,
+        "WEAKENING": 0.0,
+        "LAGGING": 49.4
+      },
+      "LAGGING": {
+        "LEADING": 46.5,
+        "IMPROVING": 43.8,
+        "WEAKENING": 9.7,
+        "LAGGING": 0.0
+      }
+    },
+    "key_trigger_forward_performance": {
+      "LAGGING_TO_IMPROVING": {
+        "sample_count": 198,
+        "horizons": {
+          "5d": {
+            "evaluable_samples": 195,
+            "mean_alpha": 0.38,
+            "win_rate_pct": 52.8
+          },
+          "10d": {
+            "evaluable_samples": 194,
+            "mean_alpha": 0.5,
+            "win_rate_pct": 53.6
+          },
+          "20d": {
+            "evaluable_samples": 188,
+            "mean_alpha": 1.09,
+            "win_rate_pct": 54.8
+          },
+          "60d": {
+            "evaluable_samples": 152,
+            "mean_alpha": 1.76,
+            "win_rate_pct": 59.9
+          }
+        }
+      },
+      "IMPROVING_TO_LEADING": {
+        "sample_count": 119,
+        "horizons": {
+          "5d": {
+            "evaluable_samples": 119,
+            "mean_alpha": 0.41,
+            "win_rate_pct": 59.7
+          },
+          "10d": {
+            "evaluable_samples": 119,
+            "mean_alpha": 0.77,
+            "win_rate_pct": 58.0
+          },
+          "20d": {
+            "evaluable_samples": 112,
+            "mean_alpha": 1.11,
+            "win_rate_pct": 62.5
+          },
+          "60d": {
+            "evaluable_samples": 88,
+            "mean_alpha": 1.55,
+            "win_rate_pct": 54.5
+          }
+        }
+      },
+      "LEADING_TO_WEAKENING": {
+        "sample_count": 219,
+        "horizons": {
+          "5d": {
+            "evaluable_samples": 216,
+            "mean_alpha": -0.12,
+            "win_rate_pct": 45.8
+          },
+          "10d": {
+            "evaluable_samples": 211,
+            "mean_alpha": -0.33,
+            "win_rate_pct": 49.8
+          },
+          "20d": {
+            "evaluable_samples": 204,
+            "mean_alpha": -0.22,
+            "win_rate_pct": 52.5
+          },
+          "60d": {
+            "evaluable_samples": 161,
+            "mean_alpha": -0.16,
+            "win_rate_pct": 45.3
+          }
+        }
+      },
+      "WEAKENING_TO_LAGGING": {
+        "sample_count": 131,
+        "horizons": {
+          "5d": {
+            "evaluable_samples": 129,
+            "mean_alpha": -0.16,
+            "win_rate_pct": 48.8
+          },
+          "10d": {
+            "evaluable_samples": 124,
+            "mean_alpha": -0.33,
+            "win_rate_pct": 52.4
+          },
+          "20d": {
+            "evaluable_samples": 119,
+            "mean_alpha": 0.04,
+            "win_rate_pct": 54.6
+          },
+          "60d": {
+            "evaluable_samples": 95,
+            "mean_alpha": -0.54,
+            "win_rate_pct": 44.2
+          }
+        }
+      }
+    }
+  },
+  "signal_persistence": {
+    "LEADING": {
+      "total_streaks": 517,
+      "mean_duration_sessions": 3.2,
+      "mean_duration_weeks": 0.6,
+      "median_duration_sessions": 2,
+      "max_duration_sessions": 17
+    },
+    "IMPROVING": {
+      "total_streaks": 261,
+      "mean_duration_sessions": 1.7,
+      "mean_duration_weeks": 0.3,
+      "median_duration_sessions": 1,
+      "max_duration_sessions": 7
+    },
+    "WEAKENING": {
+      "total_streaks": 284,
+      "mean_duration_sessions": 1.8,
+      "mean_duration_weeks": 0.4,
+      "median_duration_sessions": 1,
+      "max_duration_sessions": 7
+    },
+    "LAGGING": {
+      "total_streaks": 497,
+      "mean_duration_sessions": 3.2,
+      "mean_duration_weeks": 0.6,
+      "median_duration_sessions": 2,
+      "max_duration_sessions": 15
+    }
+  },
+  "whipsaw_metrics": {
+    "total_transitions": 1416,
+    "total_whipsaws": 704,
+    "overall_whipsaw_rate_pct": 49.7,
+    "whipsaw_by_quadrant": {
+      "LEADING": {
+        "total_entries": 463,
+        "whipsaw_entries": 227,
+        "whipsaw_rate_pct": 49.0
+      },
+      "IMPROVING": {
+        "total_entries": 243,
+        "whipsaw_entries": 147,
+        "whipsaw_rate_pct": 60.5
+      },
+      "WEAKENING": {
+        "total_entries": 263,
+        "whipsaw_entries": 149,
+        "whipsaw_rate_pct": 56.7
+      },
+      "LAGGING": {
+        "total_entries": 447,
+        "whipsaw_entries": 181,
+        "whipsaw_rate_pct": 40.5
+      }
+    }
+  },
+  "composite_score_quintiles": {
+    "TIER_1_STRONG_LEADER": {
+      "score_range": "70.0 - 100.0",
+      "sample_count": 85,
+      "horizons": {
+        "5d": {
+          "evaluable_samples": 85,
+          "mean_return": 0.04,
+          "mean_alpha": 0.16,
+          "win_rate_pct": 44.7
+        },
+        "10d": {
+          "evaluable_samples": 85,
+          "mean_return": -0.28,
+          "mean_alpha": 0.2,
+          "win_rate_pct": 49.4
+        },
+        "20d": {
+          "evaluable_samples": 80,
+          "mean_return": -0.92,
+          "mean_alpha": 0.26,
+          "win_rate_pct": 46.2
+        },
+        "60d": {
+          "evaluable_samples": 67,
+          "mean_return": -0.33,
+          "mean_alpha": 1.66,
+          "win_rate_pct": 55.2
+        }
+      }
+    },
+    "TIER_2_MODERATE_LEADER": {
+      "score_range": "60.0 - 69.9",
+      "sample_count": 693,
+      "horizons": {
+        "5d": {
+          "evaluable_samples": 683,
+          "mean_return": 0.21,
+          "mean_alpha": 0.14,
+          "win_rate_pct": 51.7
+        },
+        "10d": {
+          "evaluable_samples": 660,
+          "mean_return": 0.19,
+          "mean_alpha": 0.21,
+          "win_rate_pct": 50.8
+        },
+        "20d": {
+          "evaluable_samples": 626,
+          "mean_return": -0.4,
+          "mean_alpha": 0.19,
+          "win_rate_pct": 53.5
+        },
+        "60d": {
+          "evaluable_samples": 505,
+          "mean_return": 0.14,
+          "mean_alpha": 1.02,
+          "win_rate_pct": 54.5
+        }
+      }
+    },
+    "TIER_3_NEUTRAL_CORE": {
+      "score_range": "50.0 - 59.9",
+      "sample_count": 1167,
+      "horizons": {
+        "5d": {
+          "evaluable_samples": 1135,
+          "mean_return": 0.12,
+          "mean_alpha": 0.22,
+          "win_rate_pct": 52.1
+        },
+        "10d": {
+          "evaluable_samples": 1122,
+          "mean_return": 0.24,
+          "mean_alpha": 0.32,
+          "win_rate_pct": 53.3
+        },
+        "20d": {
+          "evaluable_samples": 1073,
+          "mean_return": -0.24,
+          "mean_alpha": 0.44,
+          "win_rate_pct": 54.1
+        },
+        "60d": {
+          "evaluable_samples": 861,
+          "mean_return": -0.37,
+          "mean_alpha": 0.76,
+          "win_rate_pct": 48.9
+        }
+      }
+    },
+    "TIER_4_UNDERPERFORMER": {
+      "score_range": "40.0 - 49.9",
+      "sample_count": 1207,
+      "horizons": {
+        "5d": {
+          "evaluable_samples": 1177,
+          "mean_return": 0.2,
+          "mean_alpha": 0.14,
+          "win_rate_pct": 50.2
+        },
+        "10d": {
+          "evaluable_samples": 1143,
+          "mean_return": 0.34,
+          "mean_alpha": 0.23,
+          "win_rate_pct": 51.8
+        },
+        "20d": {
+          "evaluable_samples": 1092,
+          "mean_return": 0.45,
+          "mean_alpha": 0.51,
+          "win_rate_pct": 52.6
+        },
+        "60d": {
+          "evaluable_samples": 883,
+          "mean_return": 0.51,
+          "mean_alpha": 0.99,
+          "win_rate_pct": 53.3
+        }
+      }
+    },
+    "TIER_5_EXTREME_LAGGARD": {
+      "score_range": "0.0 - 39.9",
+      "sample_count": 707,
+      "horizons": {
+        "5d": {
+          "evaluable_samples": 694,
+          "mean_return": 0.09,
+          "mean_alpha": -0.09,
+          "win_rate_pct": 46.3
+        },
+        "10d": {
+          "evaluable_samples": 679,
+          "mean_return": 0.49,
+          "mean_alpha": 0.21,
+          "win_rate_pct": 52.6
+        },
+        "20d": {
+          "evaluable_samples": 648,
+          "mean_return": 1.07,
+          "mean_alpha": 0.72,
+          "win_rate_pct": 52.9
+        },
+        "60d": {
+          "evaluable_samples": 523,
+          "mean_return": 0.97,
+          "mean_alpha": 1.24,
+          "win_rate_pct": 53.5
+        }
+      }
+    }
+  },
+  "observations_sample": [
+    {
+      "session_idx": 245,
+      "trade_date": "2026-11-18",
+      "sector": "NIFTY PSU BANK",
+      "rs_ratio": 101.44,
+      "rs_momentum": 100.41,
+      "quadrant": "LEADING",
+      "prev_quadrant": "LEADING",
+      "is_transition": false,
+      "transition_type": "NO_TRANSITION",
+      "is_whipsaw": false,
+      "composite_score": 60.7,
+      "forward_returns": {
+        "5d": null,
+        "10d": null,
+        "20d": null,
+        "60d": null
+      },
+      "forward_alphas": {
+        "5d": null,
+        "10d": null,
+        "20d": null,
+        "60d": null
+      },
+      "outperformance": {
+        "5d": null,
+        "10d": null,
+        "20d": null,
+        "60d": null
+      }
+    },
+    {
+      "session_idx": 245,
+      "trade_date": "2026-11-18",
+      "sector": "NIFTY PVT BANK",
+      "rs_ratio": 101.19,
+      "rs_momentum": 100.31,
+      "quadrant": "LEADING",
+      "prev_quadrant": "LEADING",
+      "is_transition": false,
+      "transition_type": "NO_TRANSITION",
+      "is_whipsaw": false,
+      "composite_score": 57.6,
+      "forward_returns": {
+        "5d": null,
+        "10d": null,
+        "20d": null,
+        "60d": null
+      },
+      "forward_alphas": {
+        "5d": null,
+        "10d": null,
+        "20d": null,
+        "60d": null
+      },
+      "outperformance": {
+        "5d": null,
+        "10d": null,
+        "20d": null,
+        "60d": null
+      }
+    },
+    {
+      "session_idx": 245,
+      "trade_date": "2026-11-18",
+      "sector": "NIFTY REALTY",
+      "rs_ratio": 101.25,
+      "rs_momentum": 100.44,
+      "quadrant": "LEADING",
+      "prev_quadrant": "LEADING",
+      "is_transition": false,
+      "transition_type": "NO_TRANSITION",
+      "is_whipsaw": false,
+      "composite_score": 59.2,
+      "forward_returns": {
+        "5d": null,
+        "10d": null,
+        "20d": null,
+        "60d": null
+      },
+      "forward_alphas": {
+        "5d": null,
+        "10d": null,
+        "20d": null,
+        "60d": null
+      },
+      "outperformance": {
+        "5d": null,
+        "10d": null,
+        "20d": null,
+        "60d": null
+      }
+    },
+    {
+      "session_idx": 246,
+      "trade_date": "2026-11-19",
+      "sector": "NIFTY AUTO",
+      "rs_ratio": 101.86,
+      "rs_momentum": 101.43,
+      "quadrant": "LEADING",
+      "prev_quadrant": "LAGGING",
+      "is_transition": true,
+      "transition_type": "LAGGING_TO_LEADING",
+      "is_whipsaw": false,
+      "composite_score": 64.1,
+      "forward_returns": {
+        "5d": null,
+        "10d": null,
+        "20d": null,
+        "60d": null
+      },
+      "forward_alphas": {
+        "5d": null,
+        "10d": null,
+        "20d": null,
+        "60d": null
+      },
+      "outperformance": {
+        "5d": null,
+        "10d": null,
+        "20d": null,
+        "60d": null
+      }
+    },
+    {
+      "session_idx": 246,
+      "trade_date": "2026-11-19",
+      "sector": "NIFTY BANK",
+      "rs_ratio": 101.49,
+      "rs_momentum": 100.93,
+      "quadrant": "LEADING",
+      "prev_quadrant": "LEADING",
+      "is_transition": false,
+      "transition_type": "NO_TRANSITION",
+      "is_whipsaw": false,
+      "composite_score": 61.4,
+      "forward_returns": {
+        "5d": null,
+        "10d": null,
+        "20d": null,
+        "60d": null
+      },
+      "forward_alphas": {
+        "5d": null,
+        "10d": null,
+        "20d": null,
+        "60d": null
+      },
+      "outperformance": {
+        "5d": null,
+        "10d": null,
+        "20d": null,
+        "60d": null
+      }
+    },
+    {
+      "session_idx": 246,
+      "trade_date": "2026-11-19",
+      "sector": "NIFTY COMMODITIES",
+      "rs_ratio": 99.02,
+      "rs_momentum": 99.6,
+      "quadrant": "LAGGING",
+      "prev_quadrant": "LAGGING",
+      "is_transition": false,
+      "transition_type": "NO_TRANSITION",
+      "is_whipsaw": false,
+      "composite_score": 43.6,
+      "forward_returns": {
+        "5d": null,
+        "10d": null,
+        "20d": null,
+        "60d": null
+      },
+      "forward_alphas": {
+        "5d": null,
+        "10d": null,
+        "20d": null,
+        "60d": null
+      },
+      "outperformance": {
+        "5d": null,
+        "10d": null,
+        "20d": null,
+        "60d": null
+      }
+    },
+    {
+      "session_idx": 246,
+      "trade_date": "2026-11-19",
+      "sector": "NIFTY CONSUMER DURABLES",
+      "rs_ratio": 100.64,
+      "rs_momentum": 100.72,
+      "quadrant": "LEADING",
+      "prev_quadrant": "LAGGING",
+      "is_transition": true,
+      "transition_type": "LAGGING_TO_LEADING",
+      "is_whipsaw": false,
+      "composite_score": 55.3,
+      "forward_returns": {
+        "5d": null,
+        "10d": null,
+        "20d": null,
+        "60d": null
+      },
+      "forward_alphas": {
+        "5d": null,
+        "10d": null,
+        "20d": null,
+        "60d": null
+      },
+      "outperformance": {
+        "5d": null,
+        "10d": null,
+        "20d": null,
+        "60d": null
+      }
+    },
+    {
+      "session_idx": 246,
+      "trade_date": "2026-11-19",
+      "sector": "NIFTY ENERGY",
+      "rs_ratio": 98.44,
+      "rs_momentum": 99.04,
+      "quadrant": "LAGGING",
+      "prev_quadrant": "IMPROVING",
+      "is_transition": true,
+      "transition_type": "IMPROVING_TO_LAGGING",
+      "is_whipsaw": false,
+      "composite_score": 39.6,
+      "forward_returns": {
+        "5d": null,
+        "10d": null,
+        "20d": null,
+        "60d": null
+      },
+      "forward_alphas": {
+        "5d": null,
+        "10d": null,
+        "20d": null,
+        "60d": null
+      },
+      "outperformance": {
+        "5d": null,
+        "10d": null,
+        "20d": null,
+        "60d": null
+      }
+    },
+    {
+      "session_idx": 246,
+      "trade_date": "2026-11-19",
+      "sector": "NIFTY FIN SERVICE",
+      "rs_ratio": 101.34,
+      "rs_momentum": 100.65,
+      "quadrant": "LEADING",
+      "prev_quadrant": "LEADING",
+      "is_transition": false,
+      "transition_type": "NO_TRANSITION",
+      "is_whipsaw": false,
+      "composite_score": 58.7,
+      "forward_returns": {
+        "5d": null,
+        "10d": null,
+        "20d": null,
+        "60d": null
+      },
+      "forward_alphas": {
+        "5d": null,
+        "10d": null,
+        "20d": null,
+        "60d": null
+      },
+      "outperformance": {
+        "5d": null,
+        "10d": null,
+        "20d": null,
+        "60d": null
+      }
+    },
+    {
+      "session_idx": 246,
+      "trade_date": "2026-11-19",
+      "sector": "NIFTY FMCG",
+      "rs_ratio": 101.81,
+      "rs_momentum": 101.65,
+      "quadrant": "LEADING",
+      "prev_quadrant": "LEADING",
+      "is_transition": false,
+      "transition_type": "NO_TRANSITION",
+      "is_whipsaw": false,
+      "composite_score": 66.1,
+      "forward_returns": {
+        "5d": null,
+        "10d": null,
+        "20d": null,
+        "60d": null
+      },
+      "forward_alphas": {
+        "5d": null,
+        "10d": null,
+        "20d": null,
+        "60d": null
+      },
+      "outperformance": {
+        "5d": null,
+        "10d": null,
+        "20d": null,
+        "60d": null
+      }
+    },
+    {
+      "session_idx": 246,
+      "trade_date": "2026-11-19",
+      "sector": "NIFTY HEALTHCARE",
+      "rs_ratio": 99.56,
+      "rs_momentum": 99.65,
+      "quadrant": "LAGGING",
+      "prev_quadrant": "LEADING",
+      "is_transition": true,
+      "transition_type": "LEADING_TO_LAGGING",
+      "is_whipsaw": false,
+      "composite_score": 46.9,
+      "forward_returns": {
+        "5d": null,
+        "10d": null,
+        "20d": null,
+        "60d": null
+      },
+      "forward_alphas": {
+        "5d": null,
+        "10d": null,
+        "20d": null,
+        "60d": null
+      },
+      "outperformance": {
+        "5d": null,
+        "10d": null,
+        "20d": null,
+        "60d": null
+      }
+    },
+    {
+      "session_idx": 246,
+      "trade_date": "2026-11-19",
+      "sector": "NIFTY INFRA",
+      "rs_ratio": 100.73,
+      "rs_momentum": 101.24,
+      "quadrant": "LEADING",
+      "prev_quadrant": "LEADING",
+      "is_transition": false,
+      "transition_type": "NO_TRANSITION",
+      "is_whipsaw": false,
+      "composite_score": 58.3,
+      "forward_returns": {
+        "5d": null,
+        "10d": null,
+        "20d": null,
+        "60d": null
+      },
+      "forward_alphas": {
+        "5d": null,
+        "10d": null,
+        "20d": null,
+        "60d": null
+      },
+      "outperformance": {
+        "5d": null,
+        "10d": null,
+        "20d": null,
+        "60d": null
+      }
+    },
+    {
+      "session_idx": 246,
+      "trade_date": "2026-11-19",
+      "sector": "NIFTY IT",
+      "rs_ratio": 98.09,
+      "rs_momentum": 97.12,
+      "quadrant": "LAGGING",
+      "prev_quadrant": "LAGGING",
+      "is_transition": false,
+      "transition_type": "NO_TRANSITION",
+      "is_whipsaw": false,
+      "composite_score": 28.9,
+      "forward_returns": {
+        "5d": null,
+        "10d": null,
+        "20d": null,
+        "60d": null
+      },
+      "forward_alphas": {
+        "5d": null,
+        "10d": null,
+        "20d": null,
+        "60d": null
+      },
+      "outperformance": {
+        "5d": null,
+        "10d": null,
+        "20d": null,
+        "60d": null
+      }
+    },
+    {
+      "session_idx": 246,
+      "trade_date": "2026-11-19",
+      "sector": "NIFTY MEDIA",
+      "rs_ratio": 100.6,
+      "rs_momentum": 100.08,
+      "quadrant": "LEADING",
+      "prev_quadrant": "LEADING",
+      "is_transition": false,
+      "transition_type": "NO_TRANSITION",
+      "is_whipsaw": false,
+      "composite_score": 53.7,
+      "forward_returns": {
+        "5d": null,
+        "10d": null,
+        "20d": null,
+        "60d": null
+      },
+      "forward_alphas": {
+        "5d": null,
+        "10d": null,
+        "20d": null,
+        "60d": null
+      },
+      "outperformance": {
+        "5d": null,
+        "10d": null,
+        "20d": null,
+        "60d": null
+      }
+    },
+    {
+      "session_idx": 246,
+      "trade_date": "2026-11-19",
+      "sector": "NIFTY METAL",
+      "rs_ratio": 98.26,
+      "rs_momentum": 99.28,
+      "quadrant": "LAGGING",
+      "prev_quadrant": "LAGGING",
+      "is_transition": false,
+      "transition_type": "NO_TRANSITION",
+      "is_whipsaw": false,
+      "composite_score": 37.3,
+      "forward_returns": {
+        "5d": null,
+        "10d": null,
+        "20d": null,
+        "60d": null
+      },
+      "forward_alphas": {
+        "5d": null,
+        "10d": null,
+        "20d": null,
+        "60d": null
+      },
+      "outperformance": {
+        "5d": null,
+        "10d": null,
+        "20d": null,
+        "60d": null
+      }
+    },
+    {
+      "session_idx": 246,
+      "trade_date": "2026-11-19",
+      "sector": "NIFTY OIL & GAS",
+      "rs_ratio": 100.27,
+      "rs_momentum": 100.86,
+      "quadrant": "LEADING",
+      "prev_quadrant": "LEADING",
+      "is_transition": false,
+      "transition_type": "NO_TRANSITION",
+      "is_whipsaw": false,
+      "composite_score": 54.7,
+      "forward_returns": {
+        "5d": null,
+        "10d": null,
+        "20d": null,
+        "60d": null
+      },
+      "forward_alphas": {
+        "5d": null,
+        "10d": null,
+        "20d": null,
+        "60d": null
+      },
+      "outperformance": {
+        "5d": null,
+        "10d": null,
+        "20d": null,
+        "60d": null
+      }
+    },
+    {
+      "session_idx": 246,
+      "trade_date": "2026-11-19",
+      "sector": "NIFTY PHARMA",
+      "rs_ratio": 99.3,
+      "rs_momentum": 99.66,
+      "quadrant": "LAGGING",
+      "prev_quadrant": "IMPROVING",
+      "is_transition": true,
+      "transition_type": "IMPROVING_TO_LAGGING",
+      "is_whipsaw": false,
+      "composite_score": 44.9,
+      "forward_returns": {
+        "5d": null,
+        "10d": null,
+        "20d": null,
+        "60d": null
+      },
+      "forward_alphas": {
+        "5d": null,
+        "10d": null,
+        "20d": null,
+        "60d": null
+      },
+      "outperformance": {
+        "5d": null,
+        "10d": null,
+        "20d": null,
+        "60d": null
+      }
+    },
+    {
+      "session_idx": 246,
+      "trade_date": "2026-11-19",
+      "sector": "NIFTY PSU BANK",
+      "rs_ratio": 101.5,
+      "rs_momentum": 100.51,
+      "quadrant": "LEADING",
+      "prev_quadrant": "LEADING",
+      "is_transition": false,
+      "transition_type": "NO_TRANSITION",
+      "is_whipsaw": false,
+      "composite_score": 61.4,
+      "forward_returns": {
+        "5d": null,
+        "10d": null,
+        "20d": null,
+        "60d": null
+      },
+      "forward_alphas": {
+        "5d": null,
+        "10d": null,
+        "20d": null,
+        "60d": null
+      },
+      "outperformance": {
+        "5d": null,
+        "10d": null,
+        "20d": null,
+        "60d": null
+      }
+    },
+    {
+      "session_idx": 246,
+      "trade_date": "2026-11-19",
+      "sector": "NIFTY PVT BANK",
+      "rs_ratio": 101.48,
+      "rs_momentum": 101.09,
+      "quadrant": "LEADING",
+      "prev_quadrant": "LEADING",
+      "is_transition": false,
+      "transition_type": "NO_TRANSITION",
+      "is_whipsaw": false,
+      "composite_score": 61.5,
+      "forward_returns": {
+        "5d": null,
+        "10d": null,
+        "20d": null,
+        "60d": null
+      },
+      "forward_alphas": {
+        "5d": null,
+        "10d": null,
+        "20d": null,
+        "60d": null
+      },
+      "outperformance": {
+        "5d": null,
+        "10d": null,
+        "20d": null,
+        "60d": null
+      }
+    },
+    {
+      "session_idx": 246,
+      "trade_date": "2026-11-19",
+      "sector": "NIFTY REALTY",
+      "rs_ratio": 100.53,
+      "rs_momentum": 99.41,
+      "quadrant": "WEAKENING",
+      "prev_quadrant": "LEADING",
+      "is_transition": true,
+      "transition_type": "LEADING_TO_WEAKENING",
+      "is_whipsaw": false,
+      "composite_score": 49.5,
+      "forward_returns": {
+        "5d": null,
+        "10d": null,
+        "20d": null,
+        "60d": null
+      },
+      "forward_alphas": {
+        "5d": null,
+        "10d": null,
+        "20d": null,
+        "60d": null
+      },
+      "outperformance": {
+        "5d": null,
+        "10d": null,
+        "20d": null,
+        "60d": null
+      }
+    }
+  ]
+}

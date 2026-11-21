@@ -1,0 +1,424 @@
+/* ==========================================================================
+   MITS 360° - TERMINAL LAYOUT ARCHITECTURE
+   ========================================================================== */
+
+/* App Wrapper */
+.terminal-app {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  width: 100%;
+  background-color: var(--bg-primary);
+}
+
+/* 1. TOP NAVIGATION BAR */
+.terminal-header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  height: var(--header-height);
+  background-color: var(--bg-secondary);
+  border-bottom: 1px solid var(--border-default);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 var(--space-xl);
+  box-shadow: var(--shadow-sm);
+}
+
+.header-brand {
+  display: flex;
+  align-items: center;
+  gap: var(--space-md);
+}
+
+.brand-icon {
+  width: 32px;
+  height: 32px;
+  background: linear-gradient(135deg, var(--gold-primary), var(--gold-dim));
+  border-radius: var(--radius-sm);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #080c14;
+  font-weight: 800;
+  font-size: var(--text-sm);
+  letter-spacing: -0.05em;
+  box-shadow: 0 0 12px var(--gold-glow);
+  flex-shrink: 0;
+}
+
+.brand-text-group {
+  display: flex;
+  flex-direction: column;
+}
+
+.brand-title-row {
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+}
+
+.brand-name {
+  font-size: var(--text-md);
+  font-weight: 800;
+  letter-spacing: 0.05em;
+  color: var(--text-bright);
+}
+
+.brand-name span {
+  color: var(--gold-light);
+}
+
+.product-badge {
+  font-size: var(--text-xs);
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--cyan-light);
+  background: var(--cyan-bg);
+  border: 1px solid var(--cyan-border);
+  padding: 1px 6px;
+  border-radius: var(--radius-xs);
+}
+
+.brand-tagline {
+  font-size: var(--text-xs);
+  color: var(--text-muted);
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+/* Header Center: Market Status & Benchmark */
+.header-center {
+  display: flex;
+  align-items: center;
+  gap: var(--space-lg);
+}
+
+.market-status-pill {
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+  background-color: var(--bg-tertiary);
+  border: 1px solid var(--border-default);
+  padding: 4px 10px;
+  border-radius: var(--radius-full);
+  font-size: var(--text-xs);
+}
+
+.market-status-text {
+  font-weight: 600;
+  color: var(--text-primary);
+  letter-spacing: 0.04em;
+}
+
+.benchmark-selector {
+  display: flex;
+  align-items: center;
+  gap: var(--space-xs);
+  font-size: var(--text-xs);
+  color: var(--text-secondary);
+}
+
+.benchmark-select {
+  background-color: var(--bg-tertiary);
+  border: 1px solid var(--border-default);
+  color: var(--gold-light);
+  font-weight: 600;
+  font-size: var(--text-xs);
+  padding: 3px 8px;
+  border-radius: var(--radius-xs);
+}
+
+/* Header Right: Demo Banner, Timestamps, Utilities */
+.header-right {
+  display: flex;
+  align-items: center;
+  gap: var(--space-md);
+}
+
+.data-status-badge {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  background: rgba(0, 192, 118, 0.10);
+  border: 1px solid rgba(0, 192, 118, 0.35);
+  color: #00c076;
+  font-size: var(--text-xs);
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  padding: 5px 12px;
+  border-radius: var(--radius-xs);
+  box-shadow: 0 0 10px rgba(0, 192, 118, 0.1);
+  transition: all 0.2s ease;
+}
+
+.data-status-badge .status-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background-color: #00c076;
+  box-shadow: 0 0 6px #00c076;
+}
+
+.data-status-badge.stale {
+  background: rgba(245, 158, 11, 0.12);
+  border-color: rgba(245, 158, 11, 0.4);
+  color: #f59e0b;
+}
+
+.data-status-badge.stale .status-dot {
+  background-color: #f59e0b;
+  box-shadow: 0 0 6px #f59e0b;
+}
+
+.data-status-badge.error {
+  background: rgba(255, 75, 85, 0.12);
+  border-color: rgba(255, 75, 85, 0.4);
+  color: #ff4b55;
+}
+
+.data-status-badge.error .status-dot {
+  background-color: #ff4b55;
+  box-shadow: 0 0 6px #ff4b55;
+}
+
+.demo-data-badge {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  background: rgba(212, 175, 55, 0.12);
+  border: 1px solid var(--gold-primary);
+  color: var(--gold-bright);
+  font-size: var(--text-xs);
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  padding: 4px 10px;
+  border-radius: var(--radius-xs);
+  box-shadow: 0 0 10px rgba(212, 175, 55, 0.1);
+}
+
+.demo-data-badge svg {
+  width: 14px;
+  height: 14px;
+  fill: currentColor;
+}
+
+.timestamp-box {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  font-size: var(--text-xs);
+}
+
+.timestamp-label {
+  color: var(--text-muted);
+  font-size: 10px;
+  text-transform: uppercase;
+}
+
+.timestamp-val {
+  color: var(--text-primary);
+  font-weight: 500;
+}
+
+.header-action-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  border-radius: var(--radius-sm);
+  background-color: var(--bg-tertiary);
+  border: 1px solid var(--border-default);
+  color: var(--text-secondary);
+  transition: all var(--transition-fast);
+}
+
+.header-action-btn:hover {
+  background-color: var(--bg-surface-elevated);
+  border-color: var(--border-strong);
+  color: var(--text-bright);
+}
+
+/* 2. SUB-NAVIGATION & CONTROLS BAR */
+.terminal-subnav {
+  height: var(--subnav-height);
+  background-color: var(--bg-tertiary);
+  border-bottom: 1px solid var(--border-subtle);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 var(--space-xl);
+  font-size: var(--text-xs);
+}
+
+.subnav-tabs {
+  display: flex;
+  align-items: center;
+  gap: var(--space-xs);
+}
+
+.nav-tab-btn {
+  padding: 6px 14px;
+  border-radius: var(--radius-xs);
+  color: var(--text-secondary);
+  font-weight: 600;
+  letter-spacing: 0.03em;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  border: 1px solid transparent;
+  transition: all var(--transition-fast);
+}
+
+.nav-tab-btn:hover {
+  color: var(--text-bright);
+  background-color: var(--bg-surface);
+}
+
+.nav-tab-btn.active {
+  color: var(--gold-light);
+  background-color: var(--bg-card);
+  border-color: var(--gold-border);
+}
+
+.subnav-tools {
+  display: flex;
+  align-items: center;
+  gap: var(--space-md);
+}
+
+.quick-search-box {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.quick-search-box svg {
+  position: absolute;
+  left: 8px;
+  width: 14px;
+  height: 14px;
+  fill: var(--text-muted);
+  pointer-events: none;
+}
+
+.quick-search-input {
+  background-color: var(--bg-secondary);
+  border: 1px solid var(--border-default);
+  color: var(--text-primary);
+  padding: 4px 10px 4px 28px;
+  font-size: var(--text-xs);
+  width: 220px;
+  border-radius: var(--radius-xs);
+  transition: width var(--transition-normal);
+}
+
+.quick-search-input:focus {
+  width: 280px;
+  border-color: var(--gold-primary);
+}
+
+/* 3. MAIN TERMINAL CONTAINER */
+.terminal-main {
+  flex: 1;
+  width: 100%;
+  max-width: var(--layout-max-width);
+  margin: 0 auto;
+  padding: var(--space-lg) var(--space-xl) var(--space-3xl);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2xl);
+}
+
+/* Section Header Typography */
+.section-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: var(--space-md);
+  padding-bottom: var(--space-xs);
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.section-title-wrap {
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+}
+
+.section-accent-line {
+  width: 3px;
+  height: 16px;
+  background-color: var(--gold-primary);
+  border-radius: var(--radius-full);
+}
+
+.section-title {
+  font-size: var(--text-md);
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: var(--text-bright);
+}
+
+.section-subtitle {
+  font-size: var(--text-xs);
+  color: var(--text-muted);
+  font-weight: 400;
+  letter-spacing: 0.02em;
+}
+
+.section-actions {
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+}
+
+/* 4. GRID LAYOUTS */
+/* RRG + Leadership Split Row */
+.rrg-leadership-grid {
+  display: grid;
+  grid-template-columns: 1fr 380px;
+  gap: var(--space-lg);
+  align-items: stretch;
+}
+
+/* Ranking + Insights Split or Stacked */
+.dual-module-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-lg);
+}
+
+/* 5. FOOTER */
+.terminal-footer {
+  border-top: 1px solid var(--border-default);
+  background-color: var(--bg-secondary);
+  padding: var(--space-lg) var(--space-xl);
+  font-size: var(--text-xs);
+  color: var(--text-muted);
+}
+
+.footer-content {
+  max-width: var(--layout-max-width);
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-lg);
+}
+
+.footer-disclaimer {
+  max-width: 800px;
+  line-height: 1.4;
+}
+
+.footer-brand {
+  display: flex;
+  align-items: center;
+  gap: var(--space-md);
+  flex-shrink: 0;
+}

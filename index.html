@@ -1,0 +1,613 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="ie=edge">
+  <title>MITS 360° – Institutional Sector Rotation Intelligence Terminal</title>
+  
+  <!-- Favicon / Meta -->
+  <meta name="description" content="Institutional Market Intelligence and Quantitative Relative Rotation Graph (RRG) Terminal for NIFTY Benchmark Sectors.">
+  <meta name="theme-color" content="#080c14">
+
+  <!-- Google Fonts: Inter & JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/rrg-chart.css">
+  <link rel="stylesheet" href="css/heatmap.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+
+<div class="terminal-app">
+
+  <!-- ========================================================================
+       SECTION 3.A: TOP NAVIGATION BAR
+       ======================================================================== -->
+  <header class="terminal-header">
+    <!-- Brand / Product -->
+    <div class="header-brand">
+      <div class="brand-icon" title="MITS 360° Institutional FinTech">
+        360°
+      </div>
+      <div class="brand-text-group">
+        <div class="brand-title-row">
+          <span class="brand-name">MITS <span>360°</span></span>
+          <span class="product-badge">SECTOR ROTATION INTELLIGENCE</span>
+        </div>
+        <span class="brand-tagline">Institutional Market Intelligence · Quantitative Terminal</span>
+      </div>
+    </div>
+
+    <!-- Center: Market Status & Benchmark Selector -->
+    <div class="header-center">
+      <div class="market-status-pill">
+        <span class="status-dot green pulsing"></span>
+        <span class="market-status-text">NSE SESSION CLOSED</span>
+        <span style="color:var(--text-muted); font-size:11px;">· 15:30:00 IST</span>
+      </div>
+
+      <div class="benchmark-selector">
+        <span>BENCHMARK:</span>
+        <select class="benchmark-select" id="benchmarkSelect">
+          <option value="NIFTY_500" selected>NIFTY 500 (Broad Market Origin)</option>
+          <option value="NIFTY_50">NIFTY 50 (Large-Cap 50 Origin)</option>
+          <option value="NIFTY_MIDCAP_150">NIFTY MIDCAP 150 (Mid-Cap Origin)</option>
+        </select>
+      </div>
+    </div>
+
+    <!-- Right: Data Status Badge, Timestamp & Utility Actions -->
+    <div class="header-right">
+      <div class="data-status-badge verified" id="dataStatusBadge" title="Data Source: Official National Stock Exchange of India (NSE) End-of-Day Bhavcopy & Sectoral Index Feeds">
+        <span class="status-dot green" id="dataStatusDot"></span>
+        <span id="dataStatusText">OFFICIAL NSE EOD DATA</span>
+      </div>
+
+      <div class="timestamp-box">
+        <span class="timestamp-label">OFFICIAL EOD BHAVCOPY AS OF</span>
+        <span class="timestamp-val font-mono" id="headerTimestampVal">19-NOV-2026 · 15:30 IST</span>
+      </div>
+
+      <button class="header-action-btn" id="fullscreenBtn" title="Toggle Fullscreen Terminal">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M8 3H5a2 2 0 0 0-2 2v3m18 0V5a2 2 0 0 0-2-2h-3m0 18h3a2 2 0 0 0 2-2v-3M3 16v3a2 2 0 0 0 2 2h3"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <!-- ========================================================================
+       SECONDARY NAVIGATION / SUBNAV
+       ======================================================================== -->
+  <nav class="terminal-subnav">
+    <div class="subnav-tabs">
+      <button class="nav-tab-btn active" data-target="overviewSection">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/></svg>
+        Overview
+      </button>
+      <button class="nav-tab-btn" data-target="rrgMatrixSection">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/></svg>
+        RRG Matrix
+      </button>
+      <button class="nav-tab-btn" data-target="forwardOutlookSection">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+        Forward Outlook
+      </button>
+      <button class="nav-tab-btn" data-target="heatmapSection">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 3v18h18"/><rect x="7" y="10" width="3" height="7"/><rect x="12" y="6" width="3" height="11"/><rect x="17" y="13" width="3" height="4"/></svg>
+        Heatmap
+      </button>
+      <button class="nav-tab-btn" data-target="rankingTableSection">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="8" y1="6" x2="21" y2="6"/><line x1="8" y1="12" x2="21" y2="12"/><line x1="8" y1="18" x2="21" y2="18"/><line x1="3" y1="6" x2="3.01" y2="6"/><line x1="3" y1="12" x2="3.01" y2="12"/><line x1="3" y1="18" x2="3.01" y2="18"/></svg>
+        Sector Rankings
+      </button>
+      <button class="nav-tab-btn" data-target="stockLeadershipSection">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+        Stock Leaders
+      </button>
+      <button class="nav-tab-btn" data-target="insightsSection">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg>
+        Research Insights
+      </button>
+    </div>
+
+    <div class="subnav-tools">
+      <div class="quick-search-box">
+        <svg viewBox="0 0 24 24"><path d="M15.5 14h-.79l-.28-.27A6.471 6.471 0 0 0 16 9.5 6.5 6.5 0 1 0 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"/></svg>
+        <input type="text" id="globalQuickSearch" class="quick-search-input" placeholder="Search Sector or Stock (e.g. IT, AUTO, TCS)...">
+      </div>
+    </div>
+  </nav>
+
+  <!-- ========================================================================
+       MAIN TERMINAL VIEWPORT CONTAINER
+       ======================================================================== -->
+  <main class="terminal-main">
+
+    <!-- ======================================================================
+         SECTION 3.B: MARKET OVERVIEW (5 KPI CARDS)
+         ====================================================================== -->
+    <section id="overviewSection">
+      <div class="section-header">
+        <div class="section-title-wrap">
+          <div class="section-accent-line"></div>
+          <div>
+            <h2 class="section-title">Market Rotation Overview</h2>
+            <span class="section-subtitle">Real-time quadrant distribution & institutional flow posture</span>
+          </div>
+        </div>
+        <div class="section-actions">
+          <span style="font-size:11px; color:var(--text-muted);">Click any card to isolate quadrant</span>
+        </div>
+      </div>
+
+      <!-- KPI Cards Container populated by app.js -->
+      <div class="kpi-cards-grid" id="kpiCardsContainer">
+        <!-- Rendered via JS -->
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         SECTION 3.C & 3.F: SECTOR ROTATION MATRIX (RRG) & SECTOR LEADERSHIP
+         ====================================================================== -->
+    <section id="rrgMatrixSection">
+      <div class="section-header">
+        <div class="section-title-wrap">
+          <div class="section-accent-line"></div>
+          <div>
+            <h2 class="section-title">Relative Rotation Graph (RRG) Matrix</h2>
+            <span class="section-subtitle">JdK Relative Strength (RS-Ratio) vs Relative Momentum (RS-Momentum)</span>
+          </div>
+        </div>
+        <div class="section-actions">
+          <span style="font-size:11px; color:var(--gold-light); font-family:var(--font-mono);">Benchmark: NIFTY 500 (100.0, 100.0)</span>
+        </div>
+      </div>
+
+      <div class="rrg-leadership-grid">
+        <!-- Left: Flagship RRG Visualization Module -->
+        <div class="rrg-module">
+          <!-- RRG Toolbar Controls -->
+          <div class="rrg-toolbar">
+            <div class="rrg-control-group">
+              <span class="rrg-control-label">Trail History:</span>
+              <div class="trail-selector">
+                <button class="trail-btn" data-trail="1">1W</button>
+                <button class="trail-btn" data-trail="2">2W</button>
+                <button class="trail-btn" data-trail="4">4W</button>
+                <button class="trail-btn active" data-trail="5">5W</button>
+              </div>
+            </div>
+
+            <div class="rrg-control-group">
+              <button class="rrg-playback-btn" id="rrgPlayBtn" title="Animate historical rotation clockwise">
+                ▶ Animate Trails
+              </button>
+              <span id="rrgPlayStepLabel" style="font-size:11px; font-family:var(--font-mono); color:var(--text-secondary);">Week T-0 (Current)</span>
+            </div>
+
+            <div class="rrg-control-group">
+              <button class="btn-secondary" id="rrgResetBtn" title="Reset View & Scale">
+                ↺ Recenter Origin
+              </button>
+            </div>
+          </div>
+
+          <!-- RRG Viewport Container -->
+          <div class="rrg-viewport-container" id="rrgViewportContainer">
+            <!-- Canvas Overlay for Rendering -->
+            <canvas id="rrgCanvas"></canvas>
+
+            <!-- 4 Quadrants Static Watermark Overlays -->
+            <div class="quadrant-labels-overlay">
+              <!-- Top-Left: IMPROVING -->
+              <div class="quadrant-box improving">
+                <div class="quadrant-tag improving">
+                  <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor"><path d="M4 12l1.41 1.41L11 7.83V20h2V7.83l5.58 5.59L20 12l-8-8-8 8z"/></svg>
+                  IMPROVING
+                </div>
+                <span class="quadrant-desc">Lagging ➔ Leading (RS &lt; 100, Mom &gt; 100)</span>
+              </div>
+
+              <!-- Top-Right: LEADING -->
+              <div class="quadrant-box leading">
+                <div class="quadrant-tag leading">
+                  <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2L1 21h22L12 2zm0 3.99L19.53 19H4.47L12 5.99z"/></svg>
+                  LEADING
+                </div>
+                <span class="quadrant-desc">Market Outperformers (RS &gt; 100, Mom &gt; 100)</span>
+              </div>
+
+              <!-- Bottom-Left: LAGGING -->
+              <div class="quadrant-box lagging">
+                <div class="quadrant-tag lagging">
+                  <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor"><path d="M20 12l-1.41-1.41L13 16.17V4h-2v12.17l-5.58-5.59L4 12l8 8 8-8z"/></svg>
+                  LAGGING
+                </div>
+                <span class="quadrant-desc">Market Underperformers (RS &lt; 100, Mom &lt; 100)</span>
+              </div>
+
+              <!-- Bottom-Right: WEAKENING -->
+              <div class="quadrant-box weakening">
+                <div class="quadrant-tag weakening">
+                  <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor"><path d="M1 21h22L12 2 1 21zm12-3h-2v-2h2v2zm0-4h-2v-4h2v4z"/></svg>
+                  WEAKENING
+                </div>
+                <span class="quadrant-desc">Leading ➔ Lagging (RS &gt; 100, Mom &lt; 100)</span>
+              </div>
+            </div>
+
+            <!-- Dynamic Axis Labels -->
+            <div class="rrg-axis-labels">
+              <span class="axis-label-x">Relative Strength (RS-Ratio vs NIFTY 500) ➔</span>
+              <span class="axis-label-y">Relative Momentum (RS-Momentum) ➔</span>
+            </div>
+
+            <!-- Origin Watermark -->
+            <div class="origin-watermark">Origin (100, 100)</div>
+          </div>
+
+          <!-- RRG Footer Bar / Legend -->
+          <div class="rrg-footer-bar">
+            <div class="rrg-legend-items">
+              <div class="legend-item"><span class="legend-color-dot" style="background:var(--green-primary);"></span> Leading</div>
+              <div class="legend-item"><span class="legend-color-dot" style="background:var(--improving-primary);"></span> Improving</div>
+              <div class="legend-item"><span class="legend-color-dot" style="background:var(--amber-primary);"></span> Weakening</div>
+              <div class="legend-item"><span class="legend-color-dot" style="background:var(--red-primary);"></span> Lagging</div>
+            </div>
+            <div style="font-size:11px; color:var(--text-muted);">
+              Clockwise Rotation Vector · Click any node for constituent breakdown
+            </div>
+          </div>
+        </div>
+
+        <!-- Right: Section 3.F Sector Leadership Panel -->
+        <div class="leadership-panel">
+          <div class="panel-header-row">
+            <span class="panel-title">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 20V10M12 20V4M6 20v-6"/></svg>
+              Sector Leadership
+            </span>
+            <span style="font-size:10px; color:var(--gold-light); font-family:var(--font-mono); font-weight:700;">RANKED METRICS</span>
+          </div>
+
+          <!-- Leadership Groups Container populated by app.js -->
+          <div class="leadership-groups" id="leadershipGroupsContainer">
+            <!-- Rendered via JS -->
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         SECTION: SECTOR FORWARD OUTLOOK ENGINE (PROBABILISTIC ROTATION OUTLOOK)
+         ====================================================================== -->
+    <section id="forwardOutlookSection">
+      <div class="section-header">
+        <div class="section-title-wrap">
+          <div class="section-accent-line"></div>
+          <div>
+            <h2 class="section-title">Sector Forward Outlook Engine</h2>
+            <span class="section-subtitle">Multi-horizon probabilistic relative strength & sector leadership (1W · 1M · 3M)</span>
+          </div>
+        </div>
+        <div class="section-actions">
+          <span style="font-size:11px; color:var(--gold-light); font-family:var(--font-mono);">Walk-Forward Validation · Zero Lookahead Leakage</span>
+        </div>
+      </div>
+
+      <!-- 3 Horizon Cards: 1W, 1M, 3M -->
+      <div class="outlook-horizons-grid" id="outlookHorizonsContainer">
+        <!-- Rendered dynamically by outlook-engine.js -->
+      </div>
+
+      <!-- Consolidated Comparison Matrix -->
+      <div class="outlook-matrix-container">
+        <div class="outlook-matrix-toolbar">
+          <div class="matrix-toolbar-left">
+            <span style="font-size:11px; font-weight:700; color:var(--text-bright); text-transform:uppercase; letter-spacing:0.04em;">Consolidated Horizon Comparison Matrix</span>
+            <span style="color:var(--border-strong);">|</span>
+            <button class="conviction-filter-btn active" data-conviction="ALL">All Sectors (16)</button>
+            <button class="conviction-filter-btn" data-conviction="HIGH_CONVICTION_LEADER">Leaders</button>
+            <button class="conviction-filter-btn" data-conviction="EMERGING_STRENGTH">Emerging</button>
+            <button class="conviction-filter-btn" data-conviction="NEUTRAL_CONSOLIDATION">Neutral</button>
+            <button class="conviction-filter-btn" data-conviction="RELATIVE_LAGGARD">Laggards</button>
+          </div>
+          <div class="matrix-toolbar-right">
+            <input type="text" id="outlookMatrixSearch" class="matrix-search-input" placeholder="Filter sector...">
+          </div>
+        </div>
+
+        <div class="table-responsive">
+          <table class="outlook-matrix-table" id="outlookMatrixTable">
+            <thead>
+              <tr>
+                <th data-sort="sector_name">Sector / Category ↕</th>
+                <th>Quadrant</th>
+                <th data-sort="composite_score">Comp Score ↕</th>
+                <th data-sort="score_1w">1W Outlook (5D) ↕</th>
+                <th data-sort="score_1m">1M Outlook (20D) ↕</th>
+                <th data-sort="score_3m">3M Outlook (60D) ↕</th>
+                <th data-sort="composite_outlook_score">Conviction ↕</th>
+                <th>Actions</th>
+              </tr>
+            </thead>
+            <tbody id="outlookMatrixTableBody">
+              <!-- Rendered dynamically by outlook-engine.js -->
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         SECTION 3.D: SECTOR PERFORMANCE HEATMAP
+         ====================================================================== -->
+    <section id="heatmapSection">
+      <div class="section-header">
+        <div class="section-title-wrap">
+          <div class="section-accent-line"></div>
+          <div>
+            <h2 class="section-title">Sector Performance Heatmap</h2>
+            <span class="section-subtitle">Multi-horizon performance matrix (1D, 1W, 1M, 3M, 6M, 1Y)</span>
+          </div>
+        </div>
+        <div class="section-actions">
+          <div class="heatmap-view-controls">
+            <label style="font-size:11px; color:var(--text-secondary); display:flex; align-items:center; gap:6px; cursor:pointer;">
+              <input type="checkbox" id="heatmapAlphaToggle" style="cursor:pointer;">
+              <span>Alpha View (vs NIFTY 500)</span>
+            </label>
+            <span style="color:var(--border-strong);">|</span>
+            <span style="font-size:11px; color:var(--text-muted);">Sort By:</span>
+            <select id="heatmapSortSelect" style="padding:2px 8px; font-size:11px;">
+              <option value="1W" selected>1-Week Return</option>
+              <option value="1D">1-Day Return</option>
+              <option value="1M">1-Month Return</option>
+              <option value="3M">3-Month Return</option>
+              <option value="6M">6-Month Return</option>
+              <option value="1Y">1-Year Return</option>
+            </select>
+          </div>
+        </div>
+      </div>
+
+      <div class="heatmap-panel">
+        <div class="heatmap-grid-container">
+          <table class="heatmap-matrix-table">
+            <thead>
+              <tr>
+                <th style="width:40px;">Rank</th>
+                <th>Sector Name & Weight</th>
+                <th>Quadrant Status</th>
+                <th style="text-align:right;">1 Day</th>
+                <th style="text-align:right;">1 Week</th>
+                <th style="text-align:right;">1 Month</th>
+                <th style="text-align:right;">3 Months</th>
+                <th style="text-align:right;">6 Months</th>
+                <th style="text-align:right;">1 Year</th>
+              </tr>
+            </thead>
+            <tbody id="heatmapTableBody">
+              <!-- Rendered via JS -->
+            </tbody>
+          </table>
+        </div>
+
+        <!-- Heatmap Intensity Scale Bar -->
+        <div class="heatmap-scale-bar">
+          <span>&lt; -5%</span>
+          <div class="scale-gradient-track">
+            <div class="scale-segment" style="background:rgba(255, 75, 85, 0.40);"></div>
+            <div class="scale-segment" style="background:rgba(255, 75, 85, 0.28);"></div>
+            <div class="scale-segment" style="background:rgba(255, 75, 85, 0.18);"></div>
+            <div class="scale-segment" style="background:rgba(255, 75, 85, 0.08);"></div>
+            <div class="scale-segment" style="background:rgba(255, 255, 255, 0.05);"></div>
+            <div class="scale-segment" style="background:rgba(0, 192, 118, 0.08);"></div>
+            <div class="scale-segment" style="background:rgba(0, 192, 118, 0.18);"></div>
+            <div class="scale-segment" style="background:rgba(0, 192, 118, 0.28);"></div>
+            <div class="scale-segment" style="background:rgba(0, 192, 118, 0.40);"></div>
+          </div>
+          <span>&gt; +5%</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         SECTION 3.E: SECTOR RANKING TABLE
+         ====================================================================== -->
+    <section id="rankingTableSection">
+      <div class="section-header">
+        <div class="section-title-wrap">
+          <div class="section-accent-line"></div>
+          <div>
+            <h2 class="section-title">Institutional Sector Rankings</h2>
+            <span class="section-subtitle">Relative strength, momentum velocity, market breadth & trend trajectories</span>
+          </div>
+        </div>
+        <div class="section-actions">
+          <button class="btn-secondary" id="exportCsvBtn" title="Export Table Data to CSV">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+            Export CSV
+          </button>
+        </div>
+      </div>
+
+      <div class="table-panel">
+        <!-- Table Filter & Search Toolbar -->
+        <div class="table-toolbar">
+          <div class="filter-pills" id="quadrantFilterPills">
+            <button class="filter-pill active" data-quadrant="ALL">ALL (16)</button>
+            <button class="filter-pill" data-quadrant="LEADING">LEADING (9)</button>
+            <button class="filter-pill" data-quadrant="IMPROVING">IMPROVING (0)</button>
+            <button class="filter-pill" data-quadrant="WEAKENING">WEAKENING (1)</button>
+            <button class="filter-pill" data-quadrant="LAGGING">LAGGING (6)</button>
+          </div>
+
+          <div class="table-actions">
+            <input type="text" id="sectorSearchInput" class="table-search-input" placeholder="Filter sector name, symbol...">
+          </div>
+        </div>
+
+        <!-- Table Viewport -->
+        <div class="table-scroll-container">
+          <table class="fin-table" id="sectorRankingTable">
+            <thead>
+              <tr>
+                <th data-sort="rank" style="width:40px;">Rank</th>
+                <th data-sort="name">Sector & Symbol</th>
+                <th data-sort="quadrant">Quadrant Status</th>
+                <th data-sort="current_rs_ratio" class="text-right sort-desc">RS-Ratio (Strength)</th>
+                <th data-sort="current_rs_momentum" class="text-right">RS-Mom (Velocity)</th>
+                <th data-sort="breadth">Breadth (&gt;50 DMA)</th>
+                <th data-sort="1w" class="text-right">1W Return</th>
+                <th data-sort="1m" class="text-right">1M Return</th>
+                <th data-sort="rotation_heading" class="text-center">Trend Vector</th>
+                <th class="text-right">Actions</th>
+              </tr>
+            </thead>
+            <tbody id="sectorTableBody">
+              <!-- Rendered via JS -->
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         SECTION 3.H: STOCK LEADERSHIP TABLE
+         ====================================================================== -->
+    <section id="stockLeadershipSection">
+      <div class="section-header">
+        <div class="section-title-wrap">
+          <div class="section-accent-line"></div>
+          <div>
+            <h2 class="section-title">Stock Leadership Engine</h2>
+            <span class="section-subtitle">Constituent leadership within top sectors (Relative Strength & Institutional Volume)</span>
+          </div>
+        </div>
+        <div class="section-actions">
+          <span style="font-size:11px; color:var(--text-muted);">Universe: Top-Weighted Liquid Constituents</span>
+        </div>
+      </div>
+
+      <div class="table-panel">
+        <div class="table-toolbar">
+          <div style="display:flex; align-items:center; gap:8px;">
+            <span style="font-size:11px; color:var(--text-muted); text-transform:uppercase; font-weight:600;">Sector Filter:</span>
+            <select id="stockSectorSelect" style="padding:4px 10px; font-size:11px; color:var(--gold-light);">
+              <!-- Populated via JS -->
+            </select>
+          </div>
+
+          <div class="table-actions">
+            <input type="text" id="stockSearchInput" class="table-search-input" placeholder="Search symbol or name (e.g. INFY, TATAMOTORS)...">
+          </div>
+        </div>
+
+        <div class="table-scroll-container">
+          <table class="fin-table" id="stockLeadershipTable">
+            <thead>
+              <tr>
+                <th data-sort="rank" style="width:40px;">Rank</th>
+                <th data-sort="symbol">Stock Symbol & Company</th>
+                <th data-sort="sector_name">Parent Sector</th>
+                <th data-sort="price" class="text-right">LTP (₹)</th>
+                <th data-sort="change_1d" class="text-right">1D Change</th>
+                <th data-sort="rs_score" class="text-right sort-desc">RS Score</th>
+                <th data-sort="momentum_score" class="text-right">Momentum</th>
+                <th data-sort="volume_ratio_20d">Volume Trend</th>
+                <th>Leadership Status</th>
+              </tr>
+            </thead>
+            <tbody id="stockTableBody">
+              <!-- Rendered via JS -->
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         SECTION 3.I: ROTATION INSIGHTS PANEL
+         ====================================================================== -->
+    <section id="insightsSection">
+      <div class="section-header">
+        <div class="section-title-wrap">
+          <div class="section-accent-line"></div>
+          <div>
+            <h2 class="section-title">Institutional Rotation Insights & Alerts</h2>
+            <span class="section-subtitle">Quantitative research signals, momentum transitions & capital flow shifts</span>
+          </div>
+        </div>
+        <div class="section-actions">
+          <span class="demo-data-badge" style="font-size:10px; padding:2px 8px;">RESEARCH DEMO SIGNALS</span>
+        </div>
+      </div>
+
+      <!-- Insights Grid Container populated by insights.js -->
+      <div class="insights-grid" id="insightsContainer">
+        <!-- Rendered via JS -->
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ========================================================================
+       SECTION 3.G: SECTOR DETAIL SLIDING DRAWER / MODAL
+       ======================================================================== -->
+  <div class="sector-drawer-overlay" id="sectorDrawerOverlay">
+    <div class="sector-drawer" id="sectorDrawer">
+      <!-- Populated dynamically by detail-modal.js -->
+    </div>
+  </div>
+
+  <!-- Sector Forward Outlook Detail Modal -->
+  <div class="outlook-modal-overlay" id="outlookModalOverlay">
+    <div class="outlook-modal-content" id="outlookModalContent">
+      <!-- Populated dynamically by outlook-engine.js -->
+    </div>
+  </div>
+
+  <!-- Interactive Floating Tooltip -->
+  <div class="terminal-tooltip" id="terminalTooltip"></div>
+
+  <!-- ========================================================================
+       TERMINAL FOOTER
+       ======================================================================== -->
+  <footer class="terminal-footer">
+    <div class="footer-content">
+      <div class="footer-disclaimer">
+        <strong>DATA DISCLOSURE & METHODOLOGY:</strong> Market analytics and sector rotation models are powered exclusively by official National Stock Exchange of India (NSE) End-of-Day Bhavcopy archives and sectoral index feeds. Quantitative calculations utilize JdK-style Relative Rotation Graphs (RRG) benchmarked against the NIFTY 500 Index. All market observations represent End-of-Day settled session data.
+      </div>
+      <div class="footer-brand">
+        <span style="font-weight:700; color:var(--text-bright);">MITS 360°</span>
+        <span style="color:var(--gold-dim);">|</span>
+        <span>Institutional Market Intelligence Terminal · Official NSE EOD Data</span>
+      </div>
+    </div>
+  </footer>
+
+</div>
+
+<!-- Official EOD Data Bundle (Ensures zero-friction offline / file:// protocol loading) -->
+<script src="data/eod-data-bundle.js"></script>
+<script src="data/demo-data-bundle.js"></script>
+
+<!-- Terminal Engines & Controllers -->
+<script src="js/rrg-engine.js"></script>
+<script src="js/heatmap-engine.js"></script>
+<script src="js/table-engine.js"></script>
+<script src="js/outlook-engine.js"></script>
+<script src="js/detail-modal.js"></script>
+<script src="js/insights.js"></script>
+<script src="js/app.js"></script>
+
+</body>
+</html>

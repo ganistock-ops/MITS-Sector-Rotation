@@ -1,0 +1,99 @@
+{
+  "total_trading_sessions": 260,
+  "total_index_sessions": 260,
+  "earliest_date": "2025-10-30",
+  "latest_date": "2026-11-19",
+  "total_ohlcv_records": 784600,
+  "average_records_per_session": 3017.7,
+  "recent_session_coverage": [
+    {
+      "date": "2026-11-19",
+      "nifty500_symbols_present": 497,
+      "pct_coverage": 99.4
+    },
+    {
+      "date": "2026-11-18",
+      "nifty500_symbols_present": 497,
+      "pct_coverage": 99.4
+    },
+    {
+      "date": "2026-11-17",
+      "nifty500_symbols_present": 497,
+      "pct_coverage": 99.4
+    },
+    {
+      "date": "2026-11-16",
+      "nifty500_symbols_present": 497,
+      "pct_coverage": 99.4
+    },
+    {
+      "date": "2026-11-13",
+      "nifty500_symbols_present": 497,
+      "pct_coverage": 99.4
+    },
+    {
+      "date": "2026-11-12",
+      "nifty500_symbols_present": 497,
+      "pct_coverage": 99.4
+    },
+    {
+      "date": "2026-11-11",
+      "nifty500_symbols_present": 497,
+      "pct_coverage": 99.4
+    },
+    {
+      "date": "2026-11-09",
+      "nifty500_symbols_present": 497,
+      "pct_coverage": 99.4
+    },
+    {
+      "date": "2026-11-06",
+      "nifty500_symbols_present": 497,
+      "pct_coverage": 99.4
+    },
+    {
+      "date": "2026-11-05",
+      "nifty500_symbols_present": 497,
+      "pct_coverage": 99.4
+    }
+  ],
+  "horizon_sufficiency": {
+    "1W_horizon": {
+      "required_sessions": 5,
+      "available_sessions": 260,
+      "status": "PASS",
+      "notes": "Sufficient for 1-Week relative returns & short-term momentum"
+    },
+    "1M_horizon": {
+      "required_sessions": 21,
+      "available_sessions": 260,
+      "status": "PASS",
+      "notes": "Requires ~21 trading sessions for 1-Month rolling return"
+    },
+    "3M_horizon": {
+      "required_sessions": 63,
+      "available_sessions": 260,
+      "status": "PASS",
+      "notes": "Requires ~63 trading sessions for quarterly rotation"
+    },
+    "6M_horizon": {
+      "required_sessions": 125,
+      "available_sessions": 260,
+      "status": "PASS",
+      "notes": "Requires ~125 trading sessions for semi-annual rotation"
+    },
+    "1Y_horizon": {
+      "required_sessions": 250,
+      "available_sessions": 260,
+      "status": "PASS",
+      "notes": "Requires strictly 250 trading sessions (Available: 260 sessions; 3 sessions below 250 threshold)"
+    },
+    "RRG_coordinates": {
+      "required_sessions": 28,
+      "available_sessions": 260,
+      "status": "PASS",
+      "notes": "Minimum required for initial JdK RS-Ratio & RS-Momentum calculation"
+    }
+  },
+  "last_computed_at": "2026-11-19T15:50:18.988235"
+}

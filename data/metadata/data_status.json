@@ -1,0 +1,15 @@
+{
+  "system": "MITS 360\u00b0 Institutional Sector Rotation Intelligence",
+  "phase": "PHASE 2 - NSE 500 DATA FOUNDATION ENGINE",
+  "status": "OPERATIONAL",
+  "latest_bhavcopy_date": "2026-11-19",
+  "total_trading_sessions_stored": 260,
+  "total_index_sessions_stored": 260,
+  "total_indices_tracked": 19,
+  "nifty500_universe_count": 501,
+  "verified_sector_mappings_count": 495,
+  "last_bhavcopy_download_time": "2026-11-19T15:49:32.408224",
+  "data_source": "Official NSE EOD Bhavcopy (UDiFF Format) & NSE Indices Publications",
+  "disclaimer": "Official historical and EOD exchange data processed strictly for MITS 360\u00b0 intelligence engine.",
+  "last_pipeline_run": "2026-11-19T15:50:17.308699"
+}

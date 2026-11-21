@@ -1,0 +1,140 @@
+/* ==========================================================================
+   MITS 360° - SECTOR PERFORMANCE HEATMAP STYLES
+   ========================================================================== */
+
+.heatmap-panel {
+  background-color: var(--bg-card);
+  border: 1px solid var(--border-default);
+  border-radius: var(--radius-md);
+  padding: var(--space-lg);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+}
+
+.heatmap-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: var(--space-md);
+}
+
+.heatmap-view-controls {
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+}
+
+.heatmap-grid-container {
+  overflow-x: auto;
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-sm);
+  background-color: var(--bg-secondary);
+}
+
+.heatmap-matrix-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: var(--text-xs);
+  text-align: left;
+}
+
+.heatmap-matrix-table th {
+  background-color: var(--bg-tertiary);
+  color: var(--text-muted);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  padding: 10px 14px;
+  border-bottom: 1px solid var(--border-default);
+  border-right: 1px solid var(--border-subtle);
+  user-select: none;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.heatmap-matrix-table th:last-child {
+  border-right: none;
+}
+
+.heatmap-matrix-table th:hover {
+  color: var(--gold-light);
+}
+
+.heatmap-matrix-table td {
+  padding: 8px 12px;
+  border-bottom: 1px solid var(--border-subtle);
+  border-right: 1px solid var(--border-subtle);
+  white-space: nowrap;
+  vertical-align: middle;
+}
+
+.heatmap-matrix-table td:last-child {
+  border-right: none;
+}
+
+.heatmap-matrix-table tbody tr:hover td {
+  background-color: var(--bg-card-hover);
+}
+
+.heatmap-sector-cell {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.heatmap-cell-val {
+  font-family: var(--font-mono);
+  font-weight: 700;
+  font-size: var(--text-xs);
+  text-align: right;
+  padding: 6px 10px;
+  border-radius: var(--radius-xs);
+  display: block;
+  transition: transform var(--transition-fast);
+}
+
+.heatmap-cell-val:hover {
+  transform: scale(1.04);
+}
+
+/* Color Scale Gradations (Quantitative Financial Scale) */
+.heat-pos-4 { background: rgba(0, 192, 118, 0.40); color: #ffffff; }
+.heat-pos-3 { background: rgba(0, 192, 118, 0.28); color: #75f8bf; }
+.heat-pos-2 { background: rgba(0, 192, 118, 0.18); color: #4ade80; }
+.heat-pos-1 { background: rgba(0, 192, 118, 0.08); color: #86efac; }
+
+.heat-neutral { background: rgba(255, 255, 255, 0.03); color: var(--text-muted); }
+
+.heat-neg-1 { background: rgba(255, 75, 85, 0.08); color: #fca5a5; }
+.heat-neg-2 { background: rgba(255, 75, 85, 0.18); color: #f87171; }
+.heat-neg-3 { background: rgba(255, 75, 85, 0.28); color: #ef4444; }
+.heat-neg-4 { background: rgba(255, 75, 85, 0.40); color: #ffffff; }
+
+/* Heatmap Legend Scale Bar */
+.heatmap-scale-bar {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 8px;
+  font-size: 10px;
+  color: var(--text-muted);
+  padding-top: var(--space-xs);
+}
+
+.scale-gradient-track {
+  display: flex;
+  width: 180px;
+  height: 8px;
+  border-radius: var(--radius-xs);
+  overflow: hidden;
+  border: 1px solid var(--border-subtle);
+}
+
+.scale-segment {
+  flex: 1;
+  height: 100%;
+}

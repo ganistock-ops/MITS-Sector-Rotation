@@ -1,0 +1,65 @@
+name: MITS 360° Sector Rotation - Daily Ephemeral EOD Pipeline
+
+on:
+  schedule:
+    # Trigger at 19:00 IST (13:30 UTC) Monday through Friday (post market settlement)
+    - cron: '30 13 * * 1-5'
+  workflow_dispatch: # Enable manual trigger from GitHub UI anytime
+
+concurrency:
+  group: sector-rotation-pipeline
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  run-pipeline:
+    name: Execute Ephemeral Ingestion & Quantitative Calculation
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+          cache: 'pip'
+
+      - name: Install Python Dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+
+      - name: Run Ephemeral EOD Quantitative Pipeline & Test Suite
+        run: |
+          python run_pipeline.py --mode daily
+
+      - name: Commit and Publish Approved JSON Feeds
+        run: |
+          git config --local user.email "github-actions[bot]@users.noreply.github.com"
+          git config --local user.name "github-actions[bot]"
+
+          # Stage ONLY approved production data feeds
+          git add data/sectors.json \
+                  data/stocks.json \
+                  data/insights.json \
+                  data/forward_outlook.json \
+                  data/eod-data-bundle.js \
+                  data/demo-data-bundle.js \
+                  data/metadata/phase3_validation_report.json
+
+          # Commit only if changes exist
+          if git diff --staged --quiet; then
+            echo "No data changes detected. Feeds already up to date."
+          else
+            LATEST_DATE=$(python -c "import json; data=json.load(open('data/sectors.json')); print(data.get('metadata', {}).get('latest_trade_date', 'EOD'))")
+            git commit -m "chore(data): automated EOD sector rotation update for ${LATEST_DATE} [skip ci]"
+            git push origin HEAD
+            echo "Successfully published updated EOD JSON feeds for ${LATEST_DATE}."
+          fi
