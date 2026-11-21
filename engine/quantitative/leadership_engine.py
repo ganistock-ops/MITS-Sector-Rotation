@@ -84,10 +84,10 @@ class LeadershipEngine:
         total_sessions = len(dates_sorted)
         latest_date = dates_sorted[-1]
 
-        # Pivot close and volume
-        pivot_close = ohlcv_df.pivot(index='trade_date', columns='symbol', values='close').sort_index()
-        pivot_vol = ohlcv_df.pivot(index='trade_date', columns='symbol', values='volume').sort_index()
-        pivot_high = ohlcv_df.pivot(index='trade_date', columns='symbol', values='high').sort_index()
+        # Pivot close and volume with forward-fill resilience for asynchronous feed updates
+        pivot_close = ohlcv_df.pivot(index='trade_date', columns='symbol', values='close').sort_index().ffill()
+        pivot_vol = ohlcv_df.pivot(index='trade_date', columns='symbol', values='volume').sort_index().fillna(0)
+        pivot_high = ohlcv_df.pivot(index='trade_date', columns='symbol', values='high').sort_index().ffill()
 
         sma_20_close = pivot_close.rolling(window=20, min_periods=20).mean()
         sma_20_vol = pivot_vol.rolling(window=20, min_periods=20).mean()

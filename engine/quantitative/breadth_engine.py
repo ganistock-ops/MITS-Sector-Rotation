@@ -67,8 +67,10 @@ class SectorBreadthEngine:
         latest_records = ohlcv_df[ohlcv_df['trade_date'] == latest_date].set_index('symbol')
 
         # Compute 20 DMA for each stock
-        # Pivot closing prices: trade_date index, symbol columns
-        close_pivot = ohlcv_df.pivot(index='trade_date', columns='symbol', values='close').sort_index()
+        # Pivot closing prices: trade_date index, symbol columns (forward-filled for feed resilience)
+        close_pivot = ohlcv_df.pivot(index='trade_date', columns='symbol', values='close').sort_index().ffill()
+        latest_close = close_pivot.iloc[-1]
+        prev_close_series = close_pivot.iloc[-2] if total_sessions >= 2 else latest_close
 
         sma_20 = close_pivot.rolling(window=20, min_periods=20).mean()
         latest_sma_20 = sma_20.iloc[-1]
@@ -86,7 +88,7 @@ class SectorBreadthEngine:
         for sec_id in sectors:
             constituents = map_df[map_df['sector_id'] == sec_id]['symbol'].tolist()
 
-            valid_stocks = [s for s in constituents if s in latest_records.index and pd.notna(latest_records.loc[s, 'close'])]
+            valid_stocks = [s for s in constituents if s in close_pivot.columns and pd.notna(latest_close.get(s))]
             denom = len(valid_stocks)
 
             if denom == 0:
@@ -111,7 +113,7 @@ class SectorBreadthEngine:
             for s in valid_stocks:
                 if s in latest_sma_20.index and pd.notna(latest_sma_20[s]):
                     above_20_denom += 1
-                    if latest_records.loc[s, 'close'] > latest_sma_20[s]:
+                    if latest_close[s] > latest_sma_20[s]:
                         above_20_count += 1
 
             pct_above_20 = round((above_20_count / max(1, above_20_denom)) * 100.0, 1) if above_20_denom > 0 else 0.0
@@ -121,7 +123,7 @@ class SectorBreadthEngine:
                 valid_50 = [s for s in valid_stocks if s in latest_sma_50.index and pd.notna(latest_sma_50[s])]
                 denom_50 = len(valid_50)
                 if denom_50 > 0:
-                    above_50_count = sum(1 for s in valid_50 if latest_records.loc[s, 'close'] > latest_sma_50[s])
+                    above_50_count = sum(1 for s in valid_50 if latest_close[s] > latest_sma_50[s])
                     pct_above_50 = round((above_50_count / denom_50) * 100.0, 1)
                 else:
                     pct_above_50 = 0.0
@@ -133,7 +135,7 @@ class SectorBreadthEngine:
                 valid_200 = [s for s in valid_stocks if s in latest_sma_200.index and pd.notna(latest_sma_200[s])]
                 denom_200 = len(valid_200)
                 if denom_200 > 0:
-                    above_200_count = sum(1 for s in valid_200 if latest_records.loc[s, 'close'] > latest_sma_200[s])
+                    above_200_count = sum(1 for s in valid_200 if latest_close[s] > latest_sma_200[s])
                     pct_above_200 = round((above_200_count / denom_200) * 100.0, 1)
                 else:
                     pct_above_200 = 0.0
@@ -145,8 +147,8 @@ class SectorBreadthEngine:
             declines = 0
             unchanged = 0
             for s in valid_stocks:
-                c = latest_records.loc[s, 'close']
-                pc = latest_records.loc[s, 'prev_close']
+                c = latest_close[s]
+                pc = prev_close_series.get(s, c)
                 if pd.notna(c) and pd.notna(pc):
                     if c > pc:
                         advances += 1
