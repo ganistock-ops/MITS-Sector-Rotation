@@ -45,14 +45,15 @@ jobs:
           git config --local user.email "github-actions[bot]@users.noreply.github.com"
           git config --local user.name "github-actions[bot]"
 
-          # Stage ONLY approved production data feeds
+          # Stage ONLY approved production data feeds & daily index archives
           git add data/sectors.json \
                   data/stocks.json \
                   data/insights.json \
                   data/forward_outlook.json \
                   data/eod-data-bundle.js \
                   data/demo-data-bundle.js \
-                  data/metadata/phase3_validation_report.json
+                  data/metadata/phase3_validation_report.json \
+                  data/processed/sectors/daily_indices_*.csv
 
           # Commit only if changes exist
           if git diff --staged --quiet; then

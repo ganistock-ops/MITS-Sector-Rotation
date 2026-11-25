@@ -55,18 +55,24 @@ class IndexDownloader:
         self.session.headers.update(DEFAULT_HEADERS)
 
     def is_date_already_downloaded(self, target_date: date) -> bool:
-        """Checks if index closing data for target_date is already stored."""
-        conn = get_connection()
-        cursor = conn.cursor()
-        cursor.execute("SELECT COUNT(*) FROM daily_indices_ohlcv WHERE trade_date = ?;", (target_date.strftime("%Y-%m-%d"),))
-        cnt = cursor.fetchone()[0]
-        conn.close()
-        return cnt >= 15
+        """Checks if index closing data for target_date is already stored in CSV or SQLite."""
+        csv_path = PROCESSED_SECTORS_DIR / f"daily_indices_{target_date.strftime('%Y%m%d')}.csv"
+        if csv_path.exists() and csv_path.stat().st_size > 500:
+            return True
+        try:
+            conn = get_connection()
+            cursor = conn.cursor()
+            cursor.execute("SELECT COUNT(*) FROM daily_indices_ohlcv WHERE trade_date = ?;", (target_date.strftime("%Y-%m-%d"),))
+            cnt = cursor.fetchone()[0]
+            conn.close()
+            return cnt >= 15
+        except Exception:
+            return False
 
     def download_and_process_date(self, target_date: date) -> Optional[List[Dict[str, Any]]]:
         """
         Downloads ind_close_all_{ddMMyyyy}.csv for target_date,
-        extracts Nifty 500 and all 16 sector indices, and stores them in SQLite.
+        extracts Nifty 500 and all 16 sector indices, and stores them in SQLite and CSV.
         """
         if target_date.weekday() >= 5:
             return None
@@ -83,7 +89,11 @@ class IndexDownloader:
             try:
                 resp = self.session.get(url, timeout=REQUEST_TIMEOUT)
                 if resp.status_code == 200 and len(resp.content) > 500:
-                    csv_content = resp.text
+                    text = resp.text.strip()
+                    # Skip HTML error pages (e.g. 404 disguised as 200 by niftyindices.com)
+                    if text.startswith("<!DOCTYPE") or text.startswith("<html") or "Index Name" not in text:
+                        continue
+                    csv_content = text
                     logger.debug(f"Downloaded ind_close_all from {url}")
                     break
             except Exception as e:
@@ -160,7 +170,10 @@ class IndexDownloader:
                 records.append(rec)
 
             if records:
-                upsert_daily_indices_ohlcv(records)
+                try:
+                    upsert_daily_indices_ohlcv(records)
+                except Exception as e:
+                    logger.debug(f"DB upsert skipped (in-memory mode or uninitialized db): {e}")
 
                 # Save processed snapshot
                 out_path = PROCESSED_SECTORS_DIR / f"daily_indices_{target_date.strftime('%Y%m%d')}.csv"

@@ -165,6 +165,53 @@ class EphemeralDataDownloader:
         Retains the latest target_sessions sessions.
         """
         logger.info("Loading official NSE Sectoral Indices & Benchmark history...")
+
+        # 1. Identify missing recent dates between latest archive file and today (or target_dates)
+        existing_files = sorted(PROCESSED_SECTORS_DIR.glob("daily_indices_*.csv"))
+        latest_existing_dt = None
+        if existing_files:
+            try:
+                last_dt_str = existing_files[-1].stem.replace("daily_indices_", "")
+                latest_existing_dt = datetime.strptime(last_dt_str, "%Y%m%d").date()
+            except Exception:
+                latest_existing_dt = None
+
+        if latest_existing_dt is None:
+            latest_existing_dt = date.today() - timedelta(days=365)
+
+        # Build candidate date set to verify
+        dates_to_check = set()
+        curr = latest_existing_dt + timedelta(days=1)
+        today = date.today()
+        while curr <= today:
+            if curr.weekday() < 5:  # Monday through Friday
+                dates_to_check.add(curr)
+            curr += timedelta(days=1)
+
+        if target_dates:
+            for td_str in target_dates:
+                try:
+                    td = datetime.strptime(td_str, "%Y-%m-%d").date()
+                    if td.weekday() < 5 and td >= latest_existing_dt:
+                        dates_to_check.add(td)
+                except Exception:
+                    pass
+
+        # Attempt download for any missing trading days
+        for check_dt in sorted(list(dates_to_check)):
+            csv_path = PROCESSED_SECTORS_DIR / f"daily_indices_{check_dt.strftime('%Y%m%d')}.csv"
+            if not csv_path.exists():
+                logger.info(f"Missing sector index file for {check_dt.strftime('%Y-%m-%d')}. Attempting official NSE download...")
+                try:
+                    res = self.index_downloader.download_and_process_date(check_dt)
+                    if res:
+                        logger.info(f"✓ Backfilled official index close data for {check_dt.strftime('%Y-%m-%d')} ({len(res)} indices).")
+                    else:
+                        logger.info(f"No index data for {check_dt.strftime('%Y-%m-%d')} (likely trading holiday or non-trading day).")
+                except Exception as e:
+                    logger.warning(f"Error checking index download for {check_dt}: {e}")
+
+        # 2. Reload all processed sector files
         processed_files = sorted(PROCESSED_SECTORS_DIR.glob("daily_indices_*.csv"))
         if not processed_files:
             raise FileNotFoundError(f"No processed sector index files found in {PROCESSED_SECTORS_DIR}")
@@ -289,11 +336,11 @@ class EphemeralDataDownloader:
         # Step 2: Bhavcopy Sync
         df_stocks, bhav_res = self.synchronize_with_latest_bhavcopy(df_stocks)
 
-        # Step 3: Indices OHLCV
-        df_indices = self.load_or_update_indices_history()
+        # Step 3: Indices OHLCV (synchronized with available stock dates)
+        stock_dates = sorted(df_stocks["trade_date"].unique().tolist())
+        df_indices = self.load_or_update_indices_history(target_dates=stock_dates)
 
         # Step 4: Validate alignment & select latest target_sessions common trading dates
-        stock_dates = sorted(df_stocks["trade_date"].unique().tolist())
         idx_dates = sorted(df_indices["trade_date"].unique().tolist())
         common_dates = sorted(list(set(stock_dates).intersection(set(idx_dates))))
 
