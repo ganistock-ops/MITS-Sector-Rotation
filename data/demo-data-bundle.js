@@ -28,7 +28,7 @@ window.MITS_EOD_DATA = {
       "6M": 6.57,
       "1Y": 1.06
     },
-    "calculated_at": "2026-11-25T12:46:51.724972"
+    "calculated_at": "2026-11-25T13:25:51.901619"
   },
   "sectors": [
     {
@@ -11043,12 +11043,12 @@ window.MITS_EOD_DATA = {
     "system": "MITS 360\u00b0 Sector Forward Outlook Engine",
     "version": "1.0.0",
     "product": "Sector Forward Outlook Intelligence",
-    "generated_at": "2026-11-25T12:46:51.720620",
+    "generated_at": "2026-11-25T13:25:51.897152",
     "latest_trade_date": "2026-11-20",
     "benchmark": "NIFTY 500",
     "total_sectors_evaluated": 16,
     "historical_sessions_analyzed": 260,
-    "execution_time_seconds": 2.79,
+    "execution_time_seconds": 2.84,
     "data_status": "AUTHENTIC_QUANTITATIVE_OUTLOOK",
     "disclaimer": "Forward outlooks represent historical-data-based probabilistic estimates, not guaranteed future performance forecasts."
   },
