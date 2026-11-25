@@ -153,7 +153,7 @@
           "rs_ratio": 100.86,
           "rs_momentum": 99.63,
           "signal": "Weakening Rollover (RS-Momentum: 99.63)",
-          "summary": "Nifty Realty Index is undergoing momentum deceleration (RS-Momentum: 99.63). While RS-Ratio remains above 100 (100.86), breadth is contracting with only 90.9% of constituents above their 20 DMA.",
+          "summary": "Nifty Realty Index is undergoing momentum deceleration (RS-Momentum: 99.63). While RS-Ratio remains above 100 (100.86), breadth is contracting with only 92.3% of constituents above their 20 DMA.",
           "conviction": "EARLY SIGNAL (1d - Pending Streak Confirmation)",
           "signal_quality": {
             "symbol": "NIFTY REALTY",
@@ -188,8 +188,8 @@
           "heading_angle": "44\u00b0 (Positive North-East)",
           "rs_ratio": 102.31,
           "rs_momentum": 102.19,
-          "signal": "Leading Quadrant Confirmation (Score: 73.4)",
-          "summary": "Nifty Healthcare Index anchors primary sector leadership with a Composite Strength Score of 73.4/100. RS-Ratio (102.31) and RS-Momentum (102.19) are mutually supportive. Participation breadth stands at 82.5%.",
+          "signal": "Leading Quadrant Confirmation (Score: 75.3)",
+          "summary": "Nifty Healthcare Index anchors primary sector leadership with a Composite Strength Score of 75.3/100. RS-Ratio (102.31) and RS-Momentum (102.19) are mutually supportive. Participation breadth stands at 90.0%.",
           "conviction": "CONFIRMED (2d Streak + Positive Vector)",
           "signal_quality": {
             "symbol": "NIFTY HEALTHCARE",
@@ -216,8 +216,8 @@
           "heading_angle": "25\u00b0 (Positive North-East)",
           "rs_ratio": 102.21,
           "rs_momentum": 101.39,
-          "signal": "Leading Quadrant Confirmation (Score: 70.8)",
-          "summary": "Nifty FMCG Index anchors primary sector leadership with a Composite Strength Score of 70.8/100. RS-Ratio (102.21) and RS-Momentum (101.39) are mutually supportive. Participation breadth stands at 76.8%.",
+          "signal": "Leading Quadrant Confirmation (Score: 70.3)",
+          "summary": "Nifty FMCG Index anchors primary sector leadership with a Composite Strength Score of 70.3/100. RS-Ratio (102.21) and RS-Momentum (101.39) are mutually supportive. Participation breadth stands at 75.0%.",
           "conviction": "CONFIRMED (7d Streak + Positive Vector)",
           "signal_quality": {
             "symbol": "NIFTY FMCG",
