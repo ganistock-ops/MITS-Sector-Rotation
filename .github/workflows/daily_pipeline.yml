@@ -2,8 +2,8 @@ name: MITS 360° Sector Rotation - Daily Ephemeral EOD Pipeline
 
 on:
   schedule:
-    # Trigger at 19:00 IST (13:30 UTC) Monday through Friday (post market settlement)
-    - cron: '30 13 * * 1-5'
+    # Trigger at 18:30 IST (13:00 UTC) Monday through Friday (post market settlement)
+    - cron: '0 13 * * 1-5'
   workflow_dispatch: # Enable manual trigger from GitHub UI anytime
 
 concurrency:
@@ -40,7 +40,7 @@ jobs:
         run: |
           python run_pipeline.py --mode daily
 
-      - name: Commit and Publish Approved JSON Feeds
+      - name: Commit and Publish Approved JSON Feeds (Source Repo)
         run: |
           git config --local user.email "github-actions[bot]@users.noreply.github.com"
           git config --local user.name "github-actions[bot]"
@@ -56,10 +56,58 @@ jobs:
 
           # Commit only if changes exist
           if git diff --staged --quiet; then
-            echo "No data changes detected. Feeds already up to date."
+            echo "No data changes detected. Feeds already up to date in source repo."
           else
             LATEST_DATE=$(python -c "import json; data=json.load(open('data/sectors.json')); print(data.get('metadata', {}).get('latest_trade_date', 'EOD'))")
             git commit -m "chore(data): automated EOD sector rotation update for ${LATEST_DATE} [skip ci]"
             git push origin HEAD
-            echo "Successfully published updated EOD JSON feeds for ${LATEST_DATE}."
+            echo "Successfully committed updated EOD JSON feeds for ${LATEST_DATE}."
           fi
+
+      - name: Publish Public Feeds to MITS-Sector-Rotation-Data
+        env:
+          DATA_REPO_TOKEN: ${{ secrets.DATA_REPO_TOKEN }}
+        run: |
+          if [ -z "$DATA_REPO_TOKEN" ]; then
+            echo "ERROR: DATA_REPO_TOKEN secret is not set!"
+            exit 1
+          fi
+
+          echo "Validating 4 JSON data feeds before publishing..."
+          python -c "
+          import json, os
+          feeds = ['sectors.json', 'stocks.json', 'insights.json', 'forward_outlook.json']
+          for f in feeds:
+              p = os.path.join('data', f)
+              if not os.path.exists(p) or os.path.getsize(p) == 0:
+                  raise ValueError(f'Feed {p} missing or empty!')
+              d = json.load(open(p))
+              if not isinstance(d, dict) or not d:
+                  raise ValueError(f'Feed {p} invalid JSON object!')
+          print('All 4 JSON feeds validated successfully!')
+          "
+
+          # Clone public data repository
+          git clone "https://x-access-token:${DATA_REPO_TOKEN}@github.com/ganistock-ops/MITS-Sector-Rotation-Data.git" public_data_repo
+          cd public_data_repo
+
+          mkdir -p data
+          cp ../data/sectors.json data/
+          cp ../data/stocks.json data/
+          cp ../data/insights.json data/
+          cp ../data/forward_outlook.json data/
+
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add data/
+
+          if git diff --staged --quiet; then
+            echo "Public data feeds in MITS-Sector-Rotation-Data are already up to date."
+          else
+            LATEST_DATE=$(python -c "import json; data=json.load(open('data/sectors.json')); print(data.get('metadata', {}).get('latest_trade_date', 'EOD'))")
+            git commit -m "chore(data): automated EOD sector rotation update for ${LATEST_DATE} [skip ci]"
+            git push origin main
+            echo "Successfully published updated EOD feeds to MITS-Sector-Rotation-Data for ${LATEST_DATE}."
+          fi
+          cd ..
+          rm -rf public_data_repo
