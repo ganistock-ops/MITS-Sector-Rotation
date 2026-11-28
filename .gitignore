@@ -15,6 +15,7 @@ data/cache/ephemeral_session.db*
 data/cache/
 data/raw/
 data/logs/
+data/metadata/local_sync_status.json
 *.parquet
 *.tmp
 *.log

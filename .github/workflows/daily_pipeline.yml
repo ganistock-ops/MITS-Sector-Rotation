@@ -2,8 +2,11 @@ name: MITS 360° Sector Rotation - Daily Ephemeral EOD Pipeline
 
 on:
   schedule:
-    # Trigger at 18:30 IST (13:00 UTC) Monday through Friday (post market settlement)
-    - cron: '0 13 * * 1-5'
+    # Multiple daily checkpoints to recover from delayed upstream EOD data:
+    # 13:00 UTC (18:30 IST), 15:30 UTC (21:00 IST), 18:00 UTC (23:30 IST) Monday-Friday
+    # 04:00 UTC (09:30 IST) Saturday (weekend catch-up for Friday's finalized EOD)
+    - cron: '0 13,15,18 * * 1-5'
+    - cron: '0 4 * * 6'
   workflow_dispatch: # Enable manual trigger from GitHub UI anytime
 
 concurrency:
@@ -45,7 +48,7 @@ jobs:
           git config --local user.email "github-actions[bot]@users.noreply.github.com"
           git config --local user.name "github-actions[bot]"
 
-          # Stage ONLY approved production data feeds & daily index archives
+          # Stage ONLY approved production data feeds & daily archives
           git add data/sectors.json \
                   data/stocks.json \
                   data/insights.json \
@@ -53,7 +56,8 @@ jobs:
                   data/eod-data-bundle.js \
                   data/demo-data-bundle.js \
                   data/metadata/phase3_validation_report.json \
-                  data/processed/sectors/daily_indices_*.csv
+                  data/processed/sectors/daily_indices_*.csv \
+                  data/processed/stocks/daily_bhavcopy_*.csv
 
           # Commit only if changes exist
           if git diff --staged --quiet; then

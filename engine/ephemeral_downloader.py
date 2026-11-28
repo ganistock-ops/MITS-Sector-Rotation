@@ -273,10 +273,13 @@ class EphemeralDataDownloader:
                 # Cache raw CSV
                 bhav_df.to_csv(BHAVCOPY_CSV_PATH, index=False)
 
+                universe_symbols = set(self.load_universe_symbols())
+                bhav_universe = bhav_df[bhav_df["symbol"].isin(universe_symbols)].copy()
+
                 # Cross-reference and update latest date records in df_stocks
                 mask = df_stocks["trade_date"] == b_date
                 if mask.any():
-                    bhav_map = bhav_df.set_index("symbol").to_dict("index")
+                    bhav_map = bhav_universe.set_index("symbol").to_dict("index")
                     for idx, row in df_stocks[mask].iterrows():
                         sym = row["symbol"]
                         if sym in bhav_map:
@@ -293,6 +296,16 @@ class EphemeralDataDownloader:
                             df_stocks.loc[idx, "delivery_pct"] = b_row.get("delivery_pct", 0.0)
 
                     logger.info(f"Successfully synchronized {mask.sum()} stocks on {b_date} with official NSE Bhavcopy delivery metrics.")
+                elif not bhav_universe.empty:
+                    # Yahoo Finance is delayed for b_date; backfill latest day directly from official NSE Bhavcopy
+                    logger.info(f"Date {b_date} not in Yahoo Finance stock data. Backfilling {len(bhav_universe)} official Bhavcopy equity records directly.")
+                    cols = [
+                        "symbol", "trade_date", "open", "high", "low", "close",
+                        "prev_close", "volume", "turnover", "num_trades", "delivery_qty", "delivery_pct"
+                    ]
+                    clean_bhav = bhav_universe[[c for c in cols if c in bhav_universe.columns]].copy()
+                    df_stocks = pd.concat([df_stocks, clean_bhav], ignore_index=True)
+                    logger.info(f"Successfully backfilled {len(clean_bhav)} stocks on {b_date} using official NSE Bhavcopy.")
             else:
                 logger.info("No new un-cached Bhavcopy found; utilizing existing validated OHLCV records.")
 

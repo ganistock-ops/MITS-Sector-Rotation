@@ -53,14 +53,20 @@ class BhavcopyDownloader:
         self.session.headers.update(DEFAULT_HEADERS)
 
     def is_date_already_downloaded(self, target_date: date) -> bool:
-        """Checks if a given trading date has already been successfully stored in the database."""
-        conn = get_connection()
-        cursor = conn.cursor()
-        cursor.execute("SELECT status FROM bhavcopy_downloads WHERE trade_date = ? AND status = 'SUCCESS'",
-                       (target_date.strftime("%Y-%m-%d"),))
-        row = cursor.fetchone()
-        conn.close()
-        return row is not None
+        """Checks if a given trading date has already been successfully stored in CSV or database."""
+        csv_path = PROCESSED_STOCKS_DIR / f"daily_bhavcopy_{target_date.strftime('%Y%m%d')}.csv"
+        if csv_path.exists() and csv_path.stat().st_size > 1000:
+            return True
+        try:
+            conn = get_connection()
+            cursor = conn.cursor()
+            cursor.execute("SELECT status FROM bhavcopy_downloads WHERE trade_date = ? AND status = 'SUCCESS'",
+                           (target_date.strftime("%Y-%m-%d"),))
+            row = cursor.fetchone()
+            conn.close()
+            return row is not None
+        except Exception:
+            return False
 
     def download_url_with_retry(self, url: str) -> Optional[bytes]:
         """Downloads binary content from a URL with exponential backoff retries."""
@@ -265,8 +271,20 @@ class BhavcopyDownloader:
 
         # Check if already processed
         if not force and self.is_date_already_downloaded(target_date):
-            logger.info(f"Date {date_str} already processed in database. Use force=True to reprocess.")
-            return {"trade_date": date_str, "status": "ALREADY_EXISTS"}
+            daily_csv_path = PROCESSED_STOCKS_DIR / f"daily_bhavcopy_{target_date.strftime('%Y%m%d')}.csv"
+            clean_records = []
+            if daily_csv_path.exists():
+                try:
+                    clean_records = pd.read_csv(daily_csv_path).to_dict("records")
+                except Exception as e:
+                    logger.debug(f"Could not read cached bhavcopy CSV {daily_csv_path}: {e}")
+            logger.info(f"Date {date_str} already processed. Loaded {len(clean_records)} cached equity records.")
+            return {
+                "trade_date": date_str,
+                "status": "ALREADY_EXISTS",
+                "equity_records": len(clean_records),
+                "clean_records": clean_records
+            }
 
         logger.info(f"Downloading EOD Bhavcopy for {date_str}...")
 
@@ -326,20 +344,27 @@ class BhavcopyDownloader:
             logger.warning(f"No valid equity records parsed for {date_str}")
             return None
 
-        # Store in SQLite database
-        inserted_count = upsert_daily_ohlcv(records)
+        # Store in SQLite database (safe if ephemeral table not yet initialized)
+        inserted_count = 0
+        try:
+            inserted_count = upsert_daily_ohlcv(records)
+        except Exception as e:
+            logger.debug(f"DB upsert_daily_ohlcv skipped (ephemeral/uninitialized DB): {e}")
 
-        # Record download audit
-        record_bhavcopy_download(
-            trade_date=date_str,
-            file_name=saved_file_name,
-            file_format=file_format,
-            record_count=total_raw,
-            eq_record_count=len(records),
-            file_size=len(zip_bytes),
-            status="SUCCESS",
-            checksum=checksum
-        )
+        # Record download audit (safe if ephemeral table not yet initialized)
+        try:
+            record_bhavcopy_download(
+                trade_date=date_str,
+                file_name=saved_file_name,
+                file_format=file_format,
+                record_count=total_raw,
+                eq_record_count=len(records),
+                file_size=len(zip_bytes),
+                status="SUCCESS",
+                checksum=checksum
+            )
+        except Exception as e:
+            logger.debug(f"DB record_bhavcopy_download skipped (ephemeral/uninitialized DB): {e}")
 
         # Save processed daily CSV snapshot
         daily_csv_path = PROCESSED_STOCKS_DIR / f"daily_bhavcopy_{target_date.strftime('%Y%m%d')}.csv"
@@ -352,5 +377,6 @@ class BhavcopyDownloader:
             "total_raw": total_raw,
             "equity_records": len(records),
             "stored_count": inserted_count,
-            "checksum": checksum
+            "checksum": checksum,
+            "clean_records": records
         }
