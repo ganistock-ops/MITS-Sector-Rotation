@@ -28,7 +28,7 @@ window.MITS_EOD_DATA = {
       "6M": 4.28,
       "1Y": -0.11
     },
-    "calculated_at": "2026-11-28T14:20:20.696104"
+    "calculated_at": "2026-11-29T02:03:45.887846"
   },
   "sectors": [
     {
@@ -9719,11 +9719,11 @@ window.MITS_EOD_DATA = {
       "price": 1813.9,
       "change_1d": 95.6,
       "change_1w": 110.55,
-      "change_1m": 0.14,
+      "change_1m": 100.28,
       "rs_score": 206.1,
-      "momentum_score": 153.8,
-      "volume_ratio_20d": 0.71,
-      "volume_trend": "Normal Liquidity",
+      "momentum_score": 152.6,
+      "volume_ratio_20d": 0.46,
+      "volume_trend": "Low Volume Consolidation",
       "leadership_status": "TREND CONTINUATION",
       "proximity_52w_high": 97.0,
       "above_20dma": true
@@ -11142,12 +11142,12 @@ window.MITS_EOD_DATA = {
     "system": "MITS 360\u00b0 Sector Forward Outlook Engine",
     "version": "1.0.0",
     "product": "Sector Forward Outlook Intelligence",
-    "generated_at": "2026-11-28T14:20:20.691446",
+    "generated_at": "2026-11-29T02:03:45.883160",
     "latest_trade_date": "2026-11-27",
     "benchmark": "NIFTY 500",
     "total_sectors_evaluated": 16,
     "historical_sessions_analyzed": 260,
-    "execution_time_seconds": 2.91,
+    "execution_time_seconds": 2.01,
     "data_status": "AUTHENTIC_QUANTITATIVE_OUTLOOK",
     "disclaimer": "Forward outlooks represent historical-data-based probabilistic estimates, not guaranteed future performance forecasts."
   },
