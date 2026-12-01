@@ -3,12 +3,12 @@
     "system": "MITS 360\u00b0 Sector Forward Outlook Engine",
     "version": "1.0.0",
     "product": "Sector Forward Outlook Intelligence",
-    "generated_at": "2026-11-30T12:44:27.570875",
+    "generated_at": "2026-12-01T03:41:35.883101",
     "latest_trade_date": "2026-11-30",
     "benchmark": "NIFTY 500",
     "total_sectors_evaluated": 16,
     "historical_sessions_analyzed": 260,
-    "execution_time_seconds": 1.62,
+    "execution_time_seconds": 2.85,
     "data_status": "AUTHENTIC_QUANTITATIVE_OUTLOOK",
     "disclaimer": "Forward outlooks represent historical-data-based probabilistic estimates, not guaranteed future performance forecasts."
   },
@@ -62,7 +62,7 @@
           "rationale": {
             "rs_driver": "Positive relative strength baseline (RS-Ratio 100.6), holding above the 100.0 benchmark threshold.",
             "momentum_driver": "Rotation vector points North-East (Accelerating) at 40.1\u00b0 with velocity of 2.81. RS-Momentum stands at 100.7.",
-            "breadth_driver": "Broad constituent breadth with 72.0% of sector stocks trading above their 20 DMA (A/D: 20:5).",
+            "breadth_driver": "Broad constituent breadth with 72.0% of sector stocks trading above their 20 DMA (A/D: 15:4).",
             "horizon_synthesis": "Nifty IT shows constructive momentum improvement. Favorable risk/reward for Short-Term (1 Week) rotation continuation."
           },
           "rank": 1
@@ -88,7 +88,7 @@
           "rationale": {
             "rs_driver": "Positive relative strength baseline (RS-Ratio 101.4), holding above the 100.0 benchmark threshold.",
             "momentum_driver": "Rotation vector points North-East (Accelerating) at 33.4\u00b0 with velocity of 3.08. RS-Momentum stands at 101.0.",
-            "breadth_driver": "Broad constituent breadth with 77.5% of sector stocks trading above their 20 DMA (A/D: 27:13).",
+            "breadth_driver": "Broad constituent breadth with 77.5% of sector stocks trading above their 20 DMA (A/D: 17:9).",
             "horizon_synthesis": "Nifty Pharma shows constructive momentum improvement. Favorable risk/reward for Short-Term (1 Week) rotation continuation."
           },
           "rank": 2
@@ -114,7 +114,7 @@
           "rationale": {
             "rs_driver": "Mild relative discount (RS-Ratio 99.1 < 100), consolidating near benchmark equilibrium.",
             "momentum_driver": "Rotation vector points North-East (Accelerating) at 58.6\u00b0 with velocity of 4.11. RS-Momentum stands at 100.8.",
-            "breadth_driver": "Selective constituent participation with 46.9% above 20 DMA (A/D: 28:20).",
+            "breadth_driver": "Narrow constituent breadth; only 44.9% above 20 DMA, reflecting distribution (A/D: 25:17).",
             "horizon_synthesis": "Nifty Energy shows constructive momentum improvement. Favorable risk/reward for Short-Term (1 Week) rotation continuation."
           },
           "rank": 3
@@ -142,7 +142,7 @@
           "rationale": {
             "rs_driver": "Positive relative strength baseline (RS-Ratio 100.6), holding above the 100.0 benchmark threshold.",
             "momentum_driver": "Rotation vector points North-East (Accelerating) at 40.1\u00b0 with velocity of 2.81. RS-Momentum stands at 100.7.",
-            "breadth_driver": "Broad constituent breadth with 72.0% of sector stocks trading above their 20 DMA (A/D: 20:5).",
+            "breadth_driver": "Broad constituent breadth with 72.0% of sector stocks trading above their 20 DMA (A/D: 15:4).",
             "horizon_synthesis": "Nifty IT shows constructive momentum improvement. Favorable risk/reward for Short-Term (1 Week) rotation continuation."
           },
           "rank": 1
@@ -168,7 +168,7 @@
           "rationale": {
             "rs_driver": "Positive relative strength baseline (RS-Ratio 101.4), holding above the 100.0 benchmark threshold.",
             "momentum_driver": "Rotation vector points North-East (Accelerating) at 33.4\u00b0 with velocity of 3.08. RS-Momentum stands at 101.0.",
-            "breadth_driver": "Broad constituent breadth with 77.5% of sector stocks trading above their 20 DMA (A/D: 27:13).",
+            "breadth_driver": "Broad constituent breadth with 77.5% of sector stocks trading above their 20 DMA (A/D: 17:9).",
             "horizon_synthesis": "Nifty Pharma shows constructive momentum improvement. Favorable risk/reward for Short-Term (1 Week) rotation continuation."
           },
           "rank": 2
@@ -194,7 +194,7 @@
           "rationale": {
             "rs_driver": "Mild relative discount (RS-Ratio 99.1 < 100), consolidating near benchmark equilibrium.",
             "momentum_driver": "Rotation vector points North-East (Accelerating) at 58.6\u00b0 with velocity of 4.11. RS-Momentum stands at 100.8.",
-            "breadth_driver": "Selective constituent participation with 46.9% above 20 DMA (A/D: 28:20).",
+            "breadth_driver": "Narrow constituent breadth; only 44.9% above 20 DMA, reflecting distribution (A/D: 25:17).",
             "horizon_synthesis": "Nifty Energy shows constructive momentum improvement. Favorable risk/reward for Short-Term (1 Week) rotation continuation."
           },
           "rank": 3
@@ -220,7 +220,7 @@
           "rationale": {
             "rs_driver": "Positive relative strength baseline (RS-Ratio 101.1), holding above the 100.0 benchmark threshold.",
             "momentum_driver": "Rotation vector points North-East (Accelerating) at 20.0\u00b0 with velocity of 1.59. RS-Momentum stands at 100.3.",
-            "breadth_driver": "Broad constituent breadth with 85.0% of sector stocks trading above their 20 DMA (A/D: 14:6).",
+            "breadth_driver": "Broad constituent breadth with 80.0% of sector stocks trading above their 20 DMA (A/D: 9:5).",
             "horizon_synthesis": "Nifty Healthcare shows constructive momentum improvement. Favorable risk/reward for Short-Term (1 Week) rotation continuation."
           },
           "rank": 4
@@ -246,7 +246,7 @@
           "rationale": {
             "rs_driver": "Mild relative discount (RS-Ratio 99.1 < 100), consolidating near benchmark equilibrium.",
             "momentum_driver": "Rotation vector points North-East (Accelerating) at 68.1\u00b0 with velocity of 2.27. RS-Momentum stands at 101.2.",
-            "breadth_driver": "Narrow constituent breadth; only 42.9% above 20 DMA, reflecting distribution (A/D: 10:11).",
+            "breadth_driver": "Narrow constituent breadth; only 38.1% above 20 DMA, reflecting distribution (A/D: 8:9).",
             "horizon_synthesis": "Nifty Metal shows constructive momentum improvement. Favorable risk/reward for Short-Term (1 Week) rotation continuation."
           },
           "rank": 5
@@ -272,7 +272,7 @@
           "rationale": {
             "rs_driver": "Mild relative discount (RS-Ratio 98.7 < 100), consolidating near benchmark equilibrium.",
             "momentum_driver": "Rotation vector points North-West (Momentum Surge) at 90.9\u00b0 with velocity of 1.32. RS-Momentum stands at 100.1.",
-            "breadth_driver": "Selective constituent participation with 58.5% above 20 DMA (A/D: 34:18).",
+            "breadth_driver": "Selective constituent participation with 60.4% above 20 DMA (A/D: 27:14).",
             "horizon_synthesis": "Nifty Commodities exhibits balanced consolidation. Forward relative performance expected to track close to NIFTY 500."
           },
           "rank": 6
@@ -298,7 +298,7 @@
           "rationale": {
             "rs_driver": "Positive relative strength baseline (RS-Ratio 101.5), holding above the 100.0 benchmark threshold.",
             "momentum_driver": "Rotation vector points South-East (Stabilizing Turning) at 332.1\u00b0 with velocity of 0.43. RS-Momentum stands at 100.2.",
-            "breadth_driver": "Broad constituent breadth with 92.3% of sector stocks trading above their 20 DMA (A/D: 9:2).",
+            "breadth_driver": "Broad constituent breadth with 92.3% of sector stocks trading above their 20 DMA (A/D: 5:3).",
             "horizon_synthesis": "Nifty Realty exhibits balanced consolidation. Forward relative performance expected to track close to NIFTY 500."
           },
           "rank": 7
@@ -324,7 +324,7 @@
           "rationale": {
             "rs_driver": "Mild relative discount (RS-Ratio 100.0 < 100), consolidating near benchmark equilibrium.",
             "momentum_driver": "Rotation vector points South-West (Exhaustion / Lagging) at 248.9\u00b0 with velocity of 1.69. RS-Momentum stands at 98.6.",
-            "breadth_driver": "Broad constituent breadth with 82.1% of sector stocks trading above their 20 DMA (A/D: 16:12).",
+            "breadth_driver": "Broad constituent breadth with 78.6% of sector stocks trading above their 20 DMA (A/D: 10:9).",
             "horizon_synthesis": "Nifty FMCG exhibits balanced consolidation. Forward relative performance expected to track close to NIFTY 500."
           },
           "rank": 8
@@ -350,7 +350,7 @@
           "rationale": {
             "rs_driver": "Mild relative discount (RS-Ratio 98.1 < 100), consolidating near benchmark equilibrium.",
             "momentum_driver": "Rotation vector points South-West (Exhaustion / Lagging) at 206.9\u00b0 with velocity of 1.14. RS-Momentum stands at 98.8.",
-            "breadth_driver": "Selective constituent participation with 65.8% above 20 DMA (A/D: 27:11).",
+            "breadth_driver": "Selective constituent participation with 63.2% above 20 DMA (A/D: 15:9).",
             "horizon_synthesis": "Nifty Consumer Durables exhibits balanced consolidation. Forward relative performance expected to track close to NIFTY 500."
           },
           "rank": 9
@@ -376,7 +376,7 @@
           "rationale": {
             "rs_driver": "Mild relative discount (RS-Ratio 98.3 < 100), consolidating near benchmark equilibrium.",
             "momentum_driver": "Rotation vector points South-West (Exhaustion / Lagging) at 204.5\u00b0 with velocity of 1.96. RS-Momentum stands at 99.0.",
-            "breadth_driver": "Selective constituent participation with 56.8% above 20 DMA (A/D: 82:42).",
+            "breadth_driver": "Selective constituent participation with 57.6% above 20 DMA (A/D: 60:34).",
             "horizon_synthesis": "Nifty Infrastructure exhibits balanced consolidation. Forward relative performance expected to track close to NIFTY 500."
           },
           "rank": 10
@@ -402,7 +402,7 @@
           "rationale": {
             "rs_driver": "Mild relative discount (RS-Ratio 98.6 < 100), consolidating near benchmark equilibrium.",
             "momentum_driver": "Rotation vector points North-West (Momentum Surge) at 111.4\u00b0 with velocity of 1.11. RS-Momentum stands at 99.5.",
-            "breadth_driver": "Selective constituent participation with 50.0% above 20 DMA (A/D: 2:2).",
+            "breadth_driver": "Selective constituent participation with 50.0% above 20 DMA (A/D: 1:1).",
             "horizon_synthesis": "Nifty Media exhibits balanced consolidation. Forward relative performance expected to track close to NIFTY 500."
           },
           "rank": 11
@@ -428,7 +428,7 @@
           "rationale": {
             "rs_driver": "Mild relative discount (RS-Ratio 99.6 < 100), consolidating near benchmark equilibrium.",
             "momentum_driver": "Rotation vector points South-West (Exhaustion / Lagging) at 222.1\u00b0 with velocity of 2.36. RS-Momentum stands at 99.3.",
-            "breadth_driver": "Broad constituent breadth with 78.0% of sector stocks trading above their 20 DMA (A/D: 32:9).",
+            "breadth_driver": "Broad constituent breadth with 75.6% of sector stocks trading above their 20 DMA (A/D: 17:7).",
             "horizon_synthesis": "Nifty Auto exhibits balanced consolidation. Forward relative performance expected to track close to NIFTY 500."
           },
           "rank": 12
@@ -480,7 +480,7 @@
           "rationale": {
             "rs_driver": "Positive relative strength baseline (RS-Ratio 101.2), holding above the 100.0 benchmark threshold.",
             "momentum_driver": "Rotation vector points South-West (Exhaustion / Lagging) at 243.9\u00b0 with velocity of 2.79. RS-Momentum stands at 100.1.",
-            "breadth_driver": "Selective constituent participation with 64.2% above 20 DMA (A/D: 46:35).",
+            "breadth_driver": "Selective constituent participation with 64.2% above 20 DMA (A/D: 33:25).",
             "horizon_synthesis": "Nifty Financial Services demonstrates relative deceleration. Historical probabilities indicate trailing benchmark returns over Short-Term (1 Week)."
           },
           "rank": 14
@@ -506,7 +506,7 @@
           "rationale": {
             "rs_driver": "Positive relative strength baseline (RS-Ratio 101.3), holding above the 100.0 benchmark threshold.",
             "momentum_driver": "Rotation vector points South-West (Exhaustion / Lagging) at 241.2\u00b0 with velocity of 2.99. RS-Momentum stands at 100.3.",
-            "breadth_driver": "Broad constituent breadth with 100.0% of sector stocks trading above their 20 DMA (A/D: 9:1).",
+            "breadth_driver": "Broad constituent breadth with 100.0% of sector stocks trading above their 20 DMA (A/D: 8:1).",
             "horizon_synthesis": "Nifty Private Bank demonstrates relative deceleration. Historical probabilities indicate trailing benchmark returns over Short-Term (1 Week)."
           },
           "rank": 15
@@ -532,7 +532,7 @@
           "rationale": {
             "rs_driver": "Positive relative strength baseline (RS-Ratio 100.5), holding above the 100.0 benchmark threshold.",
             "momentum_driver": "Rotation vector points South-West (Exhaustion / Lagging) at 208.6\u00b0 with velocity of 0.98. RS-Momentum stands at 99.9.",
-            "breadth_driver": "Broad constituent breadth with 100.0% of sector stocks trading above their 20 DMA (A/D: 11:0).",
+            "breadth_driver": "Broad constituent breadth with 100.0% of sector stocks trading above their 20 DMA (A/D: 9:0).",
             "horizon_synthesis": "Nifty PSU Bank demonstrates relative deceleration. Historical probabilities indicate trailing benchmark returns over Short-Term (1 Week)."
           },
           "rank": 16
@@ -588,7 +588,7 @@
           "rationale": {
             "rs_driver": "Mild relative discount (RS-Ratio 98.6 < 100), consolidating near benchmark equilibrium.",
             "momentum_driver": "Rotation vector points North-West (Momentum Surge) at 111.4\u00b0 with velocity of 1.11. RS-Momentum stands at 99.5.",
-            "breadth_driver": "Selective constituent participation with 50.0% above 20 DMA (A/D: 2:2).",
+            "breadth_driver": "Selective constituent participation with 50.0% above 20 DMA (A/D: 1:1).",
             "horizon_synthesis": "Nifty Media shows constructive momentum improvement. Favorable risk/reward for Medium-Term (1 Month) rotation continuation."
           },
           "rank": 1
@@ -614,7 +614,7 @@
           "rationale": {
             "rs_driver": "Positive relative strength baseline (RS-Ratio 100.6), holding above the 100.0 benchmark threshold.",
             "momentum_driver": "Rotation vector points North-East (Accelerating) at 40.1\u00b0 with velocity of 2.81. RS-Momentum stands at 100.7.",
-            "breadth_driver": "Broad constituent breadth with 72.0% of sector stocks trading above their 20 DMA (A/D: 20:5).",
+            "breadth_driver": "Broad constituent breadth with 72.0% of sector stocks trading above their 20 DMA (A/D: 15:4).",
             "horizon_synthesis": "Nifty IT shows constructive momentum improvement. Favorable risk/reward for Medium-Term (1 Month) rotation continuation."
           },
           "rank": 2
@@ -640,7 +640,7 @@
           "rationale": {
             "rs_driver": "Mild relative discount (RS-Ratio 99.1 < 100), consolidating near benchmark equilibrium.",
             "momentum_driver": "Rotation vector points North-East (Accelerating) at 68.1\u00b0 with velocity of 2.27. RS-Momentum stands at 101.2.",
-            "breadth_driver": "Narrow constituent breadth; only 42.9% above 20 DMA, reflecting distribution (A/D: 10:11).",
+            "breadth_driver": "Narrow constituent breadth; only 38.1% above 20 DMA, reflecting distribution (A/D: 8:9).",
             "horizon_synthesis": "Nifty Metal shows constructive momentum improvement. Favorable risk/reward for Medium-Term (1 Month) rotation continuation."
           },
           "rank": 3
@@ -668,7 +668,7 @@
           "rationale": {
             "rs_driver": "Mild relative discount (RS-Ratio 98.6 < 100), consolidating near benchmark equilibrium.",
             "momentum_driver": "Rotation vector points North-West (Momentum Surge) at 111.4\u00b0 with velocity of 1.11. RS-Momentum stands at 99.5.",
-            "breadth_driver": "Selective constituent participation with 50.0% above 20 DMA (A/D: 2:2).",
+            "breadth_driver": "Selective constituent participation with 50.0% above 20 DMA (A/D: 1:1).",
             "horizon_synthesis": "Nifty Media shows constructive momentum improvement. Favorable risk/reward for Medium-Term (1 Month) rotation continuation."
           },
           "rank": 1
@@ -694,7 +694,7 @@
           "rationale": {
             "rs_driver": "Positive relative strength baseline (RS-Ratio 100.6), holding above the 100.0 benchmark threshold.",
             "momentum_driver": "Rotation vector points North-East (Accelerating) at 40.1\u00b0 with velocity of 2.81. RS-Momentum stands at 100.7.",
-            "breadth_driver": "Broad constituent breadth with 72.0% of sector stocks trading above their 20 DMA (A/D: 20:5).",
+            "breadth_driver": "Broad constituent breadth with 72.0% of sector stocks trading above their 20 DMA (A/D: 15:4).",
             "horizon_synthesis": "Nifty IT shows constructive momentum improvement. Favorable risk/reward for Medium-Term (1 Month) rotation continuation."
           },
           "rank": 2
@@ -720,7 +720,7 @@
           "rationale": {
             "rs_driver": "Mild relative discount (RS-Ratio 99.1 < 100), consolidating near benchmark equilibrium.",
             "momentum_driver": "Rotation vector points North-East (Accelerating) at 68.1\u00b0 with velocity of 2.27. RS-Momentum stands at 101.2.",
-            "breadth_driver": "Narrow constituent breadth; only 42.9% above 20 DMA, reflecting distribution (A/D: 10:11).",
+            "breadth_driver": "Narrow constituent breadth; only 38.1% above 20 DMA, reflecting distribution (A/D: 8:9).",
             "horizon_synthesis": "Nifty Metal shows constructive momentum improvement. Favorable risk/reward for Medium-Term (1 Month) rotation continuation."
           },
           "rank": 3
@@ -746,7 +746,7 @@
           "rationale": {
             "rs_driver": "Mild relative discount (RS-Ratio 98.7 < 100), consolidating near benchmark equilibrium.",
             "momentum_driver": "Rotation vector points North-West (Momentum Surge) at 90.9\u00b0 with velocity of 1.32. RS-Momentum stands at 100.1.",
-            "breadth_driver": "Selective constituent participation with 58.5% above 20 DMA (A/D: 34:18).",
+            "breadth_driver": "Selective constituent participation with 60.4% above 20 DMA (A/D: 27:14).",
             "horizon_synthesis": "Nifty Commodities shows constructive momentum improvement. Favorable risk/reward for Medium-Term (1 Month) rotation continuation."
           },
           "rank": 4
@@ -772,7 +772,7 @@
           "rationale": {
             "rs_driver": "Mild relative discount (RS-Ratio 98.1 < 100), consolidating near benchmark equilibrium.",
             "momentum_driver": "Rotation vector points South-West (Exhaustion / Lagging) at 206.9\u00b0 with velocity of 1.14. RS-Momentum stands at 98.8.",
-            "breadth_driver": "Selective constituent participation with 65.8% above 20 DMA (A/D: 27:11).",
+            "breadth_driver": "Selective constituent participation with 63.2% above 20 DMA (A/D: 15:9).",
             "horizon_synthesis": "Nifty Consumer Durables shows constructive momentum improvement. Favorable risk/reward for Medium-Term (1 Month) rotation continuation."
           },
           "rank": 5
@@ -798,7 +798,7 @@
           "rationale": {
             "rs_driver": "Mild relative discount (RS-Ratio 99.6 < 100), consolidating near benchmark equilibrium.",
             "momentum_driver": "Rotation vector points South-West (Exhaustion / Lagging) at 222.1\u00b0 with velocity of 2.36. RS-Momentum stands at 99.3.",
-            "breadth_driver": "Broad constituent breadth with 78.0% of sector stocks trading above their 20 DMA (A/D: 32:9).",
+            "breadth_driver": "Broad constituent breadth with 75.6% of sector stocks trading above their 20 DMA (A/D: 17:7).",
             "horizon_synthesis": "Nifty Auto shows constructive momentum improvement. Favorable risk/reward for Medium-Term (1 Month) rotation continuation."
           },
           "rank": 6
@@ -824,7 +824,7 @@
           "rationale": {
             "rs_driver": "Mild relative discount (RS-Ratio 98.3 < 100), consolidating near benchmark equilibrium.",
             "momentum_driver": "Rotation vector points South-West (Exhaustion / Lagging) at 204.5\u00b0 with velocity of 1.96. RS-Momentum stands at 99.0.",
-            "breadth_driver": "Selective constituent participation with 56.8% above 20 DMA (A/D: 82:42).",
+            "breadth_driver": "Selective constituent participation with 57.6% above 20 DMA (A/D: 60:34).",
             "horizon_synthesis": "Nifty Infrastructure shows constructive momentum improvement. Favorable risk/reward for Medium-Term (1 Month) rotation continuation."
           },
           "rank": 7
@@ -850,7 +850,7 @@
           "rationale": {
             "rs_driver": "Mild relative discount (RS-Ratio 100.0 < 100), consolidating near benchmark equilibrium.",
             "momentum_driver": "Rotation vector points South-West (Exhaustion / Lagging) at 248.9\u00b0 with velocity of 1.69. RS-Momentum stands at 98.6.",
-            "breadth_driver": "Broad constituent breadth with 82.1% of sector stocks trading above their 20 DMA (A/D: 16:12).",
+            "breadth_driver": "Broad constituent breadth with 78.6% of sector stocks trading above their 20 DMA (A/D: 10:9).",
             "horizon_synthesis": "Nifty FMCG shows constructive momentum improvement. Favorable risk/reward for Medium-Term (1 Month) rotation continuation."
           },
           "rank": 8
@@ -876,7 +876,7 @@
           "rationale": {
             "rs_driver": "Positive relative strength baseline (RS-Ratio 101.4), holding above the 100.0 benchmark threshold.",
             "momentum_driver": "Rotation vector points North-East (Accelerating) at 33.4\u00b0 with velocity of 3.08. RS-Momentum stands at 101.0.",
-            "breadth_driver": "Broad constituent breadth with 77.5% of sector stocks trading above their 20 DMA (A/D: 27:13).",
+            "breadth_driver": "Broad constituent breadth with 77.5% of sector stocks trading above their 20 DMA (A/D: 17:9).",
             "horizon_synthesis": "Nifty Pharma shows constructive momentum improvement. Favorable risk/reward for Medium-Term (1 Month) rotation continuation."
           },
           "rank": 9
@@ -902,7 +902,7 @@
           "rationale": {
             "rs_driver": "Mild relative discount (RS-Ratio 99.1 < 100), consolidating near benchmark equilibrium.",
             "momentum_driver": "Rotation vector points North-East (Accelerating) at 58.6\u00b0 with velocity of 4.11. RS-Momentum stands at 100.8.",
-            "breadth_driver": "Selective constituent participation with 46.9% above 20 DMA (A/D: 28:20).",
+            "breadth_driver": "Narrow constituent breadth; only 44.9% above 20 DMA, reflecting distribution (A/D: 25:17).",
             "horizon_synthesis": "Nifty Energy shows constructive momentum improvement. Favorable risk/reward for Medium-Term (1 Month) rotation continuation."
           },
           "rank": 10
@@ -928,7 +928,7 @@
           "rationale": {
             "rs_driver": "Positive relative strength baseline (RS-Ratio 101.1), holding above the 100.0 benchmark threshold.",
             "momentum_driver": "Rotation vector points North-East (Accelerating) at 20.0\u00b0 with velocity of 1.59. RS-Momentum stands at 100.3.",
-            "breadth_driver": "Broad constituent breadth with 85.0% of sector stocks trading above their 20 DMA (A/D: 14:6).",
+            "breadth_driver": "Broad constituent breadth with 80.0% of sector stocks trading above their 20 DMA (A/D: 9:5).",
             "horizon_synthesis": "Nifty Healthcare shows constructive momentum improvement. Favorable risk/reward for Medium-Term (1 Month) rotation continuation."
           },
           "rank": 11
@@ -954,7 +954,7 @@
           "rationale": {
             "rs_driver": "Positive relative strength baseline (RS-Ratio 101.3), holding above the 100.0 benchmark threshold.",
             "momentum_driver": "Rotation vector points South-West (Exhaustion / Lagging) at 241.2\u00b0 with velocity of 2.99. RS-Momentum stands at 100.3.",
-            "breadth_driver": "Broad constituent breadth with 100.0% of sector stocks trading above their 20 DMA (A/D: 9:1).",
+            "breadth_driver": "Broad constituent breadth with 100.0% of sector stocks trading above their 20 DMA (A/D: 8:1).",
             "horizon_synthesis": "Nifty Private Bank shows constructive momentum improvement. Favorable risk/reward for Medium-Term (1 Month) rotation continuation."
           },
           "rank": 12
@@ -980,7 +980,7 @@
           "rationale": {
             "rs_driver": "Positive relative strength baseline (RS-Ratio 101.2), holding above the 100.0 benchmark threshold.",
             "momentum_driver": "Rotation vector points South-West (Exhaustion / Lagging) at 243.9\u00b0 with velocity of 2.79. RS-Momentum stands at 100.1.",
-            "breadth_driver": "Selective constituent participation with 64.2% above 20 DMA (A/D: 46:35).",
+            "breadth_driver": "Selective constituent participation with 64.2% above 20 DMA (A/D: 33:25).",
             "horizon_synthesis": "Nifty Financial Services shows constructive momentum improvement. Favorable risk/reward for Medium-Term (1 Month) rotation continuation."
           },
           "rank": 13
@@ -1006,7 +1006,7 @@
           "rationale": {
             "rs_driver": "Positive relative strength baseline (RS-Ratio 100.5), holding above the 100.0 benchmark threshold.",
             "momentum_driver": "Rotation vector points South-West (Exhaustion / Lagging) at 208.6\u00b0 with velocity of 0.98. RS-Momentum stands at 99.9.",
-            "breadth_driver": "Broad constituent breadth with 100.0% of sector stocks trading above their 20 DMA (A/D: 11:0).",
+            "breadth_driver": "Broad constituent breadth with 100.0% of sector stocks trading above their 20 DMA (A/D: 9:0).",
             "horizon_synthesis": "Nifty PSU Bank shows constructive momentum improvement. Favorable risk/reward for Medium-Term (1 Month) rotation continuation."
           },
           "rank": 14
@@ -1058,7 +1058,7 @@
           "rationale": {
             "rs_driver": "Positive relative strength baseline (RS-Ratio 101.5), holding above the 100.0 benchmark threshold.",
             "momentum_driver": "Rotation vector points South-East (Stabilizing Turning) at 332.1\u00b0 with velocity of 0.43. RS-Momentum stands at 100.2.",
-            "breadth_driver": "Broad constituent breadth with 92.3% of sector stocks trading above their 20 DMA (A/D: 9:2).",
+            "breadth_driver": "Broad constituent breadth with 92.3% of sector stocks trading above their 20 DMA (A/D: 5:3).",
             "horizon_synthesis": "Nifty Realty exhibits balanced consolidation. Forward relative performance expected to track close to NIFTY 500."
           },
           "rank": 16
@@ -1114,7 +1114,7 @@
           "rationale": {
             "rs_driver": "Positive relative strength baseline (RS-Ratio 100.6), holding above the 100.0 benchmark threshold.",
             "momentum_driver": "Rotation vector points North-East (Accelerating) at 40.1\u00b0 with velocity of 2.81. RS-Momentum stands at 100.7.",
-            "breadth_driver": "Broad constituent breadth with 72.0% of sector stocks trading above their 20 DMA (A/D: 20:5).",
+            "breadth_driver": "Broad constituent breadth with 72.0% of sector stocks trading above their 20 DMA (A/D: 15:4).",
             "horizon_synthesis": "Nifty IT shows constructive momentum improvement. Favorable risk/reward for Long-Term (3 Months) rotation continuation."
           },
           "rank": 1
@@ -1140,7 +1140,7 @@
           "rationale": {
             "rs_driver": "Mild relative discount (RS-Ratio 99.1 < 100), consolidating near benchmark equilibrium.",
             "momentum_driver": "Rotation vector points North-East (Accelerating) at 58.6\u00b0 with velocity of 4.11. RS-Momentum stands at 100.8.",
-            "breadth_driver": "Selective constituent participation with 46.9% above 20 DMA (A/D: 28:20).",
+            "breadth_driver": "Narrow constituent breadth; only 44.9% above 20 DMA, reflecting distribution (A/D: 25:17).",
             "horizon_synthesis": "Nifty Energy shows constructive momentum improvement. Favorable risk/reward for Long-Term (3 Months) rotation continuation."
           },
           "rank": 2
@@ -1166,7 +1166,7 @@
           "rationale": {
             "rs_driver": "Mild relative discount (RS-Ratio 99.1 < 100), consolidating near benchmark equilibrium.",
             "momentum_driver": "Rotation vector points North-East (Accelerating) at 68.1\u00b0 with velocity of 2.27. RS-Momentum stands at 101.2.",
-            "breadth_driver": "Narrow constituent breadth; only 42.9% above 20 DMA, reflecting distribution (A/D: 10:11).",
+            "breadth_driver": "Narrow constituent breadth; only 38.1% above 20 DMA, reflecting distribution (A/D: 8:9).",
             "horizon_synthesis": "Nifty Metal shows constructive momentum improvement. Favorable risk/reward for Long-Term (3 Months) rotation continuation."
           },
           "rank": 3
@@ -1194,7 +1194,7 @@
           "rationale": {
             "rs_driver": "Positive relative strength baseline (RS-Ratio 100.6), holding above the 100.0 benchmark threshold.",
             "momentum_driver": "Rotation vector points North-East (Accelerating) at 40.1\u00b0 with velocity of 2.81. RS-Momentum stands at 100.7.",
-            "breadth_driver": "Broad constituent breadth with 72.0% of sector stocks trading above their 20 DMA (A/D: 20:5).",
+            "breadth_driver": "Broad constituent breadth with 72.0% of sector stocks trading above their 20 DMA (A/D: 15:4).",
             "horizon_synthesis": "Nifty IT shows constructive momentum improvement. Favorable risk/reward for Long-Term (3 Months) rotation continuation."
           },
           "rank": 1
@@ -1220,7 +1220,7 @@
           "rationale": {
             "rs_driver": "Mild relative discount (RS-Ratio 99.1 < 100), consolidating near benchmark equilibrium.",
             "momentum_driver": "Rotation vector points North-East (Accelerating) at 58.6\u00b0 with velocity of 4.11. RS-Momentum stands at 100.8.",
-            "breadth_driver": "Selective constituent participation with 46.9% above 20 DMA (A/D: 28:20).",
+            "breadth_driver": "Narrow constituent breadth; only 44.9% above 20 DMA, reflecting distribution (A/D: 25:17).",
             "horizon_synthesis": "Nifty Energy shows constructive momentum improvement. Favorable risk/reward for Long-Term (3 Months) rotation continuation."
           },
           "rank": 2
@@ -1246,7 +1246,7 @@
           "rationale": {
             "rs_driver": "Mild relative discount (RS-Ratio 99.1 < 100), consolidating near benchmark equilibrium.",
             "momentum_driver": "Rotation vector points North-East (Accelerating) at 68.1\u00b0 with velocity of 2.27. RS-Momentum stands at 101.2.",
-            "breadth_driver": "Narrow constituent breadth; only 42.9% above 20 DMA, reflecting distribution (A/D: 10:11).",
+            "breadth_driver": "Narrow constituent breadth; only 38.1% above 20 DMA, reflecting distribution (A/D: 8:9).",
             "horizon_synthesis": "Nifty Metal shows constructive momentum improvement. Favorable risk/reward for Long-Term (3 Months) rotation continuation."
           },
           "rank": 3
@@ -1272,7 +1272,7 @@
           "rationale": {
             "rs_driver": "Positive relative strength baseline (RS-Ratio 101.4), holding above the 100.0 benchmark threshold.",
             "momentum_driver": "Rotation vector points North-East (Accelerating) at 33.4\u00b0 with velocity of 3.08. RS-Momentum stands at 101.0.",
-            "breadth_driver": "Broad constituent breadth with 77.5% of sector stocks trading above their 20 DMA (A/D: 27:13).",
+            "breadth_driver": "Broad constituent breadth with 77.5% of sector stocks trading above their 20 DMA (A/D: 17:9).",
             "horizon_synthesis": "Nifty Pharma shows constructive momentum improvement. Favorable risk/reward for Long-Term (3 Months) rotation continuation."
           },
           "rank": 4
@@ -1298,7 +1298,7 @@
           "rationale": {
             "rs_driver": "Mild relative discount (RS-Ratio 98.7 < 100), consolidating near benchmark equilibrium.",
             "momentum_driver": "Rotation vector points North-West (Momentum Surge) at 90.9\u00b0 with velocity of 1.32. RS-Momentum stands at 100.1.",
-            "breadth_driver": "Selective constituent participation with 58.5% above 20 DMA (A/D: 34:18).",
+            "breadth_driver": "Selective constituent participation with 60.4% above 20 DMA (A/D: 27:14).",
             "horizon_synthesis": "Nifty Commodities shows constructive momentum improvement. Favorable risk/reward for Long-Term (3 Months) rotation continuation."
           },
           "rank": 5
@@ -1324,7 +1324,7 @@
           "rationale": {
             "rs_driver": "Mild relative discount (RS-Ratio 98.6 < 100), consolidating near benchmark equilibrium.",
             "momentum_driver": "Rotation vector points North-West (Momentum Surge) at 111.4\u00b0 with velocity of 1.11. RS-Momentum stands at 99.5.",
-            "breadth_driver": "Selective constituent participation with 50.0% above 20 DMA (A/D: 2:2).",
+            "breadth_driver": "Selective constituent participation with 50.0% above 20 DMA (A/D: 1:1).",
             "horizon_synthesis": "Nifty Media shows constructive momentum improvement. Favorable risk/reward for Long-Term (3 Months) rotation continuation."
           },
           "rank": 6
@@ -1350,7 +1350,7 @@
           "rationale": {
             "rs_driver": "Mild relative discount (RS-Ratio 98.1 < 100), consolidating near benchmark equilibrium.",
             "momentum_driver": "Rotation vector points South-West (Exhaustion / Lagging) at 206.9\u00b0 with velocity of 1.14. RS-Momentum stands at 98.8.",
-            "breadth_driver": "Selective constituent participation with 65.8% above 20 DMA (A/D: 27:11).",
+            "breadth_driver": "Selective constituent participation with 63.2% above 20 DMA (A/D: 15:9).",
             "horizon_synthesis": "Nifty Consumer Durables shows constructive momentum improvement. Favorable risk/reward for Long-Term (3 Months) rotation continuation."
           },
           "rank": 7
@@ -1376,7 +1376,7 @@
           "rationale": {
             "rs_driver": "Mild relative discount (RS-Ratio 98.3 < 100), consolidating near benchmark equilibrium.",
             "momentum_driver": "Rotation vector points South-West (Exhaustion / Lagging) at 204.5\u00b0 with velocity of 1.96. RS-Momentum stands at 99.0.",
-            "breadth_driver": "Selective constituent participation with 56.8% above 20 DMA (A/D: 82:42).",
+            "breadth_driver": "Selective constituent participation with 57.6% above 20 DMA (A/D: 60:34).",
             "horizon_synthesis": "Nifty Infrastructure shows constructive momentum improvement. Favorable risk/reward for Long-Term (3 Months) rotation continuation."
           },
           "rank": 8
@@ -1402,7 +1402,7 @@
           "rationale": {
             "rs_driver": "Positive relative strength baseline (RS-Ratio 101.1), holding above the 100.0 benchmark threshold.",
             "momentum_driver": "Rotation vector points North-East (Accelerating) at 20.0\u00b0 with velocity of 1.59. RS-Momentum stands at 100.3.",
-            "breadth_driver": "Broad constituent breadth with 85.0% of sector stocks trading above their 20 DMA (A/D: 14:6).",
+            "breadth_driver": "Broad constituent breadth with 80.0% of sector stocks trading above their 20 DMA (A/D: 9:5).",
             "horizon_synthesis": "Nifty Healthcare shows constructive momentum improvement. Favorable risk/reward for Long-Term (3 Months) rotation continuation."
           },
           "rank": 9
@@ -1428,7 +1428,7 @@
           "rationale": {
             "rs_driver": "Mild relative discount (RS-Ratio 100.0 < 100), consolidating near benchmark equilibrium.",
             "momentum_driver": "Rotation vector points South-West (Exhaustion / Lagging) at 248.9\u00b0 with velocity of 1.69. RS-Momentum stands at 98.6.",
-            "breadth_driver": "Broad constituent breadth with 82.1% of sector stocks trading above their 20 DMA (A/D: 16:12).",
+            "breadth_driver": "Broad constituent breadth with 78.6% of sector stocks trading above their 20 DMA (A/D: 10:9).",
             "horizon_synthesis": "Nifty FMCG shows constructive momentum improvement. Favorable risk/reward for Long-Term (3 Months) rotation continuation."
           },
           "rank": 10
@@ -1454,7 +1454,7 @@
           "rationale": {
             "rs_driver": "Mild relative discount (RS-Ratio 99.6 < 100), consolidating near benchmark equilibrium.",
             "momentum_driver": "Rotation vector points South-West (Exhaustion / Lagging) at 222.1\u00b0 with velocity of 2.36. RS-Momentum stands at 99.3.",
-            "breadth_driver": "Broad constituent breadth with 78.0% of sector stocks trading above their 20 DMA (A/D: 32:9).",
+            "breadth_driver": "Broad constituent breadth with 75.6% of sector stocks trading above their 20 DMA (A/D: 17:7).",
             "horizon_synthesis": "Nifty Auto shows constructive momentum improvement. Favorable risk/reward for Long-Term (3 Months) rotation continuation."
           },
           "rank": 11
@@ -1480,7 +1480,7 @@
           "rationale": {
             "rs_driver": "Positive relative strength baseline (RS-Ratio 101.5), holding above the 100.0 benchmark threshold.",
             "momentum_driver": "Rotation vector points South-East (Stabilizing Turning) at 332.1\u00b0 with velocity of 0.43. RS-Momentum stands at 100.2.",
-            "breadth_driver": "Broad constituent breadth with 92.3% of sector stocks trading above their 20 DMA (A/D: 9:2).",
+            "breadth_driver": "Broad constituent breadth with 92.3% of sector stocks trading above their 20 DMA (A/D: 5:3).",
             "horizon_synthesis": "Nifty Realty exhibits balanced consolidation. Forward relative performance expected to track close to NIFTY 500."
           },
           "rank": 12
@@ -1532,7 +1532,7 @@
           "rationale": {
             "rs_driver": "Positive relative strength baseline (RS-Ratio 101.2), holding above the 100.0 benchmark threshold.",
             "momentum_driver": "Rotation vector points South-West (Exhaustion / Lagging) at 243.9\u00b0 with velocity of 2.79. RS-Momentum stands at 100.1.",
-            "breadth_driver": "Selective constituent participation with 64.2% above 20 DMA (A/D: 46:35).",
+            "breadth_driver": "Selective constituent participation with 64.2% above 20 DMA (A/D: 33:25).",
             "horizon_synthesis": "Nifty Financial Services exhibits balanced consolidation. Forward relative performance expected to track close to NIFTY 500."
           },
           "rank": 14
@@ -1558,7 +1558,7 @@
           "rationale": {
             "rs_driver": "Positive relative strength baseline (RS-Ratio 101.3), holding above the 100.0 benchmark threshold.",
             "momentum_driver": "Rotation vector points South-West (Exhaustion / Lagging) at 241.2\u00b0 with velocity of 2.99. RS-Momentum stands at 100.3.",
-            "breadth_driver": "Broad constituent breadth with 100.0% of sector stocks trading above their 20 DMA (A/D: 9:1).",
+            "breadth_driver": "Broad constituent breadth with 100.0% of sector stocks trading above their 20 DMA (A/D: 8:1).",
             "horizon_synthesis": "Nifty Private Bank exhibits balanced consolidation. Forward relative performance expected to track close to NIFTY 500."
           },
           "rank": 15
@@ -1584,7 +1584,7 @@
           "rationale": {
             "rs_driver": "Positive relative strength baseline (RS-Ratio 100.5), holding above the 100.0 benchmark threshold.",
             "momentum_driver": "Rotation vector points South-West (Exhaustion / Lagging) at 208.6\u00b0 with velocity of 0.98. RS-Momentum stands at 99.9.",
-            "breadth_driver": "Broad constituent breadth with 100.0% of sector stocks trading above their 20 DMA (A/D: 11:0).",
+            "breadth_driver": "Broad constituent breadth with 100.0% of sector stocks trading above their 20 DMA (A/D: 9:0).",
             "horizon_synthesis": "Nifty PSU Bank exhibits balanced consolidation. Forward relative performance expected to track close to NIFTY 500."
           },
           "rank": 16

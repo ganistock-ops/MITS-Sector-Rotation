@@ -11,7 +11,7 @@
       "positive_heading_range": "0.0\u00b0 to 90.0\u00b0"
     }
   },
-  "executive_summary": "Market rotation dynamics on 2026-11-30 reflect active capital reallocation across benchmark sectors. Primary institutional leadership is anchored in NIFTY BANK, NIFTY REALTY, NIFTY PVT BANK, supported by robust 20-DMA breadth participation. Concurrently, early-stage momentum acceleration is evident in NIFTY METAL, NIFTY ENERGY, presenting attractive risk/reward rotational entry opportunities as relative strength curves inflect higher against NIFTY 500.",
+  "executive_summary": "Market rotation dynamics on 2026-11-30 reflect active capital reallocation across benchmark sectors. Primary institutional leadership is anchored in NIFTY BANK, NIFTY PVT BANK, NIFTY REALTY, supported by robust 20-DMA breadth participation. Concurrently, early-stage momentum acceleration is evident in NIFTY METAL, NIFTY ENERGY, presenting attractive risk/reward rotational entry opportunities as relative strength curves inflect higher against NIFTY 500.",
   "categories": [
     {
       "id": "EMERGING_LEADERSHIP",
@@ -25,7 +25,7 @@
           "rs_ratio": 99.08,
           "rs_momentum": 101.18,
           "signal": "Improving Quadrant Acceleration (+2.1 w/w)",
-          "summary": "Nifty Metal Index displays strong relative momentum expansion (+2.1 w/w), with 42.9% of constituents trading above their 20-day SMA. Advance/decline ratio of 10:11 signals broad institutional participation.",
+          "summary": "Nifty Metal Index displays strong relative momentum expansion (+2.1 w/w), with 38.1% of constituents trading above their 20-day SMA. Advance/decline ratio of 8:9 signals broad institutional participation.",
           "conviction": "CONFIRMED (3d Streak + Positive Vector)",
           "signal_quality": {
             "symbol": "NIFTY METAL",
@@ -53,7 +53,7 @@
           "rs_ratio": 99.1,
           "rs_momentum": 100.83,
           "signal": "Improving Quadrant Acceleration (+3.5 w/w)",
-          "summary": "Nifty Energy Index displays strong relative momentum expansion (+3.5 w/w), with 46.9% of constituents trading above their 20-day SMA. Advance/decline ratio of 28:20 signals broad institutional participation.",
+          "summary": "Nifty Energy Index displays strong relative momentum expansion (+3.5 w/w), with 44.9% of constituents trading above their 20-day SMA. Advance/decline ratio of 25:17 signals broad institutional participation.",
           "conviction": "CONFIRMED (3d Streak + Positive Vector)",
           "signal_quality": {
             "symbol": "NIFTY ENERGY",
@@ -212,30 +212,30 @@
           "institutional_action": "Maintain core institutional overweight; hold primary breakout winners."
         },
         {
-          "sector": "NIFTY REALTY",
-          "heading_angle": "332\u00b0 (Vector)",
-          "rs_ratio": 101.52,
-          "rs_momentum": 100.19,
-          "signal": "Leading Quadrant Confirmation (Score: 69.0)",
-          "summary": "Nifty Realty Index anchors primary sector leadership with a Composite Strength Score of 69.0/100. RS-Ratio (101.52) and RS-Momentum (100.19) are mutually supportive. Participation breadth stands at 87.1%.",
-          "conviction": "CONFIRMED (3d Streak)",
+          "sector": "NIFTY PVT BANK",
+          "heading_angle": "241\u00b0 (Vector)",
+          "rs_ratio": 101.26,
+          "rs_momentum": 100.31,
+          "signal": "Leading Quadrant Confirmation (Score: 67.4)",
+          "summary": "Nifty Private Bank Index anchors primary sector leadership with a Composite Strength Score of 67.4/100. RS-Ratio (101.26) and RS-Momentum (100.31) are mutually supportive. Participation breadth stands at 94.4%.",
+          "conviction": "EARLY SIGNAL (1d - Pending Streak Confirmation)",
           "signal_quality": {
-            "symbol": "NIFTY REALTY",
+            "symbol": "NIFTY PVT BANK",
             "raw_quadrant": "LEADING",
-            "consecutive_sessions": 3,
+            "consecutive_sessions": 1,
             "persistence_threshold": 2,
-            "persistence_met": true,
+            "persistence_met": false,
             "heading": {
-              "angle": 332.0,
+              "angle": 241.0,
               "is_positive": false,
-              "direction_label": "Rotational (332.0\u00b0)",
+              "direction_label": "Rotational (241.0\u00b0)",
               "confirmation_enabled": false,
               "confirmed": true
             },
-            "is_confirmed": true,
-            "confirmation_type": "PERSISTENCE_CONFIRMED",
-            "conviction_rating": "MODERATE CONVICTION - CONFIRMED",
-            "quality_badge": "CONFIRMED (3d Streak)"
+            "is_confirmed": false,
+            "confirmation_type": "UNCONFIRMED_EARLY",
+            "conviction_rating": "EARLY PROVISIONAL",
+            "quality_badge": "EARLY SIGNAL (1d - Pending Streak Confirmation)"
           },
           "institutional_action": "Maintain core institutional overweight; hold primary breakout winners."
         }

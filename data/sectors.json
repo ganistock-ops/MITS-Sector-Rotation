@@ -23,7 +23,7 @@
       "6M": 7.65,
       "1Y": 2.52
     },
-    "calculated_at": "2026-11-30T12:44:27.574803"
+    "calculated_at": "2026-12-01T03:41:35.887520"
   },
   "sectors": [
     {
@@ -147,126 +147,6 @@
       ]
     },
     {
-      "id": "REALTY",
-      "symbol": "NIFTY REALTY",
-      "name": "Nifty Realty Index",
-      "category": "Real Estate / High Beta",
-      "quadrant": "LEADING",
-      "current_rs_ratio": 101.52,
-      "current_rs_momentum": 100.19,
-      "change_rs_ratio_1w": 0.38,
-      "change_rs_momentum_1w": -0.2,
-      "rotation_heading": 332,
-      "rotation_velocity": "Moderate",
-      "weeks_in_quadrant": 1,
-      "consecutive_sessions_in_quadrant": 3,
-      "market_cap_weight_pct": 1.25,
-      "pe_ratio": 41.38,
-      "proximity_52w_high_pct": 100.0,
-      "advance_decline_ratio": "9:2",
-      "breadth": {
-        "pct_above_20dma": 92.3,
-        "pct_above_50dma": 76.9,
-        "pct_above_200dma": 76.9,
-        "participation_score": 87.1
-      },
-      "performance": {
-        "1D": 2.73,
-        "1W": 4.92,
-        "1M": 23.47,
-        "3M": 8.23,
-        "6M": 25.88,
-        "1Y": 8.78
-      },
-      "alpha": {
-        "1D": 0.89,
-        "1W": 3.67,
-        "1M": 11.22,
-        "3M": 4.7,
-        "6M": 18.23,
-        "1Y": 6.26
-      },
-      "composite_score": 69.0,
-      "scores": {
-        "composite_score": 69.0,
-        "rs_component_score": 65.2,
-        "momentum_component_score": 51.9,
-        "breadth_component_score": 87.1,
-        "performance_consistency_score": 76.0
-      },
-      "transition": {
-        "has_transitioned": false,
-        "previous_quadrant": "LEADING",
-        "transition_signal": "LEADING_CONTINUATION",
-        "transition_description": "Sustained trend continuation inside LEADING quadrant"
-      },
-      "historical_trail": [
-        {
-          "week": "T-4",
-          "date": "2026-10-29",
-          "rs_ratio": 101.51,
-          "rs_momentum": 102.38
-        },
-        {
-          "week": "T-3",
-          "date": "2026-11-05",
-          "rs_ratio": 102.1,
-          "rs_momentum": 101.17
-        },
-        {
-          "week": "T-2",
-          "date": "2026-11-13",
-          "rs_ratio": 101.22,
-          "rs_momentum": 100.39
-        },
-        {
-          "week": "T-1",
-          "date": "2026-11-20",
-          "rs_ratio": 101.14,
-          "rs_momentum": 100.39
-        },
-        {
-          "week": "T-0",
-          "date": "2026-11-30",
-          "rs_ratio": 101.52,
-          "rs_momentum": 100.19
-        }
-      ],
-      "signal_evaluation": {
-        "symbol": "NIFTY REALTY",
-        "raw_quadrant": "LEADING",
-        "consecutive_sessions": 3,
-        "persistence_threshold": 2,
-        "persistence_met": true,
-        "heading": {
-          "angle": 332.0,
-          "is_positive": false,
-          "direction_label": "Rotational (332.0\u00b0)",
-          "confirmation_enabled": false,
-          "confirmed": true
-        },
-        "is_confirmed": true,
-        "confirmation_type": "PERSISTENCE_CONFIRMED",
-        "conviction_rating": "MODERATE CONVICTION - CONFIRMED",
-        "quality_badge": "CONFIRMED (3d Streak)"
-      },
-      "key_drivers": [
-        "Multi-year residential sales supercycle",
-        "Inventory absorption at record highs",
-        "Commercial office leasing absorption"
-      ],
-      "institutional_flow": "High Beta Capital Allocation",
-      "top_performers": [
-        "PRESTIGE",
-        "OBEROIRLTY",
-        "SOBHA"
-      ],
-      "weak_performers": [
-        "GODREJPROP",
-        "ANANTRAJ"
-      ]
-    },
-    {
       "id": "PVT_BANK",
       "symbol": "NIFTY PVT BANK",
       "name": "Nifty Private Bank Index",
@@ -283,12 +163,12 @@
       "market_cap_weight_pct": 7.04,
       "pe_ratio": 18.21,
       "proximity_52w_high_pct": 100.0,
-      "advance_decline_ratio": "9:1",
+      "advance_decline_ratio": "8:1",
       "breadth": {
         "pct_above_20dma": 100.0,
         "pct_above_50dma": 90.0,
         "pct_above_200dma": 80.0,
-        "participation_score": 95.0
+        "participation_score": 94.4
       },
       "performance": {
         "1D": 2.69,
@@ -306,12 +186,12 @@
         "6M": 13.01,
         "1Y": 9.34
       },
-      "composite_score": 67.6,
+      "composite_score": 67.4,
       "scores": {
-        "composite_score": 67.6,
+        "composite_score": 67.4,
         "rs_component_score": 62.6,
         "momentum_component_score": 53.1,
-        "breadth_component_score": 95.0,
+        "breadth_component_score": 94.4,
         "performance_consistency_score": 57.6
       },
       "transition": {
@@ -387,6 +267,126 @@
       ]
     },
     {
+      "id": "REALTY",
+      "symbol": "NIFTY REALTY",
+      "name": "Nifty Realty Index",
+      "category": "Real Estate / High Beta",
+      "quadrant": "LEADING",
+      "current_rs_ratio": 101.52,
+      "current_rs_momentum": 100.19,
+      "change_rs_ratio_1w": 0.38,
+      "change_rs_momentum_1w": -0.2,
+      "rotation_heading": 332,
+      "rotation_velocity": "Moderate",
+      "weeks_in_quadrant": 1,
+      "consecutive_sessions_in_quadrant": 3,
+      "market_cap_weight_pct": 1.25,
+      "pe_ratio": 41.38,
+      "proximity_52w_high_pct": 100.0,
+      "advance_decline_ratio": "5:3",
+      "breadth": {
+        "pct_above_20dma": 92.3,
+        "pct_above_50dma": 76.9,
+        "pct_above_200dma": 69.2,
+        "participation_score": 77.4
+      },
+      "performance": {
+        "1D": 2.73,
+        "1W": 4.92,
+        "1M": 23.47,
+        "3M": 8.23,
+        "6M": 25.88,
+        "1Y": 8.78
+      },
+      "alpha": {
+        "1D": 0.89,
+        "1W": 3.67,
+        "1M": 11.22,
+        "3M": 4.7,
+        "6M": 18.23,
+        "1Y": 6.26
+      },
+      "composite_score": 66.5,
+      "scores": {
+        "composite_score": 66.5,
+        "rs_component_score": 65.2,
+        "momentum_component_score": 51.9,
+        "breadth_component_score": 77.4,
+        "performance_consistency_score": 76.0
+      },
+      "transition": {
+        "has_transitioned": false,
+        "previous_quadrant": "LEADING",
+        "transition_signal": "LEADING_CONTINUATION",
+        "transition_description": "Sustained trend continuation inside LEADING quadrant"
+      },
+      "historical_trail": [
+        {
+          "week": "T-4",
+          "date": "2026-10-29",
+          "rs_ratio": 101.51,
+          "rs_momentum": 102.38
+        },
+        {
+          "week": "T-3",
+          "date": "2026-11-05",
+          "rs_ratio": 102.1,
+          "rs_momentum": 101.17
+        },
+        {
+          "week": "T-2",
+          "date": "2026-11-13",
+          "rs_ratio": 101.22,
+          "rs_momentum": 100.39
+        },
+        {
+          "week": "T-1",
+          "date": "2026-11-20",
+          "rs_ratio": 101.14,
+          "rs_momentum": 100.39
+        },
+        {
+          "week": "T-0",
+          "date": "2026-11-30",
+          "rs_ratio": 101.52,
+          "rs_momentum": 100.19
+        }
+      ],
+      "signal_evaluation": {
+        "symbol": "NIFTY REALTY",
+        "raw_quadrant": "LEADING",
+        "consecutive_sessions": 3,
+        "persistence_threshold": 2,
+        "persistence_met": true,
+        "heading": {
+          "angle": 332.0,
+          "is_positive": false,
+          "direction_label": "Rotational (332.0\u00b0)",
+          "confirmation_enabled": false,
+          "confirmed": true
+        },
+        "is_confirmed": true,
+        "confirmation_type": "PERSISTENCE_CONFIRMED",
+        "conviction_rating": "MODERATE CONVICTION - CONFIRMED",
+        "quality_badge": "CONFIRMED (3d Streak)"
+      },
+      "key_drivers": [
+        "Multi-year residential sales supercycle",
+        "Inventory absorption at record highs",
+        "Commercial office leasing absorption"
+      ],
+      "institutional_flow": "High Beta Capital Allocation",
+      "top_performers": [
+        "PRESTIGE",
+        "OBEROIRLTY",
+        "SOBHA"
+      ],
+      "weak_performers": [
+        "EMBASSY",
+        "SIGNATURE"
+      ]
+    },
+    {
       "id": "PSU_BANK",
       "symbol": "NIFTY PSU BANK",
       "name": "Nifty PSU Bank Index",
@@ -403,7 +403,7 @@
       "market_cap_weight_pct": 2.6,
       "pe_ratio": 8.35,
       "proximity_52w_high_pct": 98.7,
-      "advance_decline_ratio": "11:0",
+      "advance_decline_ratio": "9:0",
       "breadth": {
         "pct_above_20dma": 100.0,
         "pct_above_50dma": 100.0,
@@ -502,8 +502,8 @@
         "MAHABANK"
       ],
       "weak_performers": [
-        "UCOBANK",
-        "IOB"
+        "IOB",
+        "UCOBANK"
       ]
     },
     {
@@ -523,12 +523,12 @@
       "market_cap_weight_pct": 4.44,
       "pe_ratio": 47.8,
       "proximity_52w_high_pct": 100.0,
-      "advance_decline_ratio": "27:13",
+      "advance_decline_ratio": "17:9",
       "breadth": {
         "pct_above_20dma": 77.5,
-        "pct_above_50dma": 80.0,
+        "pct_above_50dma": 77.5,
         "pct_above_200dma": 80.0,
-        "participation_score": 72.5
+        "participation_score": 71.4
       },
       "performance": {
         "1D": 2.56,
@@ -546,12 +546,12 @@
         "6M": 14.4,
         "1Y": 29.07
       },
-      "composite_score": 64.2,
+      "composite_score": 63.9,
       "scores": {
-        "composite_score": 64.2,
+        "composite_score": 63.9,
         "rs_component_score": 64.3,
         "momentum_component_score": 59.5,
-        "breadth_component_score": 72.5,
+        "breadth_component_score": 71.4,
         "performance_consistency_score": 58.1
       },
       "transition": {
@@ -618,8 +618,8 @@
       "institutional_flow": "Defensive Sector Rotation",
       "top_performers": [
         "LAURUSLABS",
-        "TORNTPHARM",
-        "DIVISLAB"
+        "DIVISLAB",
+        "RUBICON"
       ],
       "weak_performers": [
         "IPCALAB",
@@ -643,12 +643,12 @@
       "market_cap_weight_pct": 4.98,
       "pe_ratio": 48.95,
       "proximity_52w_high_pct": 100.0,
-      "advance_decline_ratio": "14:6",
+      "advance_decline_ratio": "9:5",
       "breadth": {
-        "pct_above_20dma": 85.0,
-        "pct_above_50dma": 95.0,
+        "pct_above_20dma": 80.0,
+        "pct_above_50dma": 90.0,
         "pct_above_200dma": 80.0,
-        "participation_score": 77.5
+        "participation_score": 72.1
       },
       "performance": {
         "1D": 2.02,
@@ -666,12 +666,12 @@
         "6M": 10.09,
         "1Y": 19.73
       },
-      "composite_score": 62.5,
+      "composite_score": 61.2,
       "scores": {
-        "composite_score": 62.5,
+        "composite_score": 61.2,
         "rs_component_score": 61.0,
         "momentum_component_score": 53.2,
-        "breadth_component_score": 77.5,
+        "breadth_component_score": 72.1,
         "performance_consistency_score": 56.6
       },
       "transition": {
@@ -738,8 +738,8 @@
       "institutional_flow": "Steady DII Inflow",
       "top_performers": [
         "LAURUSLABS",
-        "TORNTPHARM",
-        "DIVISLAB"
+        "DIVISLAB",
+        "TORNTPHARM"
       ],
       "weak_performers": [
         "MAXHEALTH",
@@ -763,12 +763,12 @@
       "market_cap_weight_pct": 8.52,
       "pe_ratio": 20.41,
       "proximity_52w_high_pct": 100.0,
-      "advance_decline_ratio": "20:5",
+      "advance_decline_ratio": "15:4",
       "breadth": {
         "pct_above_20dma": 72.0,
         "pct_above_50dma": 76.0,
         "pct_above_200dma": 70.8,
-        "participation_score": 76.0
+        "participation_score": 75.5
       },
       "performance": {
         "1D": 2.09,
@@ -786,12 +786,12 @@
         "6M": 7.36,
         "1Y": -11.85
       },
-      "composite_score": 61.1,
+      "composite_score": 61.0,
       "scores": {
-        "composite_score": 61.1,
+        "composite_score": 61.0,
         "rs_component_score": 56.4,
         "momentum_component_score": 56.9,
-        "breadth_component_score": 76.0,
+        "breadth_component_score": 75.5,
         "performance_consistency_score": 54.4
       },
       "transition": {
@@ -858,12 +858,12 @@
       "institutional_flow": "Aggressive Rotational Inflow",
       "top_performers": [
         "TECHM",
-        "LTTS",
-        "TCS"
+        "TCS",
+        "INFY"
       ],
       "weak_performers": [
-        "BSOFT",
-        "TATATECH"
+        "IKS",
+        "OFSS"
       ]
     },
     {
@@ -883,10 +883,10 @@
       "market_cap_weight_pct": 11.24,
       "pe_ratio": 17.09,
       "proximity_52w_high_pct": 100.0,
-      "advance_decline_ratio": "46:35",
+      "advance_decline_ratio": "33:25",
       "breadth": {
         "pct_above_20dma": 64.2,
-        "pct_above_50dma": 64.2,
+        "pct_above_50dma": 61.7,
         "pct_above_200dma": 49.4,
         "participation_score": 60.5
       },
@@ -1003,12 +1003,12 @@
       "market_cap_weight_pct": 5.56,
       "pe_ratio": 31.38,
       "proximity_52w_high_pct": 99.7,
-      "advance_decline_ratio": "32:9",
+      "advance_decline_ratio": "17:7",
       "breadth": {
-        "pct_above_20dma": 78.0,
-        "pct_above_50dma": 73.2,
-        "pct_above_200dma": 65.9,
-        "participation_score": 78.0
+        "pct_above_20dma": 75.6,
+        "pct_above_50dma": 70.7,
+        "pct_above_200dma": 63.4,
+        "participation_score": 73.2
       },
       "performance": {
         "1D": 1.92,
@@ -1026,12 +1026,12 @@
         "6M": 1.47,
         "1Y": 1.85
       },
-      "composite_score": 53.1,
+      "composite_score": 51.9,
       "scores": {
-        "composite_score": 53.1,
+        "composite_score": 51.9,
         "rs_component_score": 45.9,
         "momentum_component_score": 42.8,
-        "breadth_component_score": 78.0,
+        "breadth_component_score": 73.2,
         "performance_consistency_score": 45.8
       },
       "transition": {
@@ -1123,12 +1123,12 @@
       "market_cap_weight_pct": 3.73,
       "pe_ratio": 34.85,
       "proximity_52w_high_pct": 99.0,
-      "advance_decline_ratio": "16:12",
+      "advance_decline_ratio": "10:9",
       "breadth": {
-        "pct_above_20dma": 82.1,
+        "pct_above_20dma": 78.6,
         "pct_above_50dma": 78.6,
         "pct_above_200dma": 46.4,
-        "participation_score": 69.6
+        "participation_score": 65.6
       },
       "performance": {
         "1D": 0.85,
@@ -1146,12 +1146,12 @@
         "6M": -7.15,
         "1Y": -13.1
       },
-      "composite_score": 52.5,
+      "composite_score": 51.5,
       "scores": {
-        "composite_score": 52.5,
+        "composite_score": 51.5,
         "rs_component_score": 49.8,
         "momentum_component_score": 36.2,
-        "breadth_component_score": 69.6,
+        "breadth_component_score": 65.6,
         "performance_consistency_score": 57.8
       },
       "transition": {
@@ -1219,7 +1219,7 @@
       "top_performers": [
         "CUPID",
         "GODFRYPHLP",
-        "ABDL"
+        "BALRAMCHIN"
       ],
       "weak_performers": [
         "TATACONSUM",
@@ -1243,12 +1243,12 @@
       "market_cap_weight_pct": 10.25,
       "pe_ratio": 13.46,
       "proximity_52w_high_pct": 99.9,
-      "advance_decline_ratio": "28:20",
+      "advance_decline_ratio": "25:17",
       "breadth": {
-        "pct_above_20dma": 46.9,
-        "pct_above_50dma": 44.9,
-        "pct_above_200dma": 41.3,
-        "participation_score": 52.6
+        "pct_above_20dma": 44.9,
+        "pct_above_50dma": 42.9,
+        "pct_above_200dma": 39.1,
+        "participation_score": 52.2
       },
       "performance": {
         "1D": 1.57,
@@ -1266,12 +1266,12 @@
         "6M": -15.88,
         "1Y": 2.12
       },
-      "composite_score": 48.2,
+      "composite_score": 48.1,
       "scores": {
-        "composite_score": 48.2,
+        "composite_score": 48.1,
         "rs_component_score": 41.0,
         "momentum_component_score": 58.3,
-        "breadth_component_score": 52.6,
+        "breadth_component_score": 52.2,
         "performance_consistency_score": 40.8
       },
       "transition": {
@@ -1338,8 +1338,8 @@
       "institutional_flow": "Value & Yield Flow",
       "top_performers": [
         "ENRIN",
-        "CLEANMAX",
-        "AEGISLOG"
+        "AEGISLOG",
+        "ACMESOLAR"
       ],
       "weak_performers": [
         "ADANIENSOL",
@@ -1363,12 +1363,12 @@
       "market_cap_weight_pct": 11.47,
       "pe_ratio": 13.82,
       "proximity_52w_high_pct": 97.8,
-      "advance_decline_ratio": "34:18",
+      "advance_decline_ratio": "27:14",
       "breadth": {
-        "pct_above_20dma": 58.5,
+        "pct_above_20dma": 60.4,
         "pct_above_50dma": 52.8,
         "pct_above_200dma": 42.3,
-        "participation_score": 61.9
+        "participation_score": 63.1
       },
       "performance": {
         "1D": 1.13,
@@ -1386,12 +1386,12 @@
         "6M": -15.07,
         "1Y": 1.4
       },
-      "composite_score": 46.4,
+      "composite_score": 46.7,
       "scores": {
-        "composite_score": 46.4,
+        "composite_score": 46.7,
         "rs_component_score": 36.6,
         "momentum_component_score": 50.8,
-        "breadth_component_score": 61.9,
+        "breadth_component_score": 63.1,
         "performance_consistency_score": 36.1
       },
       "transition": {
@@ -1483,12 +1483,12 @@
       "market_cap_weight_pct": 4.88,
       "pe_ratio": 14.18,
       "proximity_52w_high_pct": 93.8,
-      "advance_decline_ratio": "10:11",
+      "advance_decline_ratio": "8:9",
       "breadth": {
-        "pct_above_20dma": 42.9,
-        "pct_above_50dma": 23.8,
-        "pct_above_200dma": 15.8,
-        "participation_score": 45.3
+        "pct_above_20dma": 38.1,
+        "pct_above_50dma": 14.3,
+        "pct_above_200dma": 10.5,
+        "participation_score": 42.6
       },
       "performance": {
         "1D": 0.95,
@@ -1506,12 +1506,12 @@
         "6M": -18.44,
         "1Y": 15.7
       },
-      "composite_score": 44.9,
+      "composite_score": 44.2,
       "scores": {
-        "composite_score": 44.9,
+        "composite_score": 44.2,
         "rs_component_score": 40.8,
         "momentum_component_score": 61.8,
-        "breadth_component_score": 45.3,
+        "breadth_component_score": 42.6,
         "performance_consistency_score": 25.6
       },
       "transition": {
@@ -1603,12 +1603,12 @@
       "market_cap_weight_pct": 12.88,
       "pe_ratio": 22.37,
       "proximity_52w_high_pct": 99.9,
-      "advance_decline_ratio": "82:42",
+      "advance_decline_ratio": "60:34",
       "breadth": {
-        "pct_above_20dma": 56.8,
-        "pct_above_50dma": 47.2,
-        "pct_above_200dma": 40.3,
-        "participation_score": 61.5
+        "pct_above_20dma": 57.6,
+        "pct_above_50dma": 46.4,
+        "pct_above_200dma": 38.7,
+        "participation_score": 60.7
       },
       "performance": {
         "1D": 1.57,
@@ -1626,12 +1626,12 @@
         "6M": -4.12,
         "1Y": -2.3
       },
-      "composite_score": 44.0,
+      "composite_score": 43.8,
       "scores": {
-        "composite_score": 44.0,
+        "composite_score": 43.8,
         "rs_component_score": 33.4,
         "momentum_component_score": 40.3,
-        "breadth_component_score": 61.5,
+        "breadth_component_score": 60.7,
         "performance_consistency_score": 45.5
       },
       "transition": {
@@ -1698,8 +1698,8 @@
       "institutional_flow": "Strategic Long-Term Flow",
       "top_performers": [
         "BEML",
-        "IGIL",
-        "ACE"
+        "ACE",
+        "HAL"
       ],
       "weak_performers": [
         "TTML",
@@ -1723,12 +1723,12 @@
       "market_cap_weight_pct": 1.49,
       "pe_ratio": 58.45,
       "proximity_52w_high_pct": 98.6,
-      "advance_decline_ratio": "27:11",
+      "advance_decline_ratio": "15:9",
       "breadth": {
-        "pct_above_20dma": 65.8,
-        "pct_above_50dma": 68.4,
+        "pct_above_20dma": 63.2,
+        "pct_above_50dma": 65.8,
         "pct_above_200dma": 57.9,
-        "participation_score": 68.4
+        "participation_score": 62.9
       },
       "performance": {
         "1D": -0.16,
@@ -1746,12 +1746,12 @@
         "6M": 1.63,
         "1Y": -2.28
       },
-      "composite_score": 43.7,
+      "composite_score": 42.3,
       "scores": {
-        "composite_score": 43.7,
+        "composite_score": 42.3,
         "rs_component_score": 31.2,
         "momentum_component_score": 37.7,
-        "breadth_component_score": 68.4,
+        "breadth_component_score": 62.9,
         "performance_consistency_score": 41.4
       },
       "transition": {
@@ -1818,8 +1818,8 @@
       "institutional_flow": "Consumer Recovery Accumulation",
       "top_performers": [
         "URBANCO",
-        "VMM",
-        "ITCHOTELS"
+        "ITCHOTELS",
+        "ETERNAL"
       ],
       "weak_performers": [
         "CROMPTON",
@@ -1843,7 +1843,7 @@
       "market_cap_weight_pct": 0.25,
       "pe_ratio": 38.65,
       "proximity_52w_high_pct": 93.3,
-      "advance_decline_ratio": "2:2",
+      "advance_decline_ratio": "1:1",
       "breadth": {
         "pct_above_20dma": 50.0,
         "pct_above_50dma": 50.0,
@@ -1950,8 +1950,8 @@
   "leadership": {
     "strongest": [
       "NIFTY BANK",
-      "NIFTY REALTY",
       "NIFTY PVT BANK",
+      "NIFTY REALTY",
       "NIFTY PHARMA"
     ],
     "emerging": [
