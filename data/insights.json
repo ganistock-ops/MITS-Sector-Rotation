@@ -3,7 +3,7 @@
     "system": "MITS 360\u00b0 Quantitative Research Intelligence",
     "report_type": "Daily Sector Flow & Rotation Strategy Matrix",
     "data_status": "AUTHENTIC_QUANTITATIVE_CALCULATION",
-    "timestamp": "2026-12-03T15:30:00+05:30",
+    "timestamp": "2026-12-04T15:30:00+05:30",
     "benchmark": "NIFTY 500 Index",
     "filter_configuration": {
       "min_persistence_sessions": 2,
@@ -11,7 +11,7 @@
       "positive_heading_range": "0.0\u00b0 to 90.0\u00b0"
     }
   },
-  "executive_summary": "Market rotation dynamics on 2026-12-03 reflect active capital reallocation across benchmark sectors. Primary institutional leadership is anchored in NIFTY HEALTHCARE, NIFTY PHARMA, NIFTY ENERGY, supported by robust 20-DMA breadth participation. Concurrently, early-stage momentum acceleration is evident in NIFTY MEDIA, NIFTY METAL, presenting attractive risk/reward rotational entry opportunities as relative strength curves inflect higher against NIFTY 500.",
+  "executive_summary": "Market rotation dynamics on 2026-12-04 reflect active capital reallocation across benchmark sectors. Primary institutional leadership is anchored in NIFTY PVT BANK, NIFTY BANK, NIFTY PSU BANK, supported by robust 20-DMA breadth participation. Concurrently, early-stage momentum acceleration is evident in NIFTY MEDIA, presenting attractive risk/reward rotational entry opportunities as relative strength curves inflect higher against NIFTY 500.",
   "categories": [
     {
       "id": "EMERGING_LEADERSHIP",
@@ -21,20 +21,20 @@
       "alerts": [
         {
           "sector": "NIFTY MEDIA",
-          "heading_angle": "47\u00b0 (Positive Vector)",
+          "heading_angle": "46\u00b0 (Positive Vector)",
           "rs_ratio": 99.83,
-          "rs_momentum": 100.63,
-          "signal": "Improving Quadrant Acceleration (+1.8 w/w)",
-          "summary": "Nifty Media Index displays strong relative momentum expansion (+1.8 w/w), with 25.0% of constituents trading above their 20-day SMA. Advance/decline ratio of 2:2 signals broad institutional participation.",
-          "conviction": "CONFIRMED (3d Streak + Positive Vector)",
+          "rs_momentum": 100.59,
+          "signal": "Improving Quadrant Acceleration (+0.92 w/w)",
+          "summary": "Nifty Media Index displays strong relative momentum expansion (+0.92 w/w), with 25.0% of constituents trading above their 20-day SMA. Advance/decline ratio of 2:2 signals broad institutional participation.",
+          "conviction": "CONFIRMED (4d Streak + Positive Vector)",
           "signal_quality": {
             "symbol": "NIFTY MEDIA",
             "raw_quadrant": "IMPROVING",
-            "consecutive_sessions": 3,
+            "consecutive_sessions": 4,
             "persistence_threshold": 2,
             "persistence_met": true,
             "heading": {
-              "angle": 47.0,
+              "angle": 46.0,
               "is_positive": true,
               "direction_label": "North-East (Accelerating Alpha & Momentum)",
               "confirmation_enabled": false,
@@ -43,35 +43,7 @@
             "is_confirmed": true,
             "confirmation_type": "PERSISTENCE_CONFIRMED",
             "conviction_rating": "HIGH CONVICTION - CONFIRMED",
-            "quality_badge": "CONFIRMED (3d Streak + Positive Vector)"
-          },
-          "institutional_action": "Accumulate leading constituents on minor pullbacks; position for quadrant breakout into Leading."
-        },
-        {
-          "sector": "NIFTY METAL",
-          "heading_angle": "327\u00b0 (Rotational Vector)",
-          "rs_ratio": 99.14,
-          "rs_momentum": 100.51,
-          "signal": "Improving Quadrant Acceleration (+-0.39 w/w)",
-          "summary": "Nifty Metal Index displays strong relative momentum expansion (+-0.39 w/w), with 9.5% of constituents trading above their 20-day SMA. Advance/decline ratio of 6:15 signals broad institutional participation.",
-          "conviction": "CONFIRMED (6d Streak)",
-          "signal_quality": {
-            "symbol": "NIFTY METAL",
-            "raw_quadrant": "IMPROVING",
-            "consecutive_sessions": 6,
-            "persistence_threshold": 2,
-            "persistence_met": true,
-            "heading": {
-              "angle": 327.0,
-              "is_positive": false,
-              "direction_label": "Rotational (327.0\u00b0)",
-              "confirmation_enabled": false,
-              "confirmed": true
-            },
-            "is_confirmed": true,
-            "confirmation_type": "PERSISTENCE_CONFIRMED",
-            "conviction_rating": "MODERATE CONVICTION - CONFIRMED",
-            "quality_badge": "CONFIRMED (6d Streak)"
+            "quality_badge": "CONFIRMED (4d Streak + Positive Vector)"
           },
           "institutional_action": "Accumulate leading constituents on minor pullbacks; position for quadrant breakout into Leading."
         }
@@ -84,49 +56,49 @@
       "badge_color": "green",
       "alerts": [
         {
-          "sector": "NIFTY MEDIA",
-          "heading_angle": "47\u00b0 (Positive North-East)",
-          "rs_ratio": 99.83,
-          "rs_momentum": 100.63,
-          "signal": "Momentum Inflection (+1.8 pts 1W)",
-          "summary": "Nifty Media Index registered the sharpest weekly relative momentum velocity (+1.8). Current RS-Ratio stands at 99.83. Recent 1-Week return of 1.51% outperforms benchmark.",
-          "conviction": "CONFIRMED (3d Streak + Positive Vector)",
+          "sector": "NIFTY PVT BANK",
+          "heading_angle": "56\u00b0 (Positive North-East)",
+          "rs_ratio": 102.66,
+          "rs_momentum": 101.95,
+          "signal": "Momentum Inflection (+3.38 pts 1W)",
+          "summary": "Nifty Private Bank Index registered the sharpest weekly relative momentum velocity (+3.38). Current RS-Ratio stands at 102.66. Recent 1-Week return of 2.95% outperforms benchmark.",
+          "conviction": "EARLY SIGNAL (1d - Pending Streak Confirmation)",
           "signal_quality": {
-            "symbol": "NIFTY MEDIA",
-            "raw_quadrant": "IMPROVING",
-            "consecutive_sessions": 3,
+            "symbol": "NIFTY PVT BANK",
+            "raw_quadrant": "LEADING",
+            "consecutive_sessions": 1,
             "persistence_threshold": 2,
-            "persistence_met": true,
+            "persistence_met": false,
             "heading": {
-              "angle": 47.0,
+              "angle": 56.0,
               "is_positive": true,
               "direction_label": "North-East (Accelerating Alpha & Momentum)",
               "confirmation_enabled": false,
               "confirmed": true
             },
-            "is_confirmed": true,
-            "confirmation_type": "PERSISTENCE_CONFIRMED",
-            "conviction_rating": "HIGH CONVICTION - CONFIRMED",
-            "quality_badge": "CONFIRMED (3d Streak + Positive Vector)"
+            "is_confirmed": false,
+            "confirmation_type": "UNCONFIRMED_EARLY",
+            "conviction_rating": "EARLY PROVISIONAL",
+            "quality_badge": "EARLY SIGNAL (1d - Pending Streak Confirmation)"
           },
           "institutional_action": "Tactical overweight; initiate directional momentum swing positions."
         },
         {
-          "sector": "NIFTY INFRA",
-          "heading_angle": "74\u00b0 (Positive North-East)",
-          "rs_ratio": 98.83,
-          "rs_momentum": 100.04,
-          "signal": "Momentum Inflection (+1.77 pts 1W)",
-          "summary": "Nifty Infrastructure Index registered the sharpest weekly relative momentum velocity (+1.77). Current RS-Ratio stands at 98.83. Recent 1-Week return of -1.44% outperforms benchmark.",
+          "sector": "NIFTY BANK",
+          "heading_angle": "64\u00b0 (Positive North-East)",
+          "rs_ratio": 101.9,
+          "rs_momentum": 101.54,
+          "signal": "Momentum Inflection (+3.0 pts 1W)",
+          "summary": "Nifty Bank Index registered the sharpest weekly relative momentum velocity (+3.0). Current RS-Ratio stands at 101.90. Recent 1-Week return of 1.71% outperforms benchmark.",
           "conviction": "EARLY SIGNAL (1d - Pending Streak Confirmation)",
           "signal_quality": {
-            "symbol": "NIFTY INFRA",
-            "raw_quadrant": "IMPROVING",
+            "symbol": "NIFTY BANK",
+            "raw_quadrant": "LEADING",
             "consecutive_sessions": 1,
             "persistence_threshold": 2,
             "persistence_met": false,
             "heading": {
-              "angle": 74.0,
+              "angle": 64.0,
               "is_positive": true,
               "direction_label": "North-East (Accelerating Alpha & Momentum)",
               "confirmation_enabled": false,
@@ -149,57 +121,29 @@
       "alerts": [
         {
           "sector": "NIFTY REALTY",
-          "heading_angle": "234\u00b0 (South-West Deceleration)",
-          "rs_ratio": 100.08,
-          "rs_momentum": 98.64,
-          "signal": "Weakening Rollover (RS-Momentum: 98.64)",
-          "summary": "Nifty Realty Index is undergoing momentum deceleration (RS-Momentum: 98.64). While RS-Ratio remains above 100 (100.08), breadth is contracting with only 76.9% of constituents above their 20 DMA.",
-          "conviction": "CONFIRMED (3d Streak)",
+          "heading_angle": "220\u00b0 (South-West Deceleration)",
+          "rs_ratio": 100.11,
+          "rs_momentum": 98.99,
+          "signal": "Weakening Rollover (RS-Momentum: 98.99)",
+          "summary": "Nifty Realty Index is undergoing momentum deceleration (RS-Momentum: 98.99). While RS-Ratio remains above 100 (100.11), breadth is contracting with only 76.9% of constituents above their 20 DMA.",
+          "conviction": "CONFIRMED (4d Streak)",
           "signal_quality": {
             "symbol": "NIFTY REALTY",
             "raw_quadrant": "WEAKENING",
-            "consecutive_sessions": 3,
+            "consecutive_sessions": 4,
             "persistence_threshold": 2,
             "persistence_met": true,
             "heading": {
-              "angle": 234.0,
+              "angle": 220.0,
               "is_positive": false,
-              "direction_label": "Rotational (234.0\u00b0)",
+              "direction_label": "Rotational (220.0\u00b0)",
               "confirmation_enabled": false,
               "confirmed": true
             },
             "is_confirmed": true,
             "confirmation_type": "PERSISTENCE_CONFIRMED",
             "conviction_rating": "MODERATE CONVICTION - CONFIRMED",
-            "quality_badge": "CONFIRMED (3d Streak)"
-          },
-          "institutional_action": "Trim trailing profits; raise protective stops on high-beta constituents."
-        },
-        {
-          "sector": "NIFTY FIN SERVICE",
-          "heading_angle": "218\u00b0 (South-West Deceleration)",
-          "rs_ratio": 100.72,
-          "rs_momentum": 99.48,
-          "signal": "Weakening Rollover (RS-Momentum: 99.48)",
-          "summary": "Nifty Financial Services Index is undergoing momentum deceleration (RS-Momentum: 99.48). While RS-Ratio remains above 100 (100.72), breadth is contracting with only 39.5% of constituents above their 20 DMA.",
-          "conviction": "CONFIRMED (3d Streak)",
-          "signal_quality": {
-            "symbol": "NIFTY FIN SERVICE",
-            "raw_quadrant": "WEAKENING",
-            "consecutive_sessions": 3,
-            "persistence_threshold": 2,
-            "persistence_met": true,
-            "heading": {
-              "angle": 218.0,
-              "is_positive": false,
-              "direction_label": "Rotational (218.0\u00b0)",
-              "confirmation_enabled": false,
-              "confirmed": true
-            },
-            "is_confirmed": true,
-            "confirmation_type": "PERSISTENCE_CONFIRMED",
-            "conviction_rating": "MODERATE CONVICTION - CONFIRMED",
-            "quality_badge": "CONFIRMED (3d Streak)"
+            "quality_badge": "CONFIRMED (4d Streak)"
           },
           "institutional_action": "Trim trailing profits; raise protective stops on high-beta constituents."
         }
@@ -212,58 +156,58 @@
       "badge_color": "blue",
       "alerts": [
         {
-          "sector": "NIFTY HEALTHCARE",
-          "heading_angle": "32\u00b0 (Positive North-East)",
-          "rs_ratio": 102.16,
-          "rs_momentum": 101.35,
-          "signal": "Leading Quadrant Confirmation (Score: 72.0)",
-          "summary": "Nifty Healthcare Index anchors primary sector leadership with a Composite Strength Score of 72.0/100. RS-Ratio (102.16) and RS-Momentum (101.35) are mutually supportive. Participation breadth stands at 87.5%.",
-          "conviction": "CONFIRMED (8d Streak + Positive Vector)",
+          "sector": "NIFTY PVT BANK",
+          "heading_angle": "56\u00b0 (Positive North-East)",
+          "rs_ratio": 102.66,
+          "rs_momentum": 101.95,
+          "signal": "Leading Quadrant Confirmation (Score: 73.3)",
+          "summary": "Nifty Private Bank Index anchors primary sector leadership with a Composite Strength Score of 73.3/100. RS-Ratio (102.66) and RS-Momentum (101.95) are mutually supportive. Participation breadth stands at 75.0%.",
+          "conviction": "EARLY SIGNAL (1d - Pending Streak Confirmation)",
           "signal_quality": {
-            "symbol": "NIFTY HEALTHCARE",
+            "symbol": "NIFTY PVT BANK",
             "raw_quadrant": "LEADING",
-            "consecutive_sessions": 8,
+            "consecutive_sessions": 1,
             "persistence_threshold": 2,
-            "persistence_met": true,
+            "persistence_met": false,
             "heading": {
-              "angle": 32.0,
+              "angle": 56.0,
               "is_positive": true,
               "direction_label": "North-East (Accelerating Alpha & Momentum)",
               "confirmation_enabled": false,
               "confirmed": true
             },
-            "is_confirmed": true,
-            "confirmation_type": "PERSISTENCE_CONFIRMED",
-            "conviction_rating": "HIGH CONVICTION - CONFIRMED",
-            "quality_badge": "CONFIRMED (8d Streak + Positive Vector)"
+            "is_confirmed": false,
+            "confirmation_type": "UNCONFIRMED_EARLY",
+            "conviction_rating": "EARLY PROVISIONAL",
+            "quality_badge": "EARLY SIGNAL (1d - Pending Streak Confirmation)"
           },
           "institutional_action": "Maintain core institutional overweight; hold primary breakout winners."
         },
         {
-          "sector": "NIFTY PHARMA",
-          "heading_angle": "299\u00b0 (Vector)",
-          "rs_ratio": 101.66,
-          "rs_momentum": 100.86,
-          "signal": "Leading Quadrant Confirmation (Score: 66.4)",
-          "summary": "Nifty Pharma Index anchors primary sector leadership with a Composite Strength Score of 66.4/100. RS-Ratio (101.66) and RS-Momentum (100.86) are mutually supportive. Participation breadth stands at 77.5%.",
-          "conviction": "CONFIRMED (7d Streak)",
+          "sector": "NIFTY BANK",
+          "heading_angle": "64\u00b0 (Positive North-East)",
+          "rs_ratio": 101.9,
+          "rs_momentum": 101.54,
+          "signal": "Leading Quadrant Confirmation (Score: 70.9)",
+          "summary": "Nifty Bank Index anchors primary sector leadership with a Composite Strength Score of 70.9/100. RS-Ratio (101.90) and RS-Momentum (101.54) are mutually supportive. Participation breadth stands at 82.1%.",
+          "conviction": "EARLY SIGNAL (1d - Pending Streak Confirmation)",
           "signal_quality": {
-            "symbol": "NIFTY PHARMA",
+            "symbol": "NIFTY BANK",
             "raw_quadrant": "LEADING",
-            "consecutive_sessions": 7,
+            "consecutive_sessions": 1,
             "persistence_threshold": 2,
-            "persistence_met": true,
+            "persistence_met": false,
             "heading": {
-              "angle": 299.0,
-              "is_positive": false,
-              "direction_label": "Rotational (299.0\u00b0)",
+              "angle": 64.0,
+              "is_positive": true,
+              "direction_label": "North-East (Accelerating Alpha & Momentum)",
               "confirmation_enabled": false,
               "confirmed": true
             },
-            "is_confirmed": true,
-            "confirmation_type": "PERSISTENCE_CONFIRMED",
-            "conviction_rating": "MODERATE CONVICTION - CONFIRMED",
-            "quality_badge": "CONFIRMED (7d Streak)"
+            "is_confirmed": false,
+            "confirmation_type": "UNCONFIRMED_EARLY",
+            "conviction_rating": "EARLY PROVISIONAL",
+            "quality_badge": "EARLY SIGNAL (1d - Pending Streak Confirmation)"
           },
           "institutional_action": "Maintain core institutional overweight; hold primary breakout winners."
         }
