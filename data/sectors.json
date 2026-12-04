@@ -23,7 +23,7 @@
       "6M": 7.11,
       "1Y": 0.39
     },
-    "calculated_at": "2026-12-03T15:44:19.410021"
+    "calculated_at": "2026-12-04T09:34:40.851260"
   },
   "sectors": [
     {
@@ -747,6 +747,126 @@
       ]
     },
     {
+      "id": "AUTO",
+      "symbol": "NIFTY AUTO",
+      "name": "Nifty Auto Index",
+      "category": "Consumer Discretionary / Cyclical",
+      "quadrant": "LAGGING",
+      "current_rs_ratio": 99.35,
+      "current_rs_momentum": 99.51,
+      "change_rs_ratio_1w": -0.8,
+      "change_rs_momentum_1w": 0.03,
+      "rotation_heading": 178,
+      "rotation_velocity": "High",
+      "weeks_in_quadrant": 1,
+      "consecutive_sessions_in_quadrant": 5,
+      "market_cap_weight_pct": 0.0,
+      "pe_ratio": 30.71,
+      "proximity_52w_high_pct": 97.6,
+      "advance_decline_ratio": "21:19",
+      "breadth": {
+        "pct_above_20dma": 60.0,
+        "pct_above_50dma": 70.0,
+        "pct_above_200dma": 57.5,
+        "participation_score": 56.2
+      },
+      "performance": {
+        "1D": -0.25,
+        "1W": -1.73,
+        "1M": 9.19,
+        "3M": -2.47,
+        "6M": 7.8,
+        "1Y": 1.56
+      },
+      "alpha": {
+        "1D": -0.23,
+        "1W": -1.58,
+        "1M": 1.06,
+        "3M": -5.02,
+        "6M": 0.69,
+        "1Y": 1.17
+      },
+      "composite_score": 47.7,
+      "scores": {
+        "composite_score": 47.7,
+        "rs_component_score": 43.5,
+        "momentum_component_score": 45.1,
+        "breadth_component_score": 56.2,
+        "performance_consistency_score": 47.6
+      },
+      "transition": {
+        "has_transitioned": true,
+        "previous_quadrant": "WEAKENING",
+        "transition_signal": "WEAKENING_TO_LAGGING",
+        "transition_description": "Active quadrant rotation from WEAKENING to LAGGING"
+      },
+      "historical_trail": [
+        {
+          "week": "T-4",
+          "date": "2026-11-03",
+          "rs_ratio": 100.17,
+          "rs_momentum": 99.84
+        },
+        {
+          "week": "T-3",
+          "date": "2026-11-11",
+          "rs_ratio": 101.89,
+          "rs_momentum": 100.92
+        },
+        {
+          "week": "T-2",
+          "date": "2026-11-18",
+          "rs_ratio": 98.94,
+          "rs_momentum": 99.03
+        },
+        {
+          "week": "T-1",
+          "date": "2026-11-26",
+          "rs_ratio": 100.15,
+          "rs_momentum": 99.48
+        },
+        {
+          "week": "T-0",
+          "date": "2026-12-03",
+          "rs_ratio": 99.35,
+          "rs_momentum": 99.51
+        }
+      ],
+      "signal_evaluation": {
+        "symbol": "NIFTY AUTO",
+        "raw_quadrant": "LAGGING",
+        "consecutive_sessions": 5,
+        "persistence_threshold": 2,
+        "persistence_met": true,
+        "heading": {
+          "angle": 178.0,
+          "is_positive": false,
+          "direction_label": "Rotational (178.0\u00b0)",
+          "confirmation_enabled": false,
+          "confirmed": true
+        },
+        "is_confirmed": true,
+        "confirmation_type": "PERSISTENCE_CONFIRMED",
+        "conviction_rating": "MODERATE CONVICTION - CONFIRMED",
+        "quality_badge": "CONFIRMED (5d Streak)"
+      },
+      "key_drivers": [
+        "EV penetration acceleration",
+        "Strong rural volume recovery",
+        "Margin expansion via benign raw material prices"
+      ],
+      "institutional_flow": "Heavy FII Inflow",
+      "top_performers": [
+        "FORCEMOT",
+        "SONACOMS",
+        "CIEINDIA"
+      ],
+      "weak_performers": [
+        "GABRIEL",
+        "OLAELEC"
+      ]
+    },
+    {
       "id": "MEDIA",
       "symbol": "NIFTY MEDIA",
       "name": "Nifty Media Index",
@@ -987,126 +1107,6 @@
       ]
     },
     {
-      "id": "AUTO",
-      "symbol": "NIFTY AUTO",
-      "name": "Nifty Auto Index",
-      "category": "Consumer Discretionary / Cyclical",
-      "quadrant": "LAGGING",
-      "current_rs_ratio": 99.35,
-      "current_rs_momentum": 99.51,
-      "change_rs_ratio_1w": -0.8,
-      "change_rs_momentum_1w": 0.03,
-      "rotation_heading": 178,
-      "rotation_velocity": "High",
-      "weeks_in_quadrant": 1,
-      "consecutive_sessions_in_quadrant": 5,
-      "market_cap_weight_pct": 0.0,
-      "pe_ratio": 30.71,
-      "proximity_52w_high_pct": 97.6,
-      "advance_decline_ratio": "21:20",
-      "breadth": {
-        "pct_above_20dma": 58.5,
-        "pct_above_50dma": 68.3,
-        "pct_above_200dma": 56.1,
-        "participation_score": 54.9
-      },
-      "performance": {
-        "1D": -0.25,
-        "1W": -1.73,
-        "1M": 9.19,
-        "3M": -2.47,
-        "6M": 7.8,
-        "1Y": 1.56
-      },
-      "alpha": {
-        "1D": -0.23,
-        "1W": -1.58,
-        "1M": 1.06,
-        "3M": -5.02,
-        "6M": 0.69,
-        "1Y": 1.17
-      },
-      "composite_score": 47.4,
-      "scores": {
-        "composite_score": 47.4,
-        "rs_component_score": 43.5,
-        "momentum_component_score": 45.1,
-        "breadth_component_score": 54.9,
-        "performance_consistency_score": 47.6
-      },
-      "transition": {
-        "has_transitioned": true,
-        "previous_quadrant": "WEAKENING",
-        "transition_signal": "WEAKENING_TO_LAGGING",
-        "transition_description": "Active quadrant rotation from WEAKENING to LAGGING"
-      },
-      "historical_trail": [
-        {
-          "week": "T-4",
-          "date": "2026-11-03",
-          "rs_ratio": 100.17,
-          "rs_momentum": 99.84
-        },
-        {
-          "week": "T-3",
-          "date": "2026-11-11",
-          "rs_ratio": 101.89,
-          "rs_momentum": 100.92
-        },
-        {
-          "week": "T-2",
-          "date": "2026-11-18",
-          "rs_ratio": 98.94,
-          "rs_momentum": 99.03
-        },
-        {
-          "week": "T-1",
-          "date": "2026-11-26",
-          "rs_ratio": 100.15,
-          "rs_momentum": 99.48
-        },
-        {
-          "week": "T-0",
-          "date": "2026-12-03",
-          "rs_ratio": 99.35,
-          "rs_momentum": 99.51
-        }
-      ],
-      "signal_evaluation": {
-        "symbol": "NIFTY AUTO",
-        "raw_quadrant": "LAGGING",
-        "consecutive_sessions": 5,
-        "persistence_threshold": 2,
-        "persistence_met": true,
-        "heading": {
-          "angle": 178.0,
-          "is_positive": false,
-          "direction_label": "Rotational (178.0\u00b0)",
-          "confirmation_enabled": false,
-          "confirmed": true
-        },
-        "is_confirmed": true,
-        "confirmation_type": "PERSISTENCE_CONFIRMED",
-        "conviction_rating": "MODERATE CONVICTION - CONFIRMED",
-        "quality_badge": "CONFIRMED (5d Streak)"
-      },
-      "key_drivers": [
-        "EV penetration acceleration",
-        "Strong rural volume recovery",
-        "Margin expansion via benign raw material prices"
-      ],
-      "institutional_flow": "Heavy FII Inflow",
-      "top_performers": [
-        "FORCEMOT",
-        "SONACOMS",
-        "CIEINDIA"
-      ],
-      "weak_performers": [
-        "GABRIEL",
-        "OLAELEC"
-      ]
-    },
-    {
       "id": "REALTY",
       "symbol": "NIFTY REALTY",
       "name": "Nifty Realty Index",
@@ -1123,12 +1123,12 @@
       "market_cap_weight_pct": 0.0,
       "pe_ratio": 40.07,
       "proximity_52w_high_pct": 96.8,
-      "advance_decline_ratio": "2:9",
+      "advance_decline_ratio": "2:11",
       "breadth": {
         "pct_above_20dma": 76.9,
         "pct_above_50dma": 76.9,
         "pct_above_200dma": 69.2,
-        "participation_score": 47.5
+        "participation_score": 46.1
       },
       "performance": {
         "1D": -0.51,
@@ -1146,12 +1146,12 @@
         "6M": 17.97,
         "1Y": 4.26
       },
-      "composite_score": 47.3,
+      "composite_score": 47.0,
       "scores": {
-        "composite_score": 47.3,
+        "composite_score": 47.0,
         "rs_component_score": 50.8,
         "momentum_component_score": 36.4,
-        "breadth_component_score": 47.5,
+        "breadth_component_score": 46.1,
         "performance_consistency_score": 57.3
       },
       "transition": {

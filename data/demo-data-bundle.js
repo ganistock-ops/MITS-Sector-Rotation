@@ -28,7 +28,7 @@ window.MITS_EOD_DATA = {
       "6M": 7.11,
       "1Y": 0.39
     },
-    "calculated_at": "2026-12-03T15:44:19.410021"
+    "calculated_at": "2026-12-04T09:34:40.851260"
   },
   "sectors": [
     {
@@ -752,6 +752,126 @@ window.MITS_EOD_DATA = {
       ]
     },
     {
+      "id": "AUTO",
+      "symbol": "NIFTY AUTO",
+      "name": "Nifty Auto Index",
+      "category": "Consumer Discretionary / Cyclical",
+      "quadrant": "LAGGING",
+      "current_rs_ratio": 99.35,
+      "current_rs_momentum": 99.51,
+      "change_rs_ratio_1w": -0.8,
+      "change_rs_momentum_1w": 0.03,
+      "rotation_heading": 178,
+      "rotation_velocity": "High",
+      "weeks_in_quadrant": 1,
+      "consecutive_sessions_in_quadrant": 5,
+      "market_cap_weight_pct": 0.0,
+      "pe_ratio": 30.71,
+      "proximity_52w_high_pct": 97.6,
+      "advance_decline_ratio": "21:19",
+      "breadth": {
+        "pct_above_20dma": 60.0,
+        "pct_above_50dma": 70.0,
+        "pct_above_200dma": 57.5,
+        "participation_score": 56.2
+      },
+      "performance": {
+        "1D": -0.25,
+        "1W": -1.73,
+        "1M": 9.19,
+        "3M": -2.47,
+        "6M": 7.8,
+        "1Y": 1.56
+      },
+      "alpha": {
+        "1D": -0.23,
+        "1W": -1.58,
+        "1M": 1.06,
+        "3M": -5.02,
+        "6M": 0.69,
+        "1Y": 1.17
+      },
+      "composite_score": 47.7,
+      "scores": {
+        "composite_score": 47.7,
+        "rs_component_score": 43.5,
+        "momentum_component_score": 45.1,
+        "breadth_component_score": 56.2,
+        "performance_consistency_score": 47.6
+      },
+      "transition": {
+        "has_transitioned": true,
+        "previous_quadrant": "WEAKENING",
+        "transition_signal": "WEAKENING_TO_LAGGING",
+        "transition_description": "Active quadrant rotation from WEAKENING to LAGGING"
+      },
+      "historical_trail": [
+        {
+          "week": "T-4",
+          "date": "2026-11-03",
+          "rs_ratio": 100.17,
+          "rs_momentum": 99.84
+        },
+        {
+          "week": "T-3",
+          "date": "2026-11-11",
+          "rs_ratio": 101.89,
+          "rs_momentum": 100.92
+        },
+        {
+          "week": "T-2",
+          "date": "2026-11-18",
+          "rs_ratio": 98.94,
+          "rs_momentum": 99.03
+        },
+        {
+          "week": "T-1",
+          "date": "2026-11-26",
+          "rs_ratio": 100.15,
+          "rs_momentum": 99.48
+        },
+        {
+          "week": "T-0",
+          "date": "2026-12-03",
+          "rs_ratio": 99.35,
+          "rs_momentum": 99.51
+        }
+      ],
+      "signal_evaluation": {
+        "symbol": "NIFTY AUTO",
+        "raw_quadrant": "LAGGING",
+        "consecutive_sessions": 5,
+        "persistence_threshold": 2,
+        "persistence_met": true,
+        "heading": {
+          "angle": 178.0,
+          "is_positive": false,
+          "direction_label": "Rotational (178.0\u00b0)",
+          "confirmation_enabled": false,
+          "confirmed": true
+        },
+        "is_confirmed": true,
+        "confirmation_type": "PERSISTENCE_CONFIRMED",
+        "conviction_rating": "MODERATE CONVICTION - CONFIRMED",
+        "quality_badge": "CONFIRMED (5d Streak)"
+      },
+      "key_drivers": [
+        "EV penetration acceleration",
+        "Strong rural volume recovery",
+        "Margin expansion via benign raw material prices"
+      ],
+      "institutional_flow": "Heavy FII Inflow",
+      "top_performers": [
+        "FORCEMOT",
+        "SONACOMS",
+        "CIEINDIA"
+      ],
+      "weak_performers": [
+        "GABRIEL",
+        "OLAELEC"
+      ]
+    },
+    {
       "id": "MEDIA",
       "symbol": "NIFTY MEDIA",
       "name": "Nifty Media Index",
@@ -992,126 +1112,6 @@ window.MITS_EOD_DATA = {
       ]
     },
     {
-      "id": "AUTO",
-      "symbol": "NIFTY AUTO",
-      "name": "Nifty Auto Index",
-      "category": "Consumer Discretionary / Cyclical",
-      "quadrant": "LAGGING",
-      "current_rs_ratio": 99.35,
-      "current_rs_momentum": 99.51,
-      "change_rs_ratio_1w": -0.8,
-      "change_rs_momentum_1w": 0.03,
-      "rotation_heading": 178,
-      "rotation_velocity": "High",
-      "weeks_in_quadrant": 1,
-      "consecutive_sessions_in_quadrant": 5,
-      "market_cap_weight_pct": 0.0,
-      "pe_ratio": 30.71,
-      "proximity_52w_high_pct": 97.6,
-      "advance_decline_ratio": "21:20",
-      "breadth": {
-        "pct_above_20dma": 58.5,
-        "pct_above_50dma": 68.3,
-        "pct_above_200dma": 56.1,
-        "participation_score": 54.9
-      },
-      "performance": {
-        "1D": -0.25,
-        "1W": -1.73,
-        "1M": 9.19,
-        "3M": -2.47,
-        "6M": 7.8,
-        "1Y": 1.56
-      },
-      "alpha": {
-        "1D": -0.23,
-        "1W": -1.58,
-        "1M": 1.06,
-        "3M": -5.02,
-        "6M": 0.69,
-        "1Y": 1.17
-      },
-      "composite_score": 47.4,
-      "scores": {
-        "composite_score": 47.4,
-        "rs_component_score": 43.5,
-        "momentum_component_score": 45.1,
-        "breadth_component_score": 54.9,
-        "performance_consistency_score": 47.6
-      },
-      "transition": {
-        "has_transitioned": true,
-        "previous_quadrant": "WEAKENING",
-        "transition_signal": "WEAKENING_TO_LAGGING",
-        "transition_description": "Active quadrant rotation from WEAKENING to LAGGING"
-      },
-      "historical_trail": [
-        {
-          "week": "T-4",
-          "date": "2026-11-03",
-          "rs_ratio": 100.17,
-          "rs_momentum": 99.84
-        },
-        {
-          "week": "T-3",
-          "date": "2026-11-11",
-          "rs_ratio": 101.89,
-          "rs_momentum": 100.92
-        },
-        {
-          "week": "T-2",
-          "date": "2026-11-18",
-          "rs_ratio": 98.94,
-          "rs_momentum": 99.03
-        },
-        {
-          "week": "T-1",
-          "date": "2026-11-26",
-          "rs_ratio": 100.15,
-          "rs_momentum": 99.48
-        },
-        {
-          "week": "T-0",
-          "date": "2026-12-03",
-          "rs_ratio": 99.35,
-          "rs_momentum": 99.51
-        }
-      ],
-      "signal_evaluation": {
-        "symbol": "NIFTY AUTO",
-        "raw_quadrant": "LAGGING",
-        "consecutive_sessions": 5,
-        "persistence_threshold": 2,
-        "persistence_met": true,
-        "heading": {
-          "angle": 178.0,
-          "is_positive": false,
-          "direction_label": "Rotational (178.0\u00b0)",
-          "confirmation_enabled": false,
-          "confirmed": true
-        },
-        "is_confirmed": true,
-        "confirmation_type": "PERSISTENCE_CONFIRMED",
-        "conviction_rating": "MODERATE CONVICTION - CONFIRMED",
-        "quality_badge": "CONFIRMED (5d Streak)"
-      },
-      "key_drivers": [
-        "EV penetration acceleration",
-        "Strong rural volume recovery",
-        "Margin expansion via benign raw material prices"
-      ],
-      "institutional_flow": "Heavy FII Inflow",
-      "top_performers": [
-        "FORCEMOT",
-        "SONACOMS",
-        "CIEINDIA"
-      ],
-      "weak_performers": [
-        "GABRIEL",
-        "OLAELEC"
-      ]
-    },
-    {
       "id": "REALTY",
       "symbol": "NIFTY REALTY",
       "name": "Nifty Realty Index",
@@ -1128,12 +1128,12 @@ window.MITS_EOD_DATA = {
       "market_cap_weight_pct": 0.0,
       "pe_ratio": 40.07,
       "proximity_52w_high_pct": 96.8,
-      "advance_decline_ratio": "2:9",
+      "advance_decline_ratio": "2:11",
       "breadth": {
         "pct_above_20dma": 76.9,
         "pct_above_50dma": 76.9,
         "pct_above_200dma": 69.2,
-        "participation_score": 47.5
+        "participation_score": 46.1
       },
       "performance": {
         "1D": -0.51,
@@ -1151,12 +1151,12 @@ window.MITS_EOD_DATA = {
         "6M": 17.97,
         "1Y": 4.26
       },
-      "composite_score": 47.3,
+      "composite_score": 47.0,
       "scores": {
-        "composite_score": 47.3,
+        "composite_score": 47.0,
         "rs_component_score": 50.8,
         "momentum_component_score": 36.4,
-        "breadth_component_score": 47.5,
+        "breadth_component_score": 46.1,
         "performance_consistency_score": 57.3
       },
       "transition": {
@@ -1981,7 +1981,7 @@ window.MITS_EOD_DATA = {
   "metadata": {
     "system": "MITS 360\u00b0 Stock Leadership Engine",
     "phase": "PHASE 3 - QUANTITATIVE CALCULATIONS",
-    "total_stocks_tracked": 493,
+    "total_stocks_tracked": 492,
     "latest_trade_date": "2026-12-03",
     "last_updated": "2026-12-03T15:30:00+05:30",
     "data_source": "Official NSE UDiFF EOD Bhavcopy"
@@ -2003,24 +2003,6 @@ window.MITS_EOD_DATA = {
       "volume_trend": "Normal Liquidity",
       "leadership_status": "LAGGING",
       "proximity_52w_high": 94.0,
-      "above_20dma": false
-    },
-    {
-      "symbol": "ARE&M",
-      "name": "Amara Raja Energy & Mobility Ltd.",
-      "industry": "Automobile and Auto Components",
-      "sector_id": "AUTO",
-      "sector_name": "Nifty Auto",
-      "price": 725.55,
-      "change_1d": -0.99,
-      "change_1w": -0.15,
-      "change_1m": 2.42,
-      "rs_score": 99.6,
-      "momentum_score": 96.7,
-      "volume_ratio_20d": 0.36,
-      "volume_trend": "Low Volume Consolidation",
-      "leadership_status": "LAGGING",
-      "proximity_52w_high": 93.7,
       "above_20dma": false
     },
     {
@@ -10687,16 +10669,16 @@ window.MITS_EOD_DATA = {
       "industry": "Realty",
       "sector_id": "REALTY",
       "sector_name": "Nifty Realty",
-      "price": 314.56,
-      "change_1d": 0.0,
-      "change_1w": -1.39,
-      "change_1m": 0.28,
-      "rs_score": 99.0,
-      "momentum_score": 94.3,
-      "volume_ratio_20d": 0.0,
-      "volume_trend": "Low Volume Consolidation",
-      "leadership_status": "CONSOLIDATION",
-      "proximity_52w_high": 97.3,
+      "price": 312.39,
+      "change_1d": -0.69,
+      "change_1w": -2.07,
+      "change_1m": -0.41,
+      "rs_score": 98.3,
+      "momentum_score": 103.9,
+      "volume_ratio_20d": 1.99,
+      "volume_trend": "Institutional Distribution",
+      "leadership_status": "LAGGING",
+      "proximity_52w_high": 96.6,
       "above_20dma": false
     },
     {
@@ -10723,16 +10705,16 @@ window.MITS_EOD_DATA = {
       "industry": "Realty",
       "sector_id": "REALTY",
       "sector_name": "Nifty Realty",
-      "price": 422.65,
-      "change_1d": 0.0,
-      "change_1w": 0.03,
-      "change_1m": 2.79,
-      "rs_score": 100.0,
-      "momentum_score": 95.0,
-      "volume_ratio_20d": 0.0,
+      "price": 420.77,
+      "change_1d": -0.44,
+      "change_1w": -0.42,
+      "change_1m": 2.33,
+      "rs_score": 99.6,
+      "momentum_score": 96.1,
+      "volume_ratio_20d": 0.27,
       "volume_trend": "Low Volume Consolidation",
-      "leadership_status": "TREND CONTINUATION",
-      "proximity_52w_high": 99.1,
+      "leadership_status": "CONSOLIDATION",
+      "proximity_52w_high": 98.7,
       "above_20dma": true
     },
     {
@@ -11141,12 +11123,12 @@ window.MITS_EOD_DATA = {
     "system": "MITS 360\u00b0 Sector Forward Outlook Engine",
     "version": "1.0.0",
     "product": "Sector Forward Outlook Intelligence",
-    "generated_at": "2026-12-03T15:44:19.405519",
+    "generated_at": "2026-12-04T09:34:40.846277",
     "latest_trade_date": "2026-12-03",
     "benchmark": "NIFTY 500",
     "total_sectors_evaluated": 16,
     "historical_sessions_analyzed": 260,
-    "execution_time_seconds": 2.2,
+    "execution_time_seconds": 2.88,
     "data_status": "AUTHENTIC_QUANTITATIVE_OUTLOOK",
     "disclaimer": "Forward outlooks represent historical-data-based probabilistic estimates, not guaranteed future performance forecasts."
   },
@@ -11514,7 +11496,7 @@ window.MITS_EOD_DATA = {
           "rationale": {
             "rs_driver": "Mild relative discount (RS-Ratio 99.4 < 100), consolidating near benchmark equilibrium.",
             "momentum_driver": "Rotation vector points North-West (Momentum Surge) at 177.9\u00b0 with velocity of 0.80. RS-Momentum stands at 99.5.",
-            "breadth_driver": "Selective constituent participation with 58.5% above 20 DMA (A/D: 21:20).",
+            "breadth_driver": "Selective constituent participation with 60.0% above 20 DMA (A/D: 21:19).",
             "horizon_synthesis": "Nifty Auto exhibits balanced consolidation. Forward relative performance expected to track close to NIFTY 500."
           },
           "rank": 10
@@ -11670,7 +11652,7 @@ window.MITS_EOD_DATA = {
           "rationale": {
             "rs_driver": "Positive relative strength baseline (RS-Ratio 100.1), holding above the 100.0 benchmark threshold.",
             "momentum_driver": "Rotation vector points South-West (Exhaustion / Lagging) at 233.5\u00b0 with velocity of 4.46. RS-Momentum stands at 98.6.",
-            "breadth_driver": "Broad constituent breadth with 76.9% of sector stocks trading above their 20 DMA (A/D: 2:9).",
+            "breadth_driver": "Broad constituent breadth with 76.9% of sector stocks trading above their 20 DMA (A/D: 2:11).",
             "horizon_synthesis": "Nifty Realty demonstrates relative deceleration. Historical probabilities indicate trailing benchmark returns over Short-Term (1 Week)."
           },
           "rank": 16
@@ -11910,7 +11892,7 @@ window.MITS_EOD_DATA = {
           "rationale": {
             "rs_driver": "Mild relative discount (RS-Ratio 99.4 < 100), consolidating near benchmark equilibrium.",
             "momentum_driver": "Rotation vector points North-West (Momentum Surge) at 177.9\u00b0 with velocity of 0.80. RS-Momentum stands at 99.5.",
-            "breadth_driver": "Selective constituent participation with 58.5% above 20 DMA (A/D: 21:20).",
+            "breadth_driver": "Selective constituent participation with 60.0% above 20 DMA (A/D: 21:19).",
             "horizon_synthesis": "Nifty Auto shows constructive momentum improvement. Favorable risk/reward for Medium-Term (1 Month) rotation continuation."
           },
           "rank": 5
@@ -12092,7 +12074,7 @@ window.MITS_EOD_DATA = {
           "rationale": {
             "rs_driver": "Positive relative strength baseline (RS-Ratio 100.1), holding above the 100.0 benchmark threshold.",
             "momentum_driver": "Rotation vector points South-West (Exhaustion / Lagging) at 233.5\u00b0 with velocity of 4.46. RS-Momentum stands at 98.6.",
-            "breadth_driver": "Broad constituent breadth with 76.9% of sector stocks trading above their 20 DMA (A/D: 2:9).",
+            "breadth_driver": "Broad constituent breadth with 76.9% of sector stocks trading above their 20 DMA (A/D: 2:11).",
             "horizon_synthesis": "Nifty Realty shows constructive momentum improvement. Favorable risk/reward for Medium-Term (1 Month) rotation continuation."
           },
           "rank": 12
@@ -12566,7 +12548,7 @@ window.MITS_EOD_DATA = {
           "rationale": {
             "rs_driver": "Mild relative discount (RS-Ratio 99.4 < 100), consolidating near benchmark equilibrium.",
             "momentum_driver": "Rotation vector points North-West (Momentum Surge) at 177.9\u00b0 with velocity of 0.80. RS-Momentum stands at 99.5.",
-            "breadth_driver": "Selective constituent participation with 58.5% above 20 DMA (A/D: 21:20).",
+            "breadth_driver": "Selective constituent participation with 60.0% above 20 DMA (A/D: 21:19).",
             "horizon_synthesis": "Nifty Auto shows constructive momentum improvement. Favorable risk/reward for Long-Term (3 Months) rotation continuation."
           },
           "rank": 10
@@ -12722,7 +12704,7 @@ window.MITS_EOD_DATA = {
           "rationale": {
             "rs_driver": "Positive relative strength baseline (RS-Ratio 100.1), holding above the 100.0 benchmark threshold.",
             "momentum_driver": "Rotation vector points South-West (Exhaustion / Lagging) at 233.5\u00b0 with velocity of 4.46. RS-Momentum stands at 98.6.",
-            "breadth_driver": "Broad constituent breadth with 76.9% of sector stocks trading above their 20 DMA (A/D: 2:9).",
+            "breadth_driver": "Broad constituent breadth with 76.9% of sector stocks trading above their 20 DMA (A/D: 2:11).",
             "horizon_synthesis": "Nifty Realty exhibits balanced consolidation. Forward relative performance expected to track close to NIFTY 500."
           },
           "rank": 16
