@@ -25,7 +25,7 @@
           "rs_ratio": 99.39,
           "rs_momentum": 100.86,
           "signal": "Improving Quadrant Acceleration (+-0.32 w/w)",
-          "summary": "Nifty Metal Index displays strong relative momentum expansion (+-0.32 w/w), with 19.0% of constituents trading above their 20-day SMA. Advance/decline ratio of 12:4 signals broad institutional participation.",
+          "summary": "Nifty Metal Index displays strong relative momentum expansion (+-0.32 w/w), with 23.8% of constituents trading above their 20-day SMA. Advance/decline ratio of 14:7 signals broad institutional participation.",
           "conviction": "EARLY SIGNAL (1d - Pending Streak Confirmation)",
           "signal_quality": {
             "symbol": "NIFTY METAL",
@@ -53,7 +53,7 @@
           "rs_ratio": 99.59,
           "rs_momentum": 100.27,
           "signal": "Improving Quadrant Acceleration (+1.5 w/w)",
-          "summary": "Nifty Consumer Durables Index displays strong relative momentum expansion (+1.5 w/w), with 47.4% of constituents trading above their 20-day SMA. Advance/decline ratio of 8:14 signals broad institutional participation.",
+          "summary": "Nifty Consumer Durables Index displays strong relative momentum expansion (+1.5 w/w), with 50.0% of constituents trading above their 20-day SMA. Advance/decline ratio of 16:22 signals broad institutional participation.",
           "conviction": "EARLY SIGNAL (1d - Pending Streak Confirmation)",
           "signal_quality": {
             "symbol": "NIFTY CONSUMER DURABLES",
@@ -153,7 +153,7 @@
           "rs_ratio": 100.09,
           "rs_momentum": 98.3,
           "signal": "Weakening Rollover (RS-Momentum: 98.30)",
-          "summary": "Nifty Financial Services Index is undergoing momentum deceleration (RS-Momentum: 98.30). While RS-Ratio remains above 100 (100.09), breadth is contracting with only 38.3% of constituents above their 20 DMA.",
+          "summary": "Nifty Financial Services Index is undergoing momentum deceleration (RS-Momentum: 98.30). While RS-Ratio remains above 100 (100.09), breadth is contracting with only 39.5% of constituents above their 20 DMA.",
           "conviction": "EARLY SIGNAL (1d - Pending Streak Confirmation)",
           "signal_quality": {
             "symbol": "NIFTY FIN SERVICE",
@@ -216,8 +216,8 @@
           "heading_angle": "47\u00b0 (Positive North-East)",
           "rs_ratio": 102.63,
           "rs_momentum": 102.8,
-          "signal": "Leading Quadrant Confirmation (Score: 78.3)",
-          "summary": "Nifty IT Index anchors primary sector leadership with a Composite Strength Score of 78.3/100. RS-Ratio (102.63) and RS-Momentum (102.80) are mutually supportive. Participation breadth stands at 92.0%.",
+          "signal": "Leading Quadrant Confirmation (Score: 77.8)",
+          "summary": "Nifty IT Index anchors primary sector leadership with a Composite Strength Score of 77.8/100. RS-Ratio (102.63) and RS-Momentum (102.80) are mutually supportive. Participation breadth stands at 90.0%.",
           "conviction": "CONFIRMED (2d Streak + Positive Vector)",
           "signal_quality": {
             "symbol": "NIFTY IT",
@@ -244,8 +244,8 @@
           "heading_angle": "54\u00b0 (Positive North-East)",
           "rs_ratio": 101.72,
           "rs_momentum": 101.17,
-          "signal": "Leading Quadrant Confirmation (Score: 71.0)",
-          "summary": "Nifty Healthcare Index anchors primary sector leadership with a Composite Strength Score of 71.0/100. RS-Ratio (101.72) and RS-Momentum (101.17) are mutually supportive. Participation breadth stands at 90.5%.",
+          "signal": "Leading Quadrant Confirmation (Score: 68.2)",
+          "summary": "Nifty Healthcare Index anchors primary sector leadership with a Composite Strength Score of 68.2/100. RS-Ratio (101.72) and RS-Momentum (101.17) are mutually supportive. Participation breadth stands at 79.3%.",
           "conviction": "CONFIRMED (10d Streak + Positive Vector)",
           "signal_quality": {
             "symbol": "NIFTY HEALTHCARE",
