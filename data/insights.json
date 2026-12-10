@@ -3,7 +3,7 @@
     "system": "MITS 360\u00b0 Quantitative Research Intelligence",
     "report_type": "Daily Sector Flow & Rotation Strategy Matrix",
     "data_status": "AUTHENTIC_QUANTITATIVE_CALCULATION",
-    "timestamp": "2026-12-09T15:30:00+05:30",
+    "timestamp": "2026-12-10T15:30:00+05:30",
     "benchmark": "NIFTY 500 Index",
     "filter_configuration": {
       "min_persistence_sessions": 2,
@@ -11,8 +11,44 @@
       "positive_heading_range": "0.0\u00b0 to 90.0\u00b0"
     }
   },
-  "executive_summary": "Market rotation dynamics on 2026-12-09 reflect active capital reallocation across benchmark sectors. Primary institutional leadership is anchored in NIFTY IT, NIFTY PSU BANK, NIFTY PHARMA, supported by robust 20-DMA breadth participation. Concurrently, early-stage momentum acceleration is evident in emerging leaders, presenting attractive risk/reward rotational entry opportunities as relative strength curves inflect higher against NIFTY 500.",
+  "executive_summary": "Market rotation dynamics on 2026-12-10 reflect active capital reallocation across benchmark sectors. Primary institutional leadership is anchored in NIFTY PSU BANK, NIFTY PHARMA, NIFTY IT, supported by robust 20-DMA breadth participation. Concurrently, early-stage momentum acceleration is evident in NIFTY ENERGY, presenting attractive risk/reward rotational entry opportunities as relative strength curves inflect higher against NIFTY 500.",
   "categories": [
+    {
+      "id": "EMERGING_LEADERSHIP",
+      "title": "Emerging Leadership",
+      "badge": "EARLY STAGE ACCELERATION",
+      "badge_color": "cyan",
+      "alerts": [
+        {
+          "sector": "NIFTY ENERGY",
+          "heading_angle": "216\u00b0 (Rotational Vector)",
+          "rs_ratio": 98.53,
+          "rs_momentum": 100.01,
+          "signal": "Improving Quadrant Acceleration (+-1.18 w/w)",
+          "summary": "Nifty Energy Index displays strong relative momentum expansion (+-1.18 w/w), with 28.6% of constituents trading above their 20-day SMA. Advance/decline ratio of 17:32 signals broad institutional participation.",
+          "conviction": "EARLY SIGNAL (1d - Pending Streak Confirmation)",
+          "signal_quality": {
+            "symbol": "NIFTY ENERGY",
+            "raw_quadrant": "IMPROVING",
+            "consecutive_sessions": 1,
+            "persistence_threshold": 2,
+            "persistence_met": false,
+            "heading": {
+              "angle": 216.0,
+              "is_positive": false,
+              "direction_label": "Rotational (216.0\u00b0)",
+              "confirmation_enabled": false,
+              "confirmed": true
+            },
+            "is_confirmed": false,
+            "confirmation_type": "UNCONFIRMED_EARLY",
+            "conviction_rating": "EARLY PROVISIONAL",
+            "quality_badge": "EARLY SIGNAL (1d - Pending Streak Confirmation)"
+          },
+          "institutional_action": "Accumulate leading constituents on minor pullbacks; position for quadrant breakout into Leading."
+        }
+      ]
+    },
     {
       "id": "IMPROVING_MOMENTUM",
       "title": "Improving Momentum",
@@ -21,20 +57,48 @@
       "alerts": [
         {
           "sector": "NIFTY PSU BANK",
-          "heading_angle": "55\u00b0 (Positive North-East)",
-          "rs_ratio": 101.84,
-          "rs_momentum": 101.91,
-          "signal": "Momentum Inflection (+2.25 pts 1W)",
-          "summary": "Nifty PSU Bank Index registered the sharpest weekly relative momentum velocity (+2.25). Current RS-Ratio stands at 101.84. Recent 1-Week return of 2.26% outperforms benchmark.",
-          "conviction": "EARLY SIGNAL (1d - Pending Streak Confirmation)",
+          "heading_angle": "49\u00b0 (Positive North-East)",
+          "rs_ratio": 101.96,
+          "rs_momentum": 101.48,
+          "signal": "Momentum Inflection (+3.46 pts 1W)",
+          "summary": "Nifty PSU Bank Index registered the sharpest weekly relative momentum velocity (+3.46). Current RS-Ratio stands at 101.96. Recent 1-Week return of 4.0% outperforms benchmark.",
+          "conviction": "CONFIRMED (2d Streak + Positive Vector)",
           "signal_quality": {
             "symbol": "NIFTY PSU BANK",
+            "raw_quadrant": "LEADING",
+            "consecutive_sessions": 2,
+            "persistence_threshold": 2,
+            "persistence_met": true,
+            "heading": {
+              "angle": 49.0,
+              "is_positive": true,
+              "direction_label": "North-East (Accelerating Alpha & Momentum)",
+              "confirmation_enabled": false,
+              "confirmed": true
+            },
+            "is_confirmed": true,
+            "confirmation_type": "PERSISTENCE_CONFIRMED",
+            "conviction_rating": "HIGH CONVICTION - CONFIRMED",
+            "quality_badge": "CONFIRMED (2d Streak + Positive Vector)"
+          },
+          "institutional_action": "Tactical overweight; initiate directional momentum swing positions."
+        },
+        {
+          "sector": "NIFTY AUTO",
+          "heading_angle": "67\u00b0 (Positive North-East)",
+          "rs_ratio": 100.23,
+          "rs_momentum": 101.62,
+          "signal": "Momentum Inflection (+2.11 pts 1W)",
+          "summary": "Nifty Auto Index registered the sharpest weekly relative momentum velocity (+2.11). Current RS-Ratio stands at 100.23. Recent 1-Week return of 0.38% outperforms benchmark.",
+          "conviction": "EARLY SIGNAL (1d - Pending Streak Confirmation)",
+          "signal_quality": {
+            "symbol": "NIFTY AUTO",
             "raw_quadrant": "LEADING",
             "consecutive_sessions": 1,
             "persistence_threshold": 2,
             "persistence_met": false,
             "heading": {
-              "angle": 55.0,
+              "angle": 67.0,
               "is_positive": true,
               "direction_label": "North-East (Accelerating Alpha & Momentum)",
               "confirmation_enabled": false,
@@ -44,34 +108,6 @@
             "confirmation_type": "UNCONFIRMED_EARLY",
             "conviction_rating": "EARLY PROVISIONAL",
             "quality_badge": "EARLY SIGNAL (1d - Pending Streak Confirmation)"
-          },
-          "institutional_action": "Tactical overweight; initiate directional momentum swing positions."
-        },
-        {
-          "sector": "NIFTY IT",
-          "heading_angle": "33\u00b0 (Positive North-East)",
-          "rs_ratio": 101.98,
-          "rs_momentum": 101.19,
-          "signal": "Momentum Inflection (+1.42 pts 1W)",
-          "summary": "Nifty IT Index registered the sharpest weekly relative momentum velocity (+1.42). Current RS-Ratio stands at 101.98. Recent 1-Week return of 7.98% outperforms benchmark.",
-          "conviction": "CONFIRMED (4d Streak + Positive Vector)",
-          "signal_quality": {
-            "symbol": "NIFTY IT",
-            "raw_quadrant": "LEADING",
-            "consecutive_sessions": 4,
-            "persistence_threshold": 2,
-            "persistence_met": true,
-            "heading": {
-              "angle": 33.0,
-              "is_positive": true,
-              "direction_label": "North-East (Accelerating Alpha & Momentum)",
-              "confirmation_enabled": false,
-              "confirmed": true
-            },
-            "is_confirmed": true,
-            "confirmation_type": "PERSISTENCE_CONFIRMED",
-            "conviction_rating": "HIGH CONVICTION - CONFIRMED",
-            "quality_badge": "CONFIRMED (4d Streak + Positive Vector)"
           },
           "institutional_action": "Tactical overweight; initiate directional momentum swing positions."
         }
@@ -84,23 +120,23 @@
       "badge_color": "yellow",
       "alerts": [
         {
-          "sector": "NIFTY BANK",
-          "heading_angle": "234\u00b0 (South-West Deceleration)",
-          "rs_ratio": 100.33,
-          "rs_momentum": 99.2,
-          "signal": "Weakening Rollover (RS-Momentum: 99.20)",
-          "summary": "Nifty Bank Index is undergoing momentum deceleration (RS-Momentum: 99.20). While RS-Ratio remains above 100 (100.33), breadth is contracting with only 78.6% of constituents above their 20 DMA.",
+          "sector": "NIFTY PVT BANK",
+          "heading_angle": "219\u00b0 (South-West Deceleration)",
+          "rs_ratio": 100.04,
+          "rs_momentum": 98.86,
+          "signal": "Weakening Rollover (RS-Momentum: 98.86)",
+          "summary": "Nifty Private Bank Index is undergoing momentum deceleration (RS-Momentum: 98.86). While RS-Ratio remains above 100 (100.04), breadth is contracting with only 70.0% of constituents above their 20 DMA.",
           "conviction": "EARLY SIGNAL (1d - Pending Streak Confirmation)",
           "signal_quality": {
-            "symbol": "NIFTY BANK",
+            "symbol": "NIFTY PVT BANK",
             "raw_quadrant": "WEAKENING",
             "consecutive_sessions": 1,
             "persistence_threshold": 2,
             "persistence_met": false,
             "heading": {
-              "angle": 234.0,
+              "angle": 219.0,
               "is_positive": false,
-              "direction_label": "Rotational (234.0\u00b0)",
+              "direction_label": "Rotational (219.0\u00b0)",
               "confirmation_enabled": false,
               "confirmed": true
             },
@@ -113,29 +149,29 @@
         },
         {
           "sector": "NIFTY HEALTHCARE",
-          "heading_angle": "254\u00b0 (South-West Deceleration)",
-          "rs_ratio": 101.13,
-          "rs_momentum": 99.55,
-          "signal": "Weakening Rollover (RS-Momentum: 99.55)",
-          "summary": "Nifty Healthcare Index is undergoing momentum deceleration (RS-Momentum: 99.55). While RS-Ratio remains above 100 (101.13), breadth is contracting with only 95.0% of constituents above their 20 DMA.",
-          "conviction": "CONFIRMED (2d Streak)",
+          "heading_angle": "239\u00b0 (South-West Deceleration)",
+          "rs_ratio": 101.15,
+          "rs_momentum": 99.69,
+          "signal": "Weakening Rollover (RS-Momentum: 99.69)",
+          "summary": "Nifty Healthcare Index is undergoing momentum deceleration (RS-Momentum: 99.69). While RS-Ratio remains above 100 (101.15), breadth is contracting with only 80.0% of constituents above their 20 DMA.",
+          "conviction": "CONFIRMED (3d Streak)",
           "signal_quality": {
             "symbol": "NIFTY HEALTHCARE",
             "raw_quadrant": "WEAKENING",
-            "consecutive_sessions": 2,
+            "consecutive_sessions": 3,
             "persistence_threshold": 2,
             "persistence_met": true,
             "heading": {
-              "angle": 254.0,
+              "angle": 239.0,
               "is_positive": false,
-              "direction_label": "Rotational (254.0\u00b0)",
+              "direction_label": "Rotational (239.0\u00b0)",
               "confirmation_enabled": false,
               "confirmed": true
             },
             "is_confirmed": true,
             "confirmation_type": "PERSISTENCE_CONFIRMED",
             "conviction_rating": "MODERATE CONVICTION - CONFIRMED",
-            "quality_badge": "CONFIRMED (2d Streak)"
+            "quality_badge": "CONFIRMED (3d Streak)"
           },
           "institutional_action": "Trim trailing profits; raise protective stops on high-beta constituents."
         }
@@ -148,21 +184,21 @@
       "badge_color": "blue",
       "alerts": [
         {
-          "sector": "NIFTY IT",
-          "heading_angle": "33\u00b0 (Positive North-East)",
-          "rs_ratio": 101.98,
-          "rs_momentum": 101.19,
-          "signal": "Leading Quadrant Confirmation (Score: 73.9)",
-          "summary": "Nifty IT Index anchors primary sector leadership with a Composite Strength Score of 73.9/100. RS-Ratio (101.98) and RS-Momentum (101.19) are mutually supportive. Participation breadth stands at 92.9%.",
-          "conviction": "CONFIRMED (4d Streak + Positive Vector)",
+          "sector": "NIFTY PSU BANK",
+          "heading_angle": "49\u00b0 (Positive North-East)",
+          "rs_ratio": 101.96,
+          "rs_momentum": 101.48,
+          "signal": "Leading Quadrant Confirmation (Score: 67.1)",
+          "summary": "Nifty PSU Bank Index anchors primary sector leadership with a Composite Strength Score of 67.1/100. RS-Ratio (101.96) and RS-Momentum (101.48) are mutually supportive. Participation breadth stands at 63.6%.",
+          "conviction": "CONFIRMED (2d Streak + Positive Vector)",
           "signal_quality": {
-            "symbol": "NIFTY IT",
+            "symbol": "NIFTY PSU BANK",
             "raw_quadrant": "LEADING",
-            "consecutive_sessions": 4,
+            "consecutive_sessions": 2,
             "persistence_threshold": 2,
             "persistence_met": true,
             "heading": {
-              "angle": 33.0,
+              "angle": 49.0,
               "is_positive": true,
               "direction_label": "North-East (Accelerating Alpha & Momentum)",
               "confirmation_enabled": false,
@@ -171,35 +207,35 @@
             "is_confirmed": true,
             "confirmation_type": "PERSISTENCE_CONFIRMED",
             "conviction_rating": "HIGH CONVICTION - CONFIRMED",
-            "quality_badge": "CONFIRMED (4d Streak + Positive Vector)"
+            "quality_badge": "CONFIRMED (2d Streak + Positive Vector)"
           },
           "institutional_action": "Maintain core institutional overweight; hold primary breakout winners."
         },
         {
-          "sector": "NIFTY PSU BANK",
-          "heading_angle": "55\u00b0 (Positive North-East)",
-          "rs_ratio": 101.84,
-          "rs_momentum": 101.91,
-          "signal": "Leading Quadrant Confirmation (Score: 70.5)",
-          "summary": "Nifty PSU Bank Index anchors primary sector leadership with a Composite Strength Score of 70.5/100. RS-Ratio (101.84) and RS-Momentum (101.91) are mutually supportive. Participation breadth stands at 76.3%.",
-          "conviction": "EARLY SIGNAL (1d - Pending Streak Confirmation)",
+          "sector": "NIFTY PHARMA",
+          "heading_angle": "145\u00b0 (Vector)",
+          "rs_ratio": 101.36,
+          "rs_momentum": 101.07,
+          "signal": "Leading Quadrant Confirmation (Score: 60.2)",
+          "summary": "Nifty Pharma Index anchors primary sector leadership with a Composite Strength Score of 60.2/100. RS-Ratio (101.36) and RS-Momentum (101.07) are mutually supportive. Participation breadth stands at 57.5%.",
+          "conviction": "CONFIRMED (12d Streak)",
           "signal_quality": {
-            "symbol": "NIFTY PSU BANK",
+            "symbol": "NIFTY PHARMA",
             "raw_quadrant": "LEADING",
-            "consecutive_sessions": 1,
+            "consecutive_sessions": 12,
             "persistence_threshold": 2,
-            "persistence_met": false,
+            "persistence_met": true,
             "heading": {
-              "angle": 55.0,
-              "is_positive": true,
-              "direction_label": "North-East (Accelerating Alpha & Momentum)",
+              "angle": 145.0,
+              "is_positive": false,
+              "direction_label": "Rotational (145.0\u00b0)",
               "confirmation_enabled": false,
               "confirmed": true
             },
-            "is_confirmed": false,
-            "confirmation_type": "UNCONFIRMED_EARLY",
-            "conviction_rating": "EARLY PROVISIONAL",
-            "quality_badge": "EARLY SIGNAL (1d - Pending Streak Confirmation)"
+            "is_confirmed": true,
+            "confirmation_type": "PERSISTENCE_CONFIRMED",
+            "conviction_rating": "MODERATE CONVICTION - CONFIRMED",
+            "quality_badge": "CONFIRMED (12d Streak)"
           },
           "institutional_action": "Maintain core institutional overweight; hold primary breakout winners."
         }
