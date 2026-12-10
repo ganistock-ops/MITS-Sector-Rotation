@@ -117,7 +117,7 @@
           "rs_ratio": 101.13,
           "rs_momentum": 99.55,
           "signal": "Weakening Rollover (RS-Momentum: 99.55)",
-          "summary": "Nifty Healthcare Index is undergoing momentum deceleration (RS-Momentum: 99.55). While RS-Ratio remains above 100 (101.13), breadth is contracting with only 85.0% of constituents above their 20 DMA.",
+          "summary": "Nifty Healthcare Index is undergoing momentum deceleration (RS-Momentum: 99.55). While RS-Ratio remains above 100 (101.13), breadth is contracting with only 95.0% of constituents above their 20 DMA.",
           "conviction": "CONFIRMED (2d Streak)",
           "signal_quality": {
             "symbol": "NIFTY HEALTHCARE",
@@ -152,8 +152,8 @@
           "heading_angle": "33\u00b0 (Positive North-East)",
           "rs_ratio": 101.98,
           "rs_momentum": 101.19,
-          "signal": "Leading Quadrant Confirmation (Score: 74.1)",
-          "summary": "Nifty IT Index anchors primary sector leadership with a Composite Strength Score of 74.1/100. RS-Ratio (101.98) and RS-Momentum (101.19) are mutually supportive. Participation breadth stands at 93.8%.",
+          "signal": "Leading Quadrant Confirmation (Score: 73.9)",
+          "summary": "Nifty IT Index anchors primary sector leadership with a Composite Strength Score of 73.9/100. RS-Ratio (101.98) and RS-Momentum (101.19) are mutually supportive. Participation breadth stands at 92.9%.",
           "conviction": "CONFIRMED (4d Streak + Positive Vector)",
           "signal_quality": {
             "symbol": "NIFTY IT",
@@ -180,8 +180,8 @@
           "heading_angle": "55\u00b0 (Positive North-East)",
           "rs_ratio": 101.84,
           "rs_momentum": 101.91,
-          "signal": "Leading Quadrant Confirmation (Score: 70.8)",
-          "summary": "Nifty PSU Bank Index anchors primary sector leadership with a Composite Strength Score of 70.8/100. RS-Ratio (101.84) and RS-Momentum (101.91) are mutually supportive. Participation breadth stands at 77.3%.",
+          "signal": "Leading Quadrant Confirmation (Score: 70.5)",
+          "summary": "Nifty PSU Bank Index anchors primary sector leadership with a Composite Strength Score of 70.5/100. RS-Ratio (101.84) and RS-Momentum (101.91) are mutually supportive. Participation breadth stands at 76.3%.",
           "conviction": "EARLY SIGNAL (1d - Pending Streak Confirmation)",
           "signal_quality": {
             "symbol": "NIFTY PSU BANK",
