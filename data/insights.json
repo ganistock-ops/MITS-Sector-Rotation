@@ -25,7 +25,7 @@
           "rs_ratio": 98.53,
           "rs_momentum": 100.01,
           "signal": "Improving Quadrant Acceleration (+-1.18 w/w)",
-          "summary": "Nifty Energy Index displays strong relative momentum expansion (+-1.18 w/w), with 28.6% of constituents trading above their 20-day SMA. Advance/decline ratio of 17:32 signals broad institutional participation.",
+          "summary": "Nifty Energy Index displays strong relative momentum expansion (+-1.18 w/w), with 28.6% of constituents trading above their 20-day SMA. Advance/decline ratio of 15:25 signals broad institutional participation.",
           "conviction": "EARLY SIGNAL (1d - Pending Streak Confirmation)",
           "signal_quality": {
             "symbol": "NIFTY ENERGY",
@@ -153,7 +153,7 @@
           "rs_ratio": 101.15,
           "rs_momentum": 99.69,
           "signal": "Weakening Rollover (RS-Momentum: 99.69)",
-          "summary": "Nifty Healthcare Index is undergoing momentum deceleration (RS-Momentum: 99.69). While RS-Ratio remains above 100 (101.15), breadth is contracting with only 80.0% of constituents above their 20 DMA.",
+          "summary": "Nifty Healthcare Index is undergoing momentum deceleration (RS-Momentum: 99.69). While RS-Ratio remains above 100 (101.15), breadth is contracting with only 85.0% of constituents above their 20 DMA.",
           "conviction": "CONFIRMED (3d Streak)",
           "signal_quality": {
             "symbol": "NIFTY HEALTHCARE",
@@ -216,8 +216,8 @@
           "heading_angle": "145\u00b0 (Vector)",
           "rs_ratio": 101.36,
           "rs_momentum": 101.07,
-          "signal": "Leading Quadrant Confirmation (Score: 60.2)",
-          "summary": "Nifty Pharma Index anchors primary sector leadership with a Composite Strength Score of 60.2/100. RS-Ratio (101.36) and RS-Momentum (101.07) are mutually supportive. Participation breadth stands at 57.5%.",
+          "signal": "Leading Quadrant Confirmation (Score: 61.1)",
+          "summary": "Nifty Pharma Index anchors primary sector leadership with a Composite Strength Score of 61.1/100. RS-Ratio (101.36) and RS-Momentum (101.07) are mutually supportive. Participation breadth stands at 61.2%.",
           "conviction": "CONFIRMED (12d Streak)",
           "signal_quality": {
             "symbol": "NIFTY PHARMA",
