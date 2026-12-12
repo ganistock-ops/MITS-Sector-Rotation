@@ -3,12 +3,12 @@
     "system": "MITS 360\u00b0 Sector Forward Outlook Engine",
     "version": "1.0.0",
     "product": "Sector Forward Outlook Intelligence",
-    "generated_at": "2026-12-12T06:26:20.639370",
+    "generated_at": "2026-12-12T19:07:45.873803",
     "latest_trade_date": "2026-12-11",
     "benchmark": "NIFTY 500",
     "total_sectors_evaluated": 16,
     "historical_sessions_analyzed": 260,
-    "execution_time_seconds": 1.53,
+    "execution_time_seconds": 2.9,
     "data_status": "AUTHENTIC_QUANTITATIVE_OUTLOOK",
     "disclaimer": "Forward outlooks represent historical-data-based probabilistic estimates, not guaranteed future performance forecasts."
   },
@@ -454,7 +454,7 @@
           "rationale": {
             "rs_driver": "Mild relative discount (RS-Ratio 99.8 < 100), consolidating near benchmark equilibrium.",
             "momentum_driver": "Rotation vector points North-West (Momentum Surge) at 110.1\u00b0 with velocity of 1.02. RS-Momentum stands at 99.9.",
-            "breadth_driver": "Selective constituent participation with 53.8% above 20 DMA (A/D: 7:4).",
+            "breadth_driver": "Selective constituent participation with 53.8% above 20 DMA (A/D: 8:5).",
             "horizon_synthesis": "Nifty Realty exhibits balanced consolidation. Forward relative performance expected to track close to NIFTY 500."
           },
           "rank": 13
@@ -850,7 +850,7 @@
           "rationale": {
             "rs_driver": "Mild relative discount (RS-Ratio 99.8 < 100), consolidating near benchmark equilibrium.",
             "momentum_driver": "Rotation vector points North-West (Momentum Surge) at 110.1\u00b0 with velocity of 1.02. RS-Momentum stands at 99.9.",
-            "breadth_driver": "Selective constituent participation with 53.8% above 20 DMA (A/D: 7:4).",
+            "breadth_driver": "Selective constituent participation with 53.8% above 20 DMA (A/D: 8:5).",
             "horizon_synthesis": "Nifty Realty shows constructive momentum improvement. Favorable risk/reward for Medium-Term (1 Month) rotation continuation."
           },
           "rank": 8
@@ -1376,7 +1376,7 @@
           "rationale": {
             "rs_driver": "Mild relative discount (RS-Ratio 99.8 < 100), consolidating near benchmark equilibrium.",
             "momentum_driver": "Rotation vector points North-West (Momentum Surge) at 110.1\u00b0 with velocity of 1.02. RS-Momentum stands at 99.9.",
-            "breadth_driver": "Selective constituent participation with 53.8% above 20 DMA (A/D: 7:4).",
+            "breadth_driver": "Selective constituent participation with 53.8% above 20 DMA (A/D: 8:5).",
             "horizon_synthesis": "Nifty Realty shows constructive momentum improvement. Favorable risk/reward for Long-Term (3 Months) rotation continuation."
           },
           "rank": 8

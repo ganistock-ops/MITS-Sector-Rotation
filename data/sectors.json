@@ -23,7 +23,7 @@
       "6M": 9.55,
       "1Y": 2.05
     },
-    "calculated_at": "2026-12-12T06:26:20.643026"
+    "calculated_at": "2026-12-12T19:07:45.878345"
   },
   "sectors": [
     {
@@ -883,12 +883,12 @@
       "market_cap_weight_pct": 0.77,
       "pe_ratio": 39.76,
       "proximity_52w_high_pct": 96.1,
-      "advance_decline_ratio": "7:4",
+      "advance_decline_ratio": "8:5",
       "breadth": {
         "pct_above_20dma": 53.8,
         "pct_above_50dma": 84.6,
-        "pct_above_200dma": 61.5,
-        "participation_score": 58.7
+        "pct_above_200dma": 69.2,
+        "participation_score": 57.7
       },
       "performance": {
         "1D": 1.13,
@@ -906,12 +906,12 @@
         "6M": 17.79,
         "1Y": 4.29
       },
-      "composite_score": 51.5,
+      "composite_score": 51.3,
       "scores": {
-        "composite_score": 51.5,
+        "composite_score": 51.3,
         "rs_component_score": 47.6,
         "momentum_component_score": 49.5,
-        "breadth_component_score": 58.7,
+        "breadth_component_score": 57.7,
         "performance_consistency_score": 52.1
       },
       "transition": {
@@ -977,9 +977,9 @@
       ],
       "institutional_flow": "High Beta Capital Allocation",
       "top_performers": [
+        "EMBASSY",
         "PHOENIXLTD",
-        "GODREJPROP",
-        "EMBASSY"
+        "GODREJPROP"
       ],
       "weak_performers": [
         "PRESTIGE",
