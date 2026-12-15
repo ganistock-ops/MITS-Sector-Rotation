@@ -3,12 +3,12 @@
     "system": "MITS 360\u00b0 Sector Forward Outlook Engine",
     "version": "1.0.0",
     "product": "Sector Forward Outlook Intelligence",
-    "generated_at": "2026-12-14T12:46:37.626600",
+    "generated_at": "2026-12-15T10:41:02.346749",
     "latest_trade_date": "2026-12-14",
     "benchmark": "NIFTY 500",
     "total_sectors_evaluated": 16,
     "historical_sessions_analyzed": 260,
-    "execution_time_seconds": 1.07,
+    "execution_time_seconds": 2.77,
     "data_status": "AUTHENTIC_QUANTITATIVE_OUTLOOK",
     "disclaimer": "Forward outlooks represent historical-data-based probabilistic estimates, not guaranteed future performance forecasts."
   },
@@ -88,7 +88,7 @@
           "rationale": {
             "rs_driver": "Positive relative strength baseline (RS-Ratio 101.0), holding above the 100.0 benchmark threshold.",
             "momentum_driver": "Rotation vector points North-East (Accelerating) at 50.1\u00b0 with velocity of 4.60. RS-Momentum stands at 101.3.",
-            "breadth_driver": "Selective constituent participation with 53.8% above 20 DMA (A/D: 7:4).",
+            "breadth_driver": "Selective constituent participation with 53.8% above 20 DMA (A/D: 8:5).",
             "horizon_synthesis": "Nifty Realty shows constructive momentum improvement. Favorable risk/reward for Short-Term (1 Week) rotation continuation."
           },
           "rank": 2
@@ -168,7 +168,7 @@
           "rationale": {
             "rs_driver": "Positive relative strength baseline (RS-Ratio 101.0), holding above the 100.0 benchmark threshold.",
             "momentum_driver": "Rotation vector points North-East (Accelerating) at 50.1\u00b0 with velocity of 4.60. RS-Momentum stands at 101.3.",
-            "breadth_driver": "Selective constituent participation with 53.8% above 20 DMA (A/D: 7:4).",
+            "breadth_driver": "Selective constituent participation with 53.8% above 20 DMA (A/D: 8:5).",
             "horizon_synthesis": "Nifty Realty shows constructive momentum improvement. Favorable risk/reward for Short-Term (1 Week) rotation continuation."
           },
           "rank": 2
@@ -954,7 +954,7 @@
           "rationale": {
             "rs_driver": "Positive relative strength baseline (RS-Ratio 101.0), holding above the 100.0 benchmark threshold.",
             "momentum_driver": "Rotation vector points North-East (Accelerating) at 50.1\u00b0 with velocity of 4.60. RS-Momentum stands at 101.3.",
-            "breadth_driver": "Selective constituent participation with 53.8% above 20 DMA (A/D: 7:4).",
+            "breadth_driver": "Selective constituent participation with 53.8% above 20 DMA (A/D: 8:5).",
             "horizon_synthesis": "Nifty Realty shows constructive momentum improvement. Favorable risk/reward for Medium-Term (1 Month) rotation continuation."
           },
           "rank": 12
@@ -1324,7 +1324,7 @@
           "rationale": {
             "rs_driver": "Positive relative strength baseline (RS-Ratio 101.0), holding above the 100.0 benchmark threshold.",
             "momentum_driver": "Rotation vector points North-East (Accelerating) at 50.1\u00b0 with velocity of 4.60. RS-Momentum stands at 101.3.",
-            "breadth_driver": "Selective constituent participation with 53.8% above 20 DMA (A/D: 7:4).",
+            "breadth_driver": "Selective constituent participation with 53.8% above 20 DMA (A/D: 8:5).",
             "horizon_synthesis": "Nifty Realty shows constructive momentum improvement. Favorable risk/reward for Long-Term (3 Months) rotation continuation."
           },
           "rank": 6
