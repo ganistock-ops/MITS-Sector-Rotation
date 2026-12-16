@@ -28,7 +28,7 @@ window.MITS_EOD_DATA = {
       "6M": 4.37,
       "1Y": 2.06
     },
-    "calculated_at": "2026-12-16T12:13:15.151679"
+    "calculated_at": "2026-12-16T21:35:45.292929"
   },
   "sectors": [
     {
@@ -288,12 +288,12 @@ window.MITS_EOD_DATA = {
       "market_cap_weight_pct": 5.38,
       "pe_ratio": 31.16,
       "proximity_52w_high_pct": 98.7,
-      "advance_decline_ratio": "9:32",
+      "advance_decline_ratio": "9:31",
       "breadth": {
-        "pct_above_20dma": 63.4,
-        "pct_above_50dma": 75.6,
-        "pct_above_200dma": 68.3,
-        "participation_score": 42.7
+        "pct_above_20dma": 62.5,
+        "pct_above_50dma": 75.0,
+        "pct_above_200dma": 67.5,
+        "participation_score": 42.5
       },
       "performance": {
         "1D": -1.27,
@@ -311,12 +311,12 @@ window.MITS_EOD_DATA = {
         "6M": 1.76,
         "1Y": 2.1
       },
-      "composite_score": 53.5,
+      "composite_score": 53.4,
       "scores": {
-        "composite_score": 53.5,
+        "composite_score": 53.4,
         "rs_component_score": 59.0,
         "momentum_component_score": 53.1,
-        "breadth_component_score": 42.7,
+        "breadth_component_score": 42.5,
         "performance_consistency_score": 59.3
       },
       "transition": {
@@ -1993,16 +1993,16 @@ window.MITS_EOD_DATA = {
       "sector_id": "AUTO",
       "sector_name": "Nifty Auto",
       "price": 446.6,
-      "change_1d": -1.92,
-      "change_1w": 3.9,
-      "change_1m": 5.03,
-      "rs_score": 102.2,
-      "momentum_score": 100.8,
-      "volume_ratio_20d": 0.77,
+      "change_1d": 0.0,
+      "change_1w": 0.0,
+      "change_1m": 0.0,
+      "rs_score": 100.0,
+      "momentum_score": 195.0,
+      "volume_ratio_20d": 20.0,
       "volume_trend": "Normal Liquidity",
-      "leadership_status": "TREND CONTINUATION",
-      "proximity_52w_high": 96.1,
-      "above_20dma": true
+      "leadership_status": "CONSOLIDATION",
+      "proximity_52w_high": 100.0,
+      "above_20dma": false
     },
     {
       "symbol": "ARE&M",
@@ -11140,12 +11140,12 @@ window.MITS_EOD_DATA = {
     "system": "MITS 360\u00b0 Sector Forward Outlook Engine",
     "version": "1.0.0",
     "product": "Sector Forward Outlook Intelligence",
-    "generated_at": "2026-12-16T12:13:15.147979",
+    "generated_at": "2026-12-16T21:35:45.289072",
     "latest_trade_date": "2026-12-16",
     "benchmark": "NIFTY 500",
     "total_sectors_evaluated": 16,
     "historical_sessions_analyzed": 260,
-    "execution_time_seconds": 1.62,
+    "execution_time_seconds": 1.63,
     "data_status": "AUTHENTIC_QUANTITATIVE_OUTLOOK",
     "disclaimer": "Forward outlooks represent historical-data-based probabilistic estimates, not guaranteed future performance forecasts."
   },
@@ -11383,7 +11383,7 @@ window.MITS_EOD_DATA = {
           "rationale": {
             "rs_driver": "Positive relative strength baseline (RS-Ratio 100.9), holding above the 100.0 benchmark threshold.",
             "momentum_driver": "Rotation vector points North-East (Accelerating) at 39.0\u00b0 with velocity of 2.39. RS-Momentum stands at 100.3.",
-            "breadth_driver": "Selective constituent participation with 63.4% above 20 DMA (A/D: 9:32).",
+            "breadth_driver": "Selective constituent participation with 62.5% above 20 DMA (A/D: 9:31).",
             "horizon_synthesis": "Nifty Auto shows constructive momentum improvement. Favorable risk/reward for Short-Term (1 Week) rotation continuation."
           },
           "rank": 5
@@ -11987,7 +11987,7 @@ window.MITS_EOD_DATA = {
           "rationale": {
             "rs_driver": "Positive relative strength baseline (RS-Ratio 100.9), holding above the 100.0 benchmark threshold.",
             "momentum_driver": "Rotation vector points North-East (Accelerating) at 39.0\u00b0 with velocity of 2.39. RS-Momentum stands at 100.3.",
-            "breadth_driver": "Selective constituent participation with 63.4% above 20 DMA (A/D: 9:32).",
+            "breadth_driver": "Selective constituent participation with 62.5% above 20 DMA (A/D: 9:31).",
             "horizon_synthesis": "Nifty Auto shows constructive momentum improvement. Favorable risk/reward for Medium-Term (1 Month) rotation continuation."
           },
           "rank": 8
@@ -12539,7 +12539,7 @@ window.MITS_EOD_DATA = {
           "rationale": {
             "rs_driver": "Positive relative strength baseline (RS-Ratio 100.9), holding above the 100.0 benchmark threshold.",
             "momentum_driver": "Rotation vector points North-East (Accelerating) at 39.0\u00b0 with velocity of 2.39. RS-Momentum stands at 100.3.",
-            "breadth_driver": "Selective constituent participation with 63.4% above 20 DMA (A/D: 9:32).",
+            "breadth_driver": "Selective constituent participation with 62.5% above 20 DMA (A/D: 9:31).",
             "horizon_synthesis": "Nifty Auto shows constructive momentum improvement. Favorable risk/reward for Long-Term (3 Months) rotation continuation."
           },
           "rank": 9
