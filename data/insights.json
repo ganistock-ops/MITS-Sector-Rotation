@@ -11,7 +11,7 @@
       "positive_heading_range": "0.0\u00b0 to 90.0\u00b0"
     }
   },
-  "executive_summary": "Market rotation dynamics on 2026-12-15 reflect active capital reallocation across benchmark sectors. Primary institutional leadership is anchored in NIFTY PHARMA, NIFTY HEALTHCARE, NIFTY AUTO, supported by robust 20-DMA breadth participation. Concurrently, early-stage momentum acceleration is evident in NIFTY INFRA, NIFTY CONSUMER DURABLES, presenting attractive risk/reward rotational entry opportunities as relative strength curves inflect higher against NIFTY 500.",
+  "executive_summary": "Market rotation dynamics on 2026-12-15 reflect active capital reallocation across benchmark sectors. Primary institutional leadership is anchored in NIFTY HEALTHCARE, NIFTY PHARMA, NIFTY AUTO, supported by robust 20-DMA breadth participation. Concurrently, early-stage momentum acceleration is evident in NIFTY INFRA, NIFTY CONSUMER DURABLES, presenting attractive risk/reward rotational entry opportunities as relative strength curves inflect higher against NIFTY 500.",
   "categories": [
     {
       "id": "EMERGING_LEADERSHIP",
@@ -25,7 +25,7 @@
           "rs_ratio": 98.92,
           "rs_momentum": 101.62,
           "signal": "Improving Quadrant Acceleration (+3.41 w/w)",
-          "summary": "Nifty Infrastructure Index displays strong relative momentum expansion (+3.41 w/w), with 33.6% of constituents trading above their 20-day SMA. Advance/decline ratio of 48:76 signals broad institutional participation.",
+          "summary": "Nifty Infrastructure Index displays strong relative momentum expansion (+3.41 w/w), with 36.8% of constituents trading above their 20-day SMA. Advance/decline ratio of 30:42 signals broad institutional participation.",
           "conviction": "CONFIRMED (3d Streak + Positive Vector)",
           "signal_quality": {
             "symbol": "NIFTY INFRA",
@@ -53,7 +53,7 @@
           "rs_ratio": 99.87,
           "rs_momentum": 100.49,
           "signal": "Improving Quadrant Acceleration (+-1.87 w/w)",
-          "summary": "Nifty Consumer Durables Index displays strong relative momentum expansion (+-1.87 w/w), with 52.6% of constituents trading above their 20-day SMA. Advance/decline ratio of 21:17 signals broad institutional participation.",
+          "summary": "Nifty Consumer Durables Index displays strong relative momentum expansion (+-1.87 w/w), with 52.6% of constituents trading above their 20-day SMA. Advance/decline ratio of 14:9 signals broad institutional participation.",
           "conviction": "EARLY SIGNAL (1d - Pending Streak Confirmation)",
           "signal_quality": {
             "symbol": "NIFTY CONSUMER DURABLES",
@@ -184,21 +184,21 @@
       "badge_color": "blue",
       "alerts": [
         {
-          "sector": "NIFTY PHARMA",
-          "heading_angle": "53\u00b0 (Positive North-East)",
-          "rs_ratio": 102.75,
-          "rs_momentum": 102.74,
-          "signal": "Leading Quadrant Confirmation (Score: 74.6)",
-          "summary": "Nifty Pharma Index anchors primary sector leadership with a Composite Strength Score of 74.6/100. RS-Ratio (102.75) and RS-Momentum (102.74) are mutually supportive. Participation breadth stands at 72.5%.",
+          "sector": "NIFTY HEALTHCARE",
+          "heading_angle": "61\u00b0 (Positive North-East)",
+          "rs_ratio": 102.66,
+          "rs_momentum": 102.44,
+          "signal": "Leading Quadrant Confirmation (Score: 78.0)",
+          "summary": "Nifty Healthcare Index anchors primary sector leadership with a Composite Strength Score of 78.0/100. RS-Ratio (102.66) and RS-Momentum (102.44) are mutually supportive. Participation breadth stands at 90.0%.",
           "conviction": "CONFIRMED (2d Streak + Positive Vector)",
           "signal_quality": {
-            "symbol": "NIFTY PHARMA",
+            "symbol": "NIFTY HEALTHCARE",
             "raw_quadrant": "LEADING",
             "consecutive_sessions": 2,
             "persistence_threshold": 2,
             "persistence_met": true,
             "heading": {
-              "angle": 53.0,
+              "angle": 61.0,
               "is_positive": true,
               "direction_label": "North-East (Accelerating Alpha & Momentum)",
               "confirmation_enabled": false,
@@ -212,21 +212,21 @@
           "institutional_action": "Maintain core institutional overweight; hold primary breakout winners."
         },
         {
-          "sector": "NIFTY HEALTHCARE",
-          "heading_angle": "61\u00b0 (Positive North-East)",
-          "rs_ratio": 102.66,
-          "rs_momentum": 102.44,
-          "signal": "Leading Quadrant Confirmation (Score: 74.3)",
-          "summary": "Nifty Healthcare Index anchors primary sector leadership with a Composite Strength Score of 74.3/100. RS-Ratio (102.66) and RS-Momentum (102.44) are mutually supportive. Participation breadth stands at 75.0%.",
+          "sector": "NIFTY PHARMA",
+          "heading_angle": "53\u00b0 (Positive North-East)",
+          "rs_ratio": 102.75,
+          "rs_momentum": 102.74,
+          "signal": "Leading Quadrant Confirmation (Score: 75.8)",
+          "summary": "Nifty Pharma Index anchors primary sector leadership with a Composite Strength Score of 75.8/100. RS-Ratio (102.75) and RS-Momentum (102.74) are mutually supportive. Participation breadth stands at 77.4%.",
           "conviction": "CONFIRMED (2d Streak + Positive Vector)",
           "signal_quality": {
-            "symbol": "NIFTY HEALTHCARE",
+            "symbol": "NIFTY PHARMA",
             "raw_quadrant": "LEADING",
             "consecutive_sessions": 2,
             "persistence_threshold": 2,
             "persistence_met": true,
             "heading": {
-              "angle": 61.0,
+              "angle": 53.0,
               "is_positive": true,
               "direction_label": "North-East (Accelerating Alpha & Momentum)",
               "confirmation_enabled": false,

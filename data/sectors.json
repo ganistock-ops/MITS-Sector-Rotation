@@ -23,9 +23,129 @@
       "6M": 5.72,
       "1Y": 2.87
     },
-    "calculated_at": "2026-12-15T12:27:19.145986"
+    "calculated_at": "2026-12-16T06:24:29.075342"
   },
   "sectors": [
+    {
+      "id": "HEALTHCARE",
+      "symbol": "NIFTY HEALTHCARE",
+      "name": "Nifty Healthcare Index",
+      "category": "Healthcare / Defensive",
+      "quadrant": "LEADING",
+      "current_rs_ratio": 102.66,
+      "current_rs_momentum": 102.44,
+      "change_rs_ratio_1w": 1.41,
+      "change_rs_momentum_1w": 2.56,
+      "rotation_heading": 61,
+      "rotation_velocity": "Very High",
+      "weeks_in_quadrant": 1,
+      "consecutive_sessions_in_quadrant": 2,
+      "market_cap_weight_pct": 5.43,
+      "pe_ratio": 50.93,
+      "proximity_52w_high_pct": 100.0,
+      "advance_decline_ratio": "9:0",
+      "breadth": {
+        "pct_above_20dma": 80.0,
+        "pct_above_50dma": 95.0,
+        "pct_above_200dma": 90.0,
+        "participation_score": 90.0
+      },
+      "performance": {
+        "1D": 1.01,
+        "1W": 2.1,
+        "1M": 9.42,
+        "3M": 14.15,
+        "6M": 21.74,
+        "1Y": 28.75
+      },
+      "alpha": {
+        "1D": 1.1,
+        "1W": 2.46,
+        "1M": 7.46,
+        "3M": 8.71,
+        "6M": 16.02,
+        "1Y": 25.88
+      },
+      "composite_score": 78.0,
+      "scores": {
+        "composite_score": 78.0,
+        "rs_component_score": 76.6,
+        "momentum_component_score": 74.4,
+        "breadth_component_score": 90.0,
+        "performance_consistency_score": 67.3
+      },
+      "transition": {
+        "has_transitioned": true,
+        "previous_quadrant": "WEAKENING",
+        "transition_signal": "WEAKENING_TO_LEADING",
+        "transition_description": "Active quadrant rotation from WEAKENING to LEADING"
+      },
+      "historical_trail": [
+        {
+          "week": "T-4",
+          "date": "2026-11-16",
+          "rs_ratio": 99.04,
+          "rs_momentum": 98.82
+        },
+        {
+          "week": "T-3",
+          "date": "2026-11-23",
+          "rs_ratio": 101.41,
+          "rs_momentum": 102.13
+        },
+        {
+          "week": "T-2",
+          "date": "2026-12-01",
+          "rs_ratio": 100.86,
+          "rs_momentum": 100.05
+        },
+        {
+          "week": "T-1",
+          "date": "2026-12-08",
+          "rs_ratio": 101.25,
+          "rs_momentum": 99.88
+        },
+        {
+          "week": "T-0",
+          "date": "2026-12-15",
+          "rs_ratio": 102.66,
+          "rs_momentum": 102.44
+        }
+      ],
+      "signal_evaluation": {
+        "symbol": "NIFTY HEALTHCARE",
+        "raw_quadrant": "LEADING",
+        "consecutive_sessions": 2,
+        "persistence_threshold": 2,
+        "persistence_met": true,
+        "heading": {
+          "angle": 61.0,
+          "is_positive": true,
+          "direction_label": "North-East (Accelerating Alpha & Momentum)",
+          "confirmation_enabled": false,
+          "confirmed": true
+        },
+        "is_confirmed": true,
+        "confirmation_type": "PERSISTENCE_CONFIRMED",
+        "conviction_rating": "HIGH CONVICTION - CONFIRMED",
+        "quality_badge": "CONFIRMED (2d Streak + Positive Vector)"
+      },
+      "key_drivers": [
+        "Hospital bed expansion & ARPOB elevation",
+        "Diagnostic testing volume normalisation",
+        "Medical tourism demand resurgence"
+      ],
+      "institutional_flow": "Steady DII Inflow",
+      "top_performers": [
+        "SUNPHARMA",
+        "BIOCON",
+        "ZYDUSLIFE"
+      ],
+      "weak_performers": [
+        "IPCALAB",
+        "DRREDDY"
+      ]
+    },
     {
       "id": "PHARMA",
       "symbol": "NIFTY PHARMA",
@@ -43,12 +163,12 @@
       "market_cap_weight_pct": 5.44,
       "pe_ratio": 49.86,
       "proximity_52w_high_pct": 100.0,
-      "advance_decline_ratio": "25:15",
+      "advance_decline_ratio": "13:5",
       "breadth": {
         "pct_above_20dma": 82.5,
         "pct_above_50dma": 87.5,
-        "pct_above_200dma": 82.5,
-        "participation_score": 72.5
+        "pct_above_200dma": 85.0,
+        "participation_score": 77.4
       },
       "performance": {
         "1D": 1.22,
@@ -66,12 +186,12 @@
         "6M": 22.26,
         "1Y": 34.04
       },
-      "composite_score": 74.6,
+      "composite_score": 75.8,
       "scores": {
-        "composite_score": 74.6,
+        "composite_score": 75.8,
         "rs_component_score": 77.5,
         "momentum_component_score": 77.4,
-        "breadth_component_score": 72.5,
+        "breadth_component_score": 77.4,
         "performance_consistency_score": 66.6
       },
       "transition": {
@@ -138,131 +258,11 @@
       "institutional_flow": "Defensive Sector Rotation",
       "top_performers": [
         "ASTERDM",
-        "BIOCON",
-        "PPLPHARMA"
+        "PPLPHARMA",
+        "SUNPHARMA"
       ],
       "weak_performers": [
-        "RAINBOW",
-        "VIJAYA"
-      ]
-    },
-    {
-      "id": "HEALTHCARE",
-      "symbol": "NIFTY HEALTHCARE",
-      "name": "Nifty Healthcare Index",
-      "category": "Healthcare / Defensive",
-      "quadrant": "LEADING",
-      "current_rs_ratio": 102.66,
-      "current_rs_momentum": 102.44,
-      "change_rs_ratio_1w": 1.41,
-      "change_rs_momentum_1w": 2.56,
-      "rotation_heading": 61,
-      "rotation_velocity": "Very High",
-      "weeks_in_quadrant": 1,
-      "consecutive_sessions_in_quadrant": 2,
-      "market_cap_weight_pct": 5.43,
-      "pe_ratio": 50.93,
-      "proximity_52w_high_pct": 100.0,
-      "advance_decline_ratio": "15:5",
-      "breadth": {
-        "pct_above_20dma": 75.0,
-        "pct_above_50dma": 95.0,
-        "pct_above_200dma": 85.0,
-        "participation_score": 75.0
-      },
-      "performance": {
-        "1D": 1.01,
-        "1W": 2.1,
-        "1M": 9.42,
-        "3M": 14.15,
-        "6M": 21.74,
-        "1Y": 28.75
-      },
-      "alpha": {
-        "1D": 1.1,
-        "1W": 2.46,
-        "1M": 7.46,
-        "3M": 8.71,
-        "6M": 16.02,
-        "1Y": 25.88
-      },
-      "composite_score": 74.3,
-      "scores": {
-        "composite_score": 74.3,
-        "rs_component_score": 76.6,
-        "momentum_component_score": 74.4,
-        "breadth_component_score": 75.0,
-        "performance_consistency_score": 67.3
-      },
-      "transition": {
-        "has_transitioned": true,
-        "previous_quadrant": "WEAKENING",
-        "transition_signal": "WEAKENING_TO_LEADING",
-        "transition_description": "Active quadrant rotation from WEAKENING to LEADING"
-      },
-      "historical_trail": [
-        {
-          "week": "T-4",
-          "date": "2026-11-16",
-          "rs_ratio": 99.04,
-          "rs_momentum": 98.82
-        },
-        {
-          "week": "T-3",
-          "date": "2026-11-23",
-          "rs_ratio": 101.41,
-          "rs_momentum": 102.13
-        },
-        {
-          "week": "T-2",
-          "date": "2026-12-01",
-          "rs_ratio": 100.86,
-          "rs_momentum": 100.05
-        },
-        {
-          "week": "T-1",
-          "date": "2026-12-08",
-          "rs_ratio": 101.25,
-          "rs_momentum": 99.88
-        },
-        {
-          "week": "T-0",
-          "date": "2026-12-15",
-          "rs_ratio": 102.66,
-          "rs_momentum": 102.44
-        }
-      ],
-      "signal_evaluation": {
-        "symbol": "NIFTY HEALTHCARE",
-        "raw_quadrant": "LEADING",
-        "consecutive_sessions": 2,
-        "persistence_threshold": 2,
-        "persistence_met": true,
-        "heading": {
-          "angle": 61.0,
-          "is_positive": true,
-          "direction_label": "North-East (Accelerating Alpha & Momentum)",
-          "confirmation_enabled": false,
-          "confirmed": true
-        },
-        "is_confirmed": true,
-        "confirmation_type": "PERSISTENCE_CONFIRMED",
-        "conviction_rating": "HIGH CONVICTION - CONFIRMED",
-        "quality_badge": "CONFIRMED (2d Streak + Positive Vector)"
-      },
-      "key_drivers": [
-        "Hospital bed expansion & ARPOB elevation",
-        "Diagnostic testing volume normalisation",
-        "Medical tourism demand resurgence"
-      ],
-      "institutional_flow": "Steady DII Inflow",
-      "top_performers": [
-        "BIOCON",
-        "SUNPHARMA",
-        "ZYDUSLIFE"
-      ],
-      "weak_performers": [
-        "KIMS",
+        "IPCALAB",
         "DRREDDY"
       ]
     },
@@ -283,12 +283,12 @@
       "market_cap_weight_pct": 6.94,
       "pe_ratio": 31.56,
       "proximity_52w_high_pct": 100.0,
-      "advance_decline_ratio": "24:16",
+      "advance_decline_ratio": "19:9",
       "breadth": {
-        "pct_above_20dma": 75.0,
-        "pct_above_50dma": 77.5,
-        "pct_above_200dma": 67.5,
-        "participation_score": 67.5
+        "pct_above_20dma": 75.6,
+        "pct_above_50dma": 78.0,
+        "pct_above_200dma": 68.3,
+        "participation_score": 71.7
       },
       "performance": {
         "1D": 0.81,
@@ -306,12 +306,12 @@
         "6M": 1.43,
         "1Y": 1.88
       },
-      "composite_score": 65.2,
+      "composite_score": 66.2,
       "scores": {
-        "composite_score": 65.2,
+        "composite_score": 66.2,
         "rs_component_score": 68.0,
         "momentum_component_score": 63.5,
-        "breadth_component_score": 67.5,
+        "breadth_component_score": 71.7,
         "performance_consistency_score": 57.6
       },
       "transition": {
@@ -378,8 +378,8 @@
       "institutional_flow": "Heavy FII Inflow",
       "top_performers": [
         "ENDURANCE",
-        "SHRIPISTON",
-        "RKFORGE"
+        "RKFORGE",
+        "MINDACORP"
       ],
       "weak_performers": [
         "JBMA",
@@ -403,12 +403,12 @@
       "market_cap_weight_pct": 8.66,
       "pe_ratio": 18.26,
       "proximity_52w_high_pct": 99.4,
-      "advance_decline_ratio": "2:8",
+      "advance_decline_ratio": "2:7",
       "breadth": {
         "pct_above_20dma": 70.0,
         "pct_above_50dma": 90.0,
         "pct_above_200dma": 80.0,
-        "participation_score": 45.0
+        "participation_score": 46.1
       },
       "performance": {
         "1D": -0.56,
@@ -426,12 +426,12 @@
         "6M": 8.84,
         "1Y": 8.45
       },
-      "composite_score": 52.4,
+      "composite_score": 52.7,
       "scores": {
-        "composite_score": 52.4,
+        "composite_score": 52.7,
         "rs_component_score": 59.3,
         "momentum_component_score": 46.7,
-        "breadth_component_score": 45.0,
+        "breadth_component_score": 46.1,
         "performance_consistency_score": 58.4
       },
       "transition": {
@@ -497,9 +497,9 @@
       ],
       "institutional_flow": "Selective Institutional Accumulation",
       "top_performers": [
+        "INDUSINDBK",
         "AXISBANK",
-        "YESBANK",
-        "INDUSINDBK"
+        "YESBANK"
       ],
       "weak_performers": [
         "IDFCFIRSTB",
@@ -507,123 +507,123 @@
       ]
     },
     {
-      "id": "IT",
-      "symbol": "NIFTY IT",
-      "name": "Nifty IT Index",
-      "category": "Technology / Exporters",
-      "quadrant": "LAGGING",
-      "current_rs_ratio": 99.95,
-      "current_rs_momentum": 99.27,
-      "change_rs_ratio_1w": -2.06,
-      "change_rs_momentum_1w": -2.24,
-      "rotation_heading": 227,
-      "rotation_velocity": "Very High",
+      "id": "REALTY",
+      "symbol": "NIFTY REALTY",
+      "name": "Nifty Realty Index",
+      "category": "Real Estate / High Beta",
+      "quadrant": "LEADING",
+      "current_rs_ratio": 100.38,
+      "current_rs_momentum": 100.43,
+      "change_rs_ratio_1w": 0.68,
+      "change_rs_momentum_1w": 0.91,
+      "rotation_heading": 53,
+      "rotation_velocity": "High",
       "weeks_in_quadrant": 1,
-      "consecutive_sessions_in_quadrant": 1,
-      "market_cap_weight_pct": 5.55,
-      "pe_ratio": 20.67,
-      "proximity_52w_high_pct": 96.4,
-      "advance_decline_ratio": "14:10",
+      "consecutive_sessions_in_quadrant": 2,
+      "market_cap_weight_pct": 1.06,
+      "pe_ratio": 40.09,
+      "proximity_52w_high_pct": 96.9,
+      "advance_decline_ratio": "2:3",
       "breadth": {
-        "pct_above_20dma": 64.0,
-        "pct_above_50dma": 72.0,
-        "pct_above_200dma": 64.0,
-        "participation_score": 61.2
+        "pct_above_20dma": 53.8,
+        "pct_above_50dma": 84.6,
+        "pct_above_200dma": 61.5,
+        "participation_score": 46.9
       },
       "performance": {
-        "1D": -0.21,
-        "1W": -2.28,
-        "1M": 6.06,
-        "3M": 17.22,
-        "6M": 20.66,
-        "1Y": -12.24
+        "1D": -0.63,
+        "1W": 0.04,
+        "1M": 3.59,
+        "3M": 9.43,
+        "6M": 19.28,
+        "1Y": 10.75
       },
       "alpha": {
-        "1D": -0.12,
-        "1W": -1.92,
-        "1M": 4.1,
-        "3M": 11.78,
-        "6M": 14.94,
-        "1Y": -15.11
+        "1D": -0.54,
+        "1W": 0.4,
+        "1M": 1.63,
+        "3M": 3.99,
+        "6M": 13.56,
+        "1Y": 7.88
       },
-      "composite_score": 51.0,
+      "composite_score": 52.1,
       "scores": {
-        "composite_score": 51.0,
-        "rs_component_score": 49.5,
-        "momentum_component_score": 42.7,
-        "breadth_component_score": 61.2,
-        "performance_consistency_score": 51.4
+        "composite_score": 52.1,
+        "rs_component_score": 53.8,
+        "momentum_component_score": 54.3,
+        "breadth_component_score": 46.9,
+        "performance_consistency_score": 53.4
       },
       "transition": {
         "has_transitioned": true,
-        "previous_quadrant": "LEADING",
-        "transition_signal": "LEADING_TO_LAGGING",
-        "transition_description": "Active quadrant rotation from LEADING to LAGGING"
+        "previous_quadrant": "LAGGING",
+        "transition_signal": "LAGGING_TO_LEADING",
+        "transition_description": "Active quadrant rotation from LAGGING to LEADING"
       },
       "historical_trail": [
         {
           "week": "T-4",
           "date": "2026-11-16",
-          "rs_ratio": 98.91,
-          "rs_momentum": 99.57
+          "rs_ratio": 100.23,
+          "rs_momentum": 99.23
         },
         {
           "week": "T-3",
           "date": "2026-11-23",
-          "rs_ratio": 100.0,
-          "rs_momentum": 102.51
+          "rs_ratio": 101.98,
+          "rs_momentum": 101.45
         },
         {
           "week": "T-2",
           "date": "2026-12-01",
-          "rs_ratio": 100.55,
-          "rs_momentum": 100.49
+          "rs_ratio": 100.72,
+          "rs_momentum": 98.89
         },
         {
           "week": "T-1",
           "date": "2026-12-08",
-          "rs_ratio": 102.01,
-          "rs_momentum": 101.51
+          "rs_ratio": 99.7,
+          "rs_momentum": 99.52
         },
         {
           "week": "T-0",
           "date": "2026-12-15",
-          "rs_ratio": 99.95,
-          "rs_momentum": 99.27
+          "rs_ratio": 100.38,
+          "rs_momentum": 100.43
         }
       ],
       "signal_evaluation": {
-        "symbol": "NIFTY IT",
-        "raw_quadrant": "LAGGING",
-        "consecutive_sessions": 1,
+        "symbol": "NIFTY REALTY",
+        "raw_quadrant": "LEADING",
+        "consecutive_sessions": 2,
         "persistence_threshold": 2,
-        "persistence_met": false,
+        "persistence_met": true,
         "heading": {
-          "angle": 227.0,
-          "is_positive": false,
-          "direction_label": "Rotational (227.0\u00b0)",
+          "angle": 53.0,
+          "is_positive": true,
+          "direction_label": "North-East (Accelerating Alpha & Momentum)",
           "confirmation_enabled": false,
           "confirmed": true
         },
-        "is_confirmed": false,
-        "confirmation_type": "UNCONFIRMED_EARLY",
-        "conviction_rating": "EARLY PROVISIONAL",
-        "quality_badge": "EARLY SIGNAL (1d - Pending Streak Confirmation)"
+        "is_confirmed": true,
+        "confirmation_type": "PERSISTENCE_CONFIRMED",
+        "conviction_rating": "HIGH CONVICTION - CONFIRMED",
+        "quality_badge": "CONFIRMED (2d Streak + Positive Vector)"
       },
       "key_drivers": [
-        "US enterprise software spending recovery",
-        "Generative AI deal implementation pipeline",
-        "Attrition moderation & margin tailwinds"
+        "Multi-year residential sales supercycle",
+        "Inventory absorption at record highs",
+        "Commercial office leasing absorption"
       ],
-      "institutional_flow": "Aggressive Rotational Inflow",
+      "institutional_flow": "High Beta Capital Allocation",
       "top_performers": [
-        "MPHASIS",
-        "HEXT",
-        "COFORGE"
+        "LODHA",
+        "GODREJPROP",
+        "DLF"
       ],
       "weak_performers": [
-        "BSOFT",
-        "INTELLECT"
+        "SIGNATURE",
+        "BRIGADE"
       ]
     },
     {
@@ -643,12 +643,12 @@
       "market_cap_weight_pct": 2.21,
       "pe_ratio": 58.67,
       "proximity_52w_high_pct": 97.9,
-      "advance_decline_ratio": "21:17",
+      "advance_decline_ratio": "14:9",
       "breadth": {
         "pct_above_20dma": 52.6,
-        "pct_above_50dma": 68.4,
+        "pct_above_50dma": 71.1,
         "pct_above_200dma": 55.3,
-        "participation_score": 53.9
+        "participation_score": 56.7
       },
       "performance": {
         "1D": 0.46,
@@ -666,12 +666,12 @@
         "6M": 0.76,
         "1Y": 3.28
       },
-      "composite_score": 50.6,
+      "composite_score": 51.3,
       "scores": {
-        "composite_score": 50.6,
+        "composite_score": 51.3,
         "rs_component_score": 48.7,
         "momentum_component_score": 54.9,
-        "breadth_component_score": 53.9,
+        "breadth_component_score": 56.7,
         "performance_consistency_score": 42.2
       },
       "transition": {
@@ -738,8 +738,8 @@
       "institutional_flow": "Consumer Recovery Accumulation",
       "top_performers": [
         "SWIGGY",
-        "CROMPTON",
-        "ETERNAL"
+        "ETERNAL",
+        "NAUKRI"
       ],
       "weak_performers": [
         "DIXON",
@@ -763,12 +763,12 @@
       "market_cap_weight_pct": 12.76,
       "pe_ratio": 16.98,
       "proximity_52w_high_pct": 99.4,
-      "advance_decline_ratio": "27:54",
+      "advance_decline_ratio": "19:31",
       "breadth": {
-        "pct_above_20dma": 35.8,
-        "pct_above_50dma": 54.3,
+        "pct_above_20dma": 37.0,
+        "pct_above_50dma": 55.6,
         "pct_above_200dma": 43.2,
-        "participation_score": 34.6
+        "participation_score": 37.5
       },
       "performance": {
         "1D": -0.41,
@@ -786,12 +786,12 @@
         "6M": 4.12,
         "1Y": 1.37
       },
-      "composite_score": 49.5,
+      "composite_score": 50.2,
       "scores": {
-        "composite_score": 49.5,
+        "composite_score": 50.2,
         "rs_component_score": 57.5,
         "momentum_component_score": 50.5,
-        "breadth_component_score": 34.6,
+        "breadth_component_score": 37.5,
         "performance_consistency_score": 54.1
       },
       "transition": {
@@ -867,123 +867,123 @@
       ]
     },
     {
-      "id": "REALTY",
-      "symbol": "NIFTY REALTY",
-      "name": "Nifty Realty Index",
-      "category": "Real Estate / High Beta",
-      "quadrant": "LEADING",
-      "current_rs_ratio": 100.38,
-      "current_rs_momentum": 100.43,
-      "change_rs_ratio_1w": 0.68,
-      "change_rs_momentum_1w": 0.91,
-      "rotation_heading": 53,
-      "rotation_velocity": "High",
+      "id": "IT",
+      "symbol": "NIFTY IT",
+      "name": "Nifty IT Index",
+      "category": "Technology / Exporters",
+      "quadrant": "LAGGING",
+      "current_rs_ratio": 99.95,
+      "current_rs_momentum": 99.27,
+      "change_rs_ratio_1w": -2.06,
+      "change_rs_momentum_1w": -2.24,
+      "rotation_heading": 227,
+      "rotation_velocity": "Very High",
       "weeks_in_quadrant": 1,
-      "consecutive_sessions_in_quadrant": 2,
-      "market_cap_weight_pct": 1.06,
-      "pe_ratio": 40.09,
-      "proximity_52w_high_pct": 96.9,
-      "advance_decline_ratio": "2:9",
+      "consecutive_sessions_in_quadrant": 1,
+      "market_cap_weight_pct": 5.55,
+      "pe_ratio": 20.67,
+      "proximity_52w_high_pct": 96.4,
+      "advance_decline_ratio": "8:9",
       "breadth": {
-        "pct_above_20dma": 38.5,
-        "pct_above_50dma": 84.6,
-        "pct_above_200dma": 61.5,
-        "participation_score": 28.3
+        "pct_above_20dma": 60.0,
+        "pct_above_50dma": 68.0,
+        "pct_above_200dma": 64.0,
+        "participation_score": 53.5
       },
       "performance": {
-        "1D": -0.63,
-        "1W": 0.04,
-        "1M": 3.59,
-        "3M": 9.43,
-        "6M": 19.28,
-        "1Y": 10.75
+        "1D": -0.21,
+        "1W": -2.28,
+        "1M": 6.06,
+        "3M": 17.22,
+        "6M": 20.66,
+        "1Y": -12.24
       },
       "alpha": {
-        "1D": -0.54,
-        "1W": 0.4,
-        "1M": 1.63,
-        "3M": 3.99,
-        "6M": 13.56,
-        "1Y": 7.88
+        "1D": -0.12,
+        "1W": -1.92,
+        "1M": 4.1,
+        "3M": 11.78,
+        "6M": 14.94,
+        "1Y": -15.11
       },
-      "composite_score": 47.5,
+      "composite_score": 49.1,
       "scores": {
-        "composite_score": 47.5,
-        "rs_component_score": 53.8,
-        "momentum_component_score": 54.3,
-        "breadth_component_score": 28.3,
-        "performance_consistency_score": 53.4
+        "composite_score": 49.1,
+        "rs_component_score": 49.5,
+        "momentum_component_score": 42.7,
+        "breadth_component_score": 53.5,
+        "performance_consistency_score": 51.4
       },
       "transition": {
         "has_transitioned": true,
-        "previous_quadrant": "LAGGING",
-        "transition_signal": "LAGGING_TO_LEADING",
-        "transition_description": "Active quadrant rotation from LAGGING to LEADING"
+        "previous_quadrant": "LEADING",
+        "transition_signal": "LEADING_TO_LAGGING",
+        "transition_description": "Active quadrant rotation from LEADING to LAGGING"
       },
       "historical_trail": [
         {
           "week": "T-4",
           "date": "2026-11-16",
-          "rs_ratio": 100.23,
-          "rs_momentum": 99.23
+          "rs_ratio": 98.91,
+          "rs_momentum": 99.57
         },
         {
           "week": "T-3",
           "date": "2026-11-23",
-          "rs_ratio": 101.98,
-          "rs_momentum": 101.45
+          "rs_ratio": 100.0,
+          "rs_momentum": 102.51
         },
         {
           "week": "T-2",
           "date": "2026-12-01",
-          "rs_ratio": 100.72,
-          "rs_momentum": 98.89
+          "rs_ratio": 100.55,
+          "rs_momentum": 100.49
         },
         {
           "week": "T-1",
           "date": "2026-12-08",
-          "rs_ratio": 99.7,
-          "rs_momentum": 99.52
+          "rs_ratio": 102.01,
+          "rs_momentum": 101.51
         },
         {
           "week": "T-0",
           "date": "2026-12-15",
-          "rs_ratio": 100.38,
-          "rs_momentum": 100.43
+          "rs_ratio": 99.95,
+          "rs_momentum": 99.27
         }
       ],
       "signal_evaluation": {
-        "symbol": "NIFTY REALTY",
-        "raw_quadrant": "LEADING",
-        "consecutive_sessions": 2,
+        "symbol": "NIFTY IT",
+        "raw_quadrant": "LAGGING",
+        "consecutive_sessions": 1,
         "persistence_threshold": 2,
-        "persistence_met": true,
+        "persistence_met": false,
         "heading": {
-          "angle": 53.0,
-          "is_positive": true,
-          "direction_label": "North-East (Accelerating Alpha & Momentum)",
+          "angle": 227.0,
+          "is_positive": false,
+          "direction_label": "Rotational (227.0\u00b0)",
           "confirmation_enabled": false,
           "confirmed": true
         },
-        "is_confirmed": true,
-        "confirmation_type": "PERSISTENCE_CONFIRMED",
-        "conviction_rating": "HIGH CONVICTION - CONFIRMED",
-        "quality_badge": "CONFIRMED (2d Streak + Positive Vector)"
+        "is_confirmed": false,
+        "confirmation_type": "UNCONFIRMED_EARLY",
+        "conviction_rating": "EARLY PROVISIONAL",
+        "quality_badge": "EARLY SIGNAL (1d - Pending Streak Confirmation)"
       },
       "key_drivers": [
-        "Multi-year residential sales supercycle",
-        "Inventory absorption at record highs",
-        "Commercial office leasing absorption"
+        "US enterprise software spending recovery",
+        "Generative AI deal implementation pipeline",
+        "Attrition moderation & margin tailwinds"
       ],
-      "institutional_flow": "High Beta Capital Allocation",
+      "institutional_flow": "Aggressive Rotational Inflow",
       "top_performers": [
-        "LODHA",
-        "GODREJPROP",
-        "DLF"
+        "COFORGE",
+        "TECHM",
+        "HEXT"
       ],
       "weak_performers": [
-        "ANANTRAJ",
-        "SIGNATURE"
+        "INTELLECT",
+        "BSOFT"
       ]
     },
     {
@@ -1003,12 +1003,12 @@
       "market_cap_weight_pct": 13.87,
       "pe_ratio": 21.65,
       "proximity_52w_high_pct": 96.7,
-      "advance_decline_ratio": "48:76",
+      "advance_decline_ratio": "30:42",
       "breadth": {
-        "pct_above_20dma": 33.6,
-        "pct_above_50dma": 40.0,
-        "pct_above_200dma": 37.1,
-        "participation_score": 36.2
+        "pct_above_20dma": 36.8,
+        "pct_above_50dma": 40.8,
+        "pct_above_200dma": 38.7,
+        "participation_score": 39.2
       },
       "performance": {
         "1D": 0.05,
@@ -1026,12 +1026,12 @@
         "6M": -5.7,
         "1Y": -3.45
       },
-      "composite_score": 45.9,
+      "composite_score": 46.7,
       "scores": {
-        "composite_score": 45.9,
+        "composite_score": 46.7,
         "rs_component_score": 39.2,
         "momentum_component_score": 66.2,
-        "breadth_component_score": 36.2,
+        "breadth_component_score": 39.2,
         "performance_consistency_score": 44.0
       },
       "transition": {
@@ -1098,8 +1098,8 @@
       "institutional_flow": "Strategic Long-Term Flow",
       "top_performers": [
         "CARBORUNIV",
-        "CEMPRO",
-        "HFCL"
+        "HFCL",
+        "TATACOMM"
       ],
       "weak_performers": [
         "STLTECH",
@@ -1123,12 +1123,12 @@
       "market_cap_weight_pct": 10.94,
       "pe_ratio": 14.16,
       "proximity_52w_high_pct": 98.9,
-      "advance_decline_ratio": "4:10",
+      "advance_decline_ratio": "4:8",
       "breadth": {
         "pct_above_20dma": 50.0,
-        "pct_above_50dma": 92.9,
+        "pct_above_50dma": 100.0,
         "pct_above_200dma": 78.6,
-        "participation_score": 39.3
+        "participation_score": 41.7
       },
       "performance": {
         "1D": -0.48,
@@ -1146,12 +1146,12 @@
         "6M": 6.31,
         "1Y": 5.31
       },
-      "composite_score": 44.1,
+      "composite_score": 44.7,
       "scores": {
-        "composite_score": 44.1,
+        "composite_score": 44.7,
         "rs_component_score": 48.6,
         "momentum_component_score": 35.9,
-        "breadth_component_score": 39.3,
+        "breadth_component_score": 41.7,
         "performance_consistency_score": 55.1
       },
       "transition": {
@@ -1217,9 +1217,9 @@
       ],
       "institutional_flow": "DII & FII Dual Accumulation",
       "top_performers": [
+        "INDUSINDBK",
         "AXISBANK",
-        "YESBANK",
-        "INDUSINDBK"
+        "YESBANK"
       ],
       "weak_performers": [
         "CANBK",
@@ -1243,12 +1243,12 @@
       "market_cap_weight_pct": 3.08,
       "pe_ratio": 8.22,
       "proximity_52w_high_pct": 97.1,
-      "advance_decline_ratio": "6:5",
+      "advance_decline_ratio": "5:5",
       "breadth": {
         "pct_above_20dma": 36.4,
         "pct_above_50dma": 81.8,
         "pct_above_200dma": 72.7,
-        "participation_score": 45.5
+        "participation_score": 43.2
       },
       "performance": {
         "1D": -0.03,
@@ -1266,12 +1266,12 @@
         "6M": 6.05,
         "1Y": 14.87
       },
-      "composite_score": 43.0,
+      "composite_score": 42.4,
       "scores": {
-        "composite_score": 43.0,
+        "composite_score": 42.4,
         "rs_component_score": 41.6,
         "momentum_component_score": 37.3,
-        "breadth_component_score": 45.5,
+        "breadth_component_score": 43.2,
         "performance_consistency_score": 51.4
       },
       "transition": {
@@ -1363,12 +1363,12 @@
       "market_cap_weight_pct": 8.28,
       "pe_ratio": 13.36,
       "proximity_52w_high_pct": 95.4,
-      "advance_decline_ratio": "21:31",
+      "advance_decline_ratio": "11:19",
       "breadth": {
-        "pct_above_20dma": 35.8,
-        "pct_above_50dma": 52.8,
-        "pct_above_200dma": 32.7,
-        "participation_score": 38.1
+        "pct_above_20dma": 37.7,
+        "pct_above_50dma": 56.6,
+        "pct_above_200dma": 30.8,
+        "participation_score": 37.2
       },
       "performance": {
         "1D": -0.35,
@@ -1386,12 +1386,12 @@
         "6M": -13.8,
         "1Y": -0.98
       },
-      "composite_score": 39.3,
+      "composite_score": 39.1,
       "scores": {
-        "composite_score": 39.3,
+        "composite_score": 39.1,
         "rs_component_score": 32.9,
         "momentum_component_score": 50.9,
-        "breadth_component_score": 38.1,
+        "breadth_component_score": 37.2,
         "performance_consistency_score": 37.2
       },
       "transition": {
@@ -1458,8 +1458,8 @@
       "institutional_flow": "Moderate Cyclical Inflow",
       "top_performers": [
         "COROMANDEL",
-        "SWANCORP",
-        "PARADEEP"
+        "PARADEEP",
+        "SWANCORP"
       ],
       "weak_performers": [
         "UPL",
@@ -1483,12 +1483,12 @@
       "market_cap_weight_pct": 8.35,
       "pe_ratio": 13.04,
       "proximity_52w_high_pct": 96.9,
-      "advance_decline_ratio": "23:25",
+      "advance_decline_ratio": "16:20",
       "breadth": {
         "pct_above_20dma": 24.5,
-        "pct_above_50dma": 40.8,
+        "pct_above_50dma": 42.9,
         "pct_above_200dma": 30.4,
-        "participation_score": 36.2
+        "participation_score": 34.5
       },
       "performance": {
         "1D": -0.84,
@@ -1506,12 +1506,12 @@
         "6M": -13.68,
         "1Y": 2.65
       },
-      "composite_score": 37.6,
+      "composite_score": 37.2,
       "scores": {
-        "composite_score": 37.6,
+        "composite_score": 37.2,
         "rs_component_score": 32.1,
         "momentum_component_score": 46.4,
-        "breadth_component_score": 36.2,
+        "breadth_component_score": 34.5,
         "performance_consistency_score": 38.2
       },
       "transition": {
@@ -1587,6 +1587,246 @@
       ]
     },
     {
+      "id": "METAL",
+      "symbol": "NIFTY METAL",
+      "name": "Nifty Metal Index",
+      "category": "Commodities / Cyclical",
+      "quadrant": "IMPROVING",
+      "current_rs_ratio": 98.43,
+      "current_rs_momentum": 100.25,
+      "change_rs_ratio_1w": -0.99,
+      "change_rs_momentum_1w": -0.63,
+      "rotation_heading": 212,
+      "rotation_velocity": "High",
+      "weeks_in_quadrant": 1,
+      "consecutive_sessions_in_quadrant": 1,
+      "market_cap_weight_pct": 3.5,
+      "pe_ratio": 13.77,
+      "proximity_52w_high_pct": 92.9,
+      "advance_decline_ratio": "5:10",
+      "breadth": {
+        "pct_above_20dma": 19.0,
+        "pct_above_50dma": 28.6,
+        "pct_above_200dma": 5.3,
+        "participation_score": 26.2
+      },
+      "performance": {
+        "1D": -0.31,
+        "1W": -2.99,
+        "1M": -7.97,
+        "3M": -12.51,
+        "6M": -11.03,
+        "1Y": 14.77
+      },
+      "alpha": {
+        "1D": -0.22,
+        "1W": -2.63,
+        "1M": -9.93,
+        "3M": -17.95,
+        "6M": -16.75,
+        "1Y": 11.9
+      },
+      "composite_score": 36.0,
+      "scores": {
+        "composite_score": 36.0,
+        "rs_component_score": 34.3,
+        "momentum_component_score": 52.5,
+        "breadth_component_score": 26.2,
+        "performance_consistency_score": 28.5
+      },
+      "transition": {
+        "has_transitioned": false,
+        "previous_quadrant": "IMPROVING",
+        "transition_signal": "IMPROVING_CONTINUATION",
+        "transition_description": "Sustained trend continuation inside IMPROVING quadrant"
+      },
+      "historical_trail": [
+        {
+          "week": "T-4",
+          "date": "2026-11-16",
+          "rs_ratio": 97.88,
+          "rs_momentum": 99.1
+        },
+        {
+          "week": "T-3",
+          "date": "2026-11-23",
+          "rs_ratio": 97.93,
+          "rs_momentum": 98.1
+        },
+        {
+          "week": "T-2",
+          "date": "2026-12-01",
+          "rs_ratio": 99.17,
+          "rs_momentum": 101.09
+        },
+        {
+          "week": "T-1",
+          "date": "2026-12-08",
+          "rs_ratio": 99.42,
+          "rs_momentum": 100.88
+        },
+        {
+          "week": "T-0",
+          "date": "2026-12-15",
+          "rs_ratio": 98.43,
+          "rs_momentum": 100.25
+        }
+      ],
+      "signal_evaluation": {
+        "symbol": "NIFTY METAL",
+        "raw_quadrant": "IMPROVING",
+        "consecutive_sessions": 1,
+        "persistence_threshold": 2,
+        "persistence_met": false,
+        "heading": {
+          "angle": 212.0,
+          "is_positive": false,
+          "direction_label": "Rotational (212.0\u00b0)",
+          "confirmation_enabled": false,
+          "confirmed": true
+        },
+        "is_confirmed": false,
+        "confirmation_type": "UNCONFIRMED_EARLY",
+        "conviction_rating": "EARLY PROVISIONAL",
+        "quality_badge": "EARLY SIGNAL (1d - Pending Streak Confirmation)"
+      },
+      "key_drivers": [
+        "Domestic infrastructure consumption",
+        "Global raw materials supply tightness",
+        "Export realization stability"
+      ],
+      "institutional_flow": "Cyclical High-Beta Inflow",
+      "top_performers": [
+        "JAINREC",
+        "APLAPOLLO",
+        "GRAVITA"
+      ],
+      "weak_performers": [
+        "VEDL",
+        "HINDCOPPER"
+      ]
+    },
+    {
+      "id": "MEDIA",
+      "symbol": "NIFTY MEDIA",
+      "name": "Nifty Media Index",
+      "category": "Media & Entertainment",
+      "quadrant": "LAGGING",
+      "current_rs_ratio": 98.41,
+      "current_rs_momentum": 99.8,
+      "change_rs_ratio_1w": 0.59,
+      "change_rs_momentum_1w": 1.73,
+      "rotation_heading": 71,
+      "rotation_velocity": "Very High",
+      "weeks_in_quadrant": 1,
+      "consecutive_sessions_in_quadrant": 1,
+      "market_cap_weight_pct": 0.36,
+      "pe_ratio": 37.87,
+      "proximity_52w_high_pct": 91.5,
+      "advance_decline_ratio": "0:2",
+      "breadth": {
+        "pct_above_20dma": 50.0,
+        "pct_above_50dma": 25.0,
+        "pct_above_200dma": 50.0,
+        "participation_score": 25.0
+      },
+      "performance": {
+        "1D": -1.17,
+        "1W": -2.72,
+        "1M": -7.07,
+        "3M": 6.42,
+        "6M": 9.95,
+        "1Y": 17.06
+      },
+      "alpha": {
+        "1D": -1.08,
+        "1W": -2.36,
+        "1M": -9.03,
+        "3M": 0.98,
+        "6M": 4.23,
+        "1Y": 14.19
+      },
+      "composite_score": 34.8,
+      "scores": {
+        "composite_score": 34.8,
+        "rs_component_score": 34.1,
+        "momentum_component_score": 48.0,
+        "breadth_component_score": 25.0,
+        "performance_consistency_score": 30.6
+      },
+      "transition": {
+        "has_transitioned": false,
+        "previous_quadrant": "LAGGING",
+        "transition_signal": "LAGGING_CONTINUATION",
+        "transition_description": "Sustained trend continuation inside LAGGING quadrant"
+      },
+      "historical_trail": [
+        {
+          "week": "T-4",
+          "date": "2026-11-16",
+          "rs_ratio": 100.85,
+          "rs_momentum": 100.76
+        },
+        {
+          "week": "T-3",
+          "date": "2026-11-23",
+          "rs_ratio": 99.77,
+          "rs_momentum": 99.35
+        },
+        {
+          "week": "T-2",
+          "date": "2026-12-01",
+          "rs_ratio": 99.24,
+          "rs_momentum": 100.04
+        },
+        {
+          "week": "T-1",
+          "date": "2026-12-08",
+          "rs_ratio": 97.82,
+          "rs_momentum": 98.07
+        },
+        {
+          "week": "T-0",
+          "date": "2026-12-15",
+          "rs_ratio": 98.41,
+          "rs_momentum": 99.8
+        }
+      ],
+      "signal_evaluation": {
+        "symbol": "NIFTY MEDIA",
+        "raw_quadrant": "LAGGING",
+        "consecutive_sessions": 1,
+        "persistence_threshold": 2,
+        "persistence_met": false,
+        "heading": {
+          "angle": 71.0,
+          "is_positive": true,
+          "direction_label": "North-East (Accelerating Alpha & Momentum)",
+          "confirmation_enabled": false,
+          "confirmed": true
+        },
+        "is_confirmed": false,
+        "confirmation_type": "UNCONFIRMED_EARLY",
+        "conviction_rating": "EARLY PROVISIONAL",
+        "quality_badge": "EARLY SIGNAL (1d - Pending Streak Confirmation)"
+      },
+      "key_drivers": [
+        "Digital streaming monetization improvement",
+        "Ad-spend recovery in theatrical releases",
+        "Consolidation synergies"
+      ],
+      "institutional_flow": "Selective Retail & DII Allocation",
+      "top_performers": [
+        "PVRINOX",
+        "PFOCUS",
+        "ZEEL"
+      ],
+      "weak_performers": [
+        "ZEEL",
+        "SUNTV"
+      ]
+    },
+    {
       "id": "FMCG",
       "symbol": "NIFTY FMCG",
       "name": "Nifty FMCG Index",
@@ -1603,12 +1843,12 @@
       "market_cap_weight_pct": 3.57,
       "pe_ratio": 34.11,
       "proximity_52w_high_pct": 96.9,
-      "advance_decline_ratio": "11:17",
+      "advance_decline_ratio": "4:12",
       "breadth": {
         "pct_above_20dma": 35.7,
-        "pct_above_50dma": 64.3,
+        "pct_above_50dma": 67.9,
         "pct_above_200dma": 42.9,
-        "participation_score": 37.5
+        "participation_score": 30.4
       },
       "performance": {
         "1D": -0.46,
@@ -1626,12 +1866,12 @@
         "6M": -6.67,
         "1Y": -13.81
       },
-      "composite_score": 36.1,
+      "composite_score": 34.3,
       "scores": {
-        "composite_score": 36.1,
+        "composite_score": 34.3,
         "rs_component_score": 30.9,
         "momentum_component_score": 34.7,
-        "breadth_component_score": 37.5,
+        "breadth_component_score": 30.4,
         "performance_consistency_score": 48.0
       },
       "transition": {
@@ -1705,254 +1945,14 @@
         "RADICO",
         "PATANJALI"
       ]
-    },
-    {
-      "id": "METAL",
-      "symbol": "NIFTY METAL",
-      "name": "Nifty Metal Index",
-      "category": "Commodities / Cyclical",
-      "quadrant": "IMPROVING",
-      "current_rs_ratio": 98.43,
-      "current_rs_momentum": 100.25,
-      "change_rs_ratio_1w": -0.99,
-      "change_rs_momentum_1w": -0.63,
-      "rotation_heading": 212,
-      "rotation_velocity": "High",
-      "weeks_in_quadrant": 1,
-      "consecutive_sessions_in_quadrant": 1,
-      "market_cap_weight_pct": 3.5,
-      "pe_ratio": 13.77,
-      "proximity_52w_high_pct": 92.9,
-      "advance_decline_ratio": "7:14",
-      "breadth": {
-        "pct_above_20dma": 14.3,
-        "pct_above_50dma": 23.8,
-        "pct_above_200dma": 5.3,
-        "participation_score": 23.8
-      },
-      "performance": {
-        "1D": -0.31,
-        "1W": -2.99,
-        "1M": -7.97,
-        "3M": -12.51,
-        "6M": -11.03,
-        "1Y": 14.77
-      },
-      "alpha": {
-        "1D": -0.22,
-        "1W": -2.63,
-        "1M": -9.93,
-        "3M": -17.95,
-        "6M": -16.75,
-        "1Y": 11.9
-      },
-      "composite_score": 35.4,
-      "scores": {
-        "composite_score": 35.4,
-        "rs_component_score": 34.3,
-        "momentum_component_score": 52.5,
-        "breadth_component_score": 23.8,
-        "performance_consistency_score": 28.5
-      },
-      "transition": {
-        "has_transitioned": false,
-        "previous_quadrant": "IMPROVING",
-        "transition_signal": "IMPROVING_CONTINUATION",
-        "transition_description": "Sustained trend continuation inside IMPROVING quadrant"
-      },
-      "historical_trail": [
-        {
-          "week": "T-4",
-          "date": "2026-11-16",
-          "rs_ratio": 97.88,
-          "rs_momentum": 99.1
-        },
-        {
-          "week": "T-3",
-          "date": "2026-11-23",
-          "rs_ratio": 97.93,
-          "rs_momentum": 98.1
-        },
-        {
-          "week": "T-2",
-          "date": "2026-12-01",
-          "rs_ratio": 99.17,
-          "rs_momentum": 101.09
-        },
-        {
-          "week": "T-1",
-          "date": "2026-12-08",
-          "rs_ratio": 99.42,
-          "rs_momentum": 100.88
-        },
-        {
-          "week": "T-0",
-          "date": "2026-12-15",
-          "rs_ratio": 98.43,
-          "rs_momentum": 100.25
-        }
-      ],
-      "signal_evaluation": {
-        "symbol": "NIFTY METAL",
-        "raw_quadrant": "IMPROVING",
-        "consecutive_sessions": 1,
-        "persistence_threshold": 2,
-        "persistence_met": false,
-        "heading": {
-          "angle": 212.0,
-          "is_positive": false,
-          "direction_label": "Rotational (212.0\u00b0)",
-          "confirmation_enabled": false,
-          "confirmed": true
-        },
-        "is_confirmed": false,
-        "confirmation_type": "UNCONFIRMED_EARLY",
-        "conviction_rating": "EARLY PROVISIONAL",
-        "quality_badge": "EARLY SIGNAL (1d - Pending Streak Confirmation)"
-      },
-      "key_drivers": [
-        "Domestic infrastructure consumption",
-        "Global raw materials supply tightness",
-        "Export realization stability"
-      ],
-      "institutional_flow": "Cyclical High-Beta Inflow",
-      "top_performers": [
-        "JAINREC",
-        "LLOYDSME",
-        "APLAPOLLO"
-      ],
-      "weak_performers": [
-        "JINDALSTEL",
-        "HINDCOPPER"
-      ]
-    },
-    {
-      "id": "MEDIA",
-      "symbol": "NIFTY MEDIA",
-      "name": "Nifty Media Index",
-      "category": "Media & Entertainment",
-      "quadrant": "LAGGING",
-      "current_rs_ratio": 98.41,
-      "current_rs_momentum": 99.8,
-      "change_rs_ratio_1w": 0.59,
-      "change_rs_momentum_1w": 1.73,
-      "rotation_heading": 71,
-      "rotation_velocity": "Very High",
-      "weeks_in_quadrant": 1,
-      "consecutive_sessions_in_quadrant": 1,
-      "market_cap_weight_pct": 0.36,
-      "pe_ratio": 37.87,
-      "proximity_52w_high_pct": 91.5,
-      "advance_decline_ratio": "0:4",
-      "breadth": {
-        "pct_above_20dma": 0.0,
-        "pct_above_50dma": 25.0,
-        "pct_above_200dma": 50.0,
-        "participation_score": 0.0
-      },
-      "performance": {
-        "1D": -1.17,
-        "1W": -2.72,
-        "1M": -7.07,
-        "3M": 6.42,
-        "6M": 9.95,
-        "1Y": 17.06
-      },
-      "alpha": {
-        "1D": -1.08,
-        "1W": -2.36,
-        "1M": -9.03,
-        "3M": 0.98,
-        "6M": 4.23,
-        "1Y": 14.19
-      },
-      "composite_score": 28.5,
-      "scores": {
-        "composite_score": 28.5,
-        "rs_component_score": 34.1,
-        "momentum_component_score": 48.0,
-        "breadth_component_score": 0.0,
-        "performance_consistency_score": 30.6
-      },
-      "transition": {
-        "has_transitioned": false,
-        "previous_quadrant": "LAGGING",
-        "transition_signal": "LAGGING_CONTINUATION",
-        "transition_description": "Sustained trend continuation inside LAGGING quadrant"
-      },
-      "historical_trail": [
-        {
-          "week": "T-4",
-          "date": "2026-11-16",
-          "rs_ratio": 100.85,
-          "rs_momentum": 100.76
-        },
-        {
-          "week": "T-3",
-          "date": "2026-11-23",
-          "rs_ratio": 99.77,
-          "rs_momentum": 99.35
-        },
-        {
-          "week": "T-2",
-          "date": "2026-12-01",
-          "rs_ratio": 99.24,
-          "rs_momentum": 100.04
-        },
-        {
-          "week": "T-1",
-          "date": "2026-12-08",
-          "rs_ratio": 97.82,
-          "rs_momentum": 98.07
-        },
-        {
-          "week": "T-0",
-          "date": "2026-12-15",
-          "rs_ratio": 98.41,
-          "rs_momentum": 99.8
-        }
-      ],
-      "signal_evaluation": {
-        "symbol": "NIFTY MEDIA",
-        "raw_quadrant": "LAGGING",
-        "consecutive_sessions": 1,
-        "persistence_threshold": 2,
-        "persistence_met": false,
-        "heading": {
-          "angle": 71.0,
-          "is_positive": true,
-          "direction_label": "North-East (Accelerating Alpha & Momentum)",
-          "confirmation_enabled": false,
-          "confirmed": true
-        },
-        "is_confirmed": false,
-        "confirmation_type": "UNCONFIRMED_EARLY",
-        "conviction_rating": "EARLY PROVISIONAL",
-        "quality_badge": "EARLY SIGNAL (1d - Pending Streak Confirmation)"
-      },
-      "key_drivers": [
-        "Digital streaming monetization improvement",
-        "Ad-spend recovery in theatrical releases",
-        "Consolidation synergies"
-      ],
-      "institutional_flow": "Selective Retail & DII Allocation",
-      "top_performers": [
-        "PVRINOX",
-        "ZEEL",
-        "PFOCUS"
-      ],
-      "weak_performers": [
-        "PFOCUS",
-        "SUNTV"
-      ]
     }
   ],
   "leadership": {
     "strongest": [
-      "NIFTY PHARMA",
       "NIFTY HEALTHCARE",
+      "NIFTY PHARMA",
       "NIFTY AUTO",
-      "NIFTY FIN SERVICE"
+      "NIFTY REALTY"
     ],
     "emerging": [
       "NIFTY INFRA",
