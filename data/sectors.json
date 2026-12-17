@@ -23,7 +23,7 @@
       "6M": 3.98,
       "1Y": 2.65
     },
-    "calculated_at": "2026-12-17T12:11:40.890546"
+    "calculated_at": "2026-12-17T18:15:59.295341"
   },
   "sectors": [
     {
@@ -403,12 +403,12 @@
       "market_cap_weight_pct": 10.54,
       "pe_ratio": 13.08,
       "proximity_52w_high_pct": 97.2,
-      "advance_decline_ratio": "32:16",
+      "advance_decline_ratio": "32:17",
       "breadth": {
-        "pct_above_20dma": 37.5,
-        "pct_above_50dma": 43.8,
-        "pct_above_200dma": 33.3,
-        "participation_score": 52.1
+        "pct_above_20dma": 36.7,
+        "pct_above_50dma": 42.9,
+        "pct_above_200dma": 32.6,
+        "participation_score": 51.0
       },
       "performance": {
         "1D": 0.78,
@@ -426,12 +426,12 @@
         "6M": -13.39,
         "1Y": 2.59
       },
-      "composite_score": 53.9,
+      "composite_score": 53.6,
       "scores": {
-        "composite_score": 53.9,
+        "composite_score": 53.6,
         "rs_component_score": 47.1,
         "momentum_component_score": 70.6,
-        "breadth_component_score": 52.1,
+        "breadth_component_score": 51.0,
         "performance_consistency_score": 44.7
       },
       "transition": {
@@ -883,12 +883,12 @@
       "market_cap_weight_pct": 10.77,
       "pe_ratio": 21.56,
       "proximity_52w_high_pct": 96.4,
-      "advance_decline_ratio": "64:59",
+      "advance_decline_ratio": "64:60",
       "breadth": {
-        "pct_above_20dma": 33.1,
-        "pct_above_50dma": 42.7,
-        "pct_above_200dma": 36.6,
-        "participation_score": 42.6
+        "pct_above_20dma": 32.8,
+        "pct_above_50dma": 42.4,
+        "pct_above_200dma": 36.3,
+        "participation_score": 42.2
       },
       "performance": {
         "1D": 0.23,
@@ -906,12 +906,12 @@
         "6M": -5.39,
         "1Y": -3.39
       },
-      "composite_score": 50.5,
+      "composite_score": 50.4,
       "scores": {
-        "composite_score": 50.5,
+        "composite_score": 50.4,
         "rs_component_score": 45.4,
         "momentum_component_score": 68.0,
-        "breadth_component_score": 42.6,
+        "breadth_component_score": 42.2,
         "performance_consistency_score": 46.6
       },
       "transition": {
@@ -1363,12 +1363,12 @@
       "market_cap_weight_pct": 12.79,
       "pe_ratio": 16.8,
       "proximity_52w_high_pct": 98.3,
-      "advance_decline_ratio": "34:47",
+      "advance_decline_ratio": "33:47",
       "breadth": {
-        "pct_above_20dma": 29.6,
-        "pct_above_50dma": 46.9,
-        "pct_above_200dma": 42.0,
-        "participation_score": 35.8
+        "pct_above_20dma": 28.7,
+        "pct_above_50dma": 46.2,
+        "pct_above_200dma": 41.2,
+        "participation_score": 35.0
       },
       "performance": {
         "1D": -0.06,
@@ -1386,12 +1386,12 @@
         "6M": 4.15,
         "1Y": 1.54
       },
-      "composite_score": 43.4,
+      "composite_score": 43.2,
       "scores": {
-        "composite_score": 43.4,
+        "composite_score": 43.2,
         "rs_component_score": 46.4,
         "momentum_component_score": 41.8,
-        "breadth_component_score": 35.8,
+        "breadth_component_score": 35.0,
         "performance_consistency_score": 51.7
       },
       "transition": {
@@ -1483,12 +1483,12 @@
       "market_cap_weight_pct": 10.22,
       "pe_ratio": 13.25,
       "proximity_52w_high_pct": 94.6,
-      "advance_decline_ratio": "25:27",
+      "advance_decline_ratio": "25:28",
       "breadth": {
-        "pct_above_20dma": 36.5,
-        "pct_above_50dma": 51.9,
-        "pct_above_200dma": 33.3,
-        "participation_score": 42.3
+        "pct_above_20dma": 35.8,
+        "pct_above_50dma": 50.9,
+        "pct_above_200dma": 32.7,
+        "participation_score": 41.5
       },
       "performance": {
         "1D": -0.19,
@@ -1506,12 +1506,12 @@
         "6M": -13.02,
         "1Y": -1.73
       },
-      "composite_score": 39.8,
+      "composite_score": 39.6,
       "scores": {
-        "composite_score": 39.8,
+        "composite_score": 39.6,
         "rs_component_score": 32.8,
         "momentum_component_score": 47.4,
-        "breadth_component_score": 42.3,
+        "breadth_component_score": 41.5,
         "performance_consistency_score": 39.5
       },
       "transition": {
