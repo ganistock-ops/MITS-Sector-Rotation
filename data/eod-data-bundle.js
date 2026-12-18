@@ -28,7 +28,7 @@ window.MITS_EOD_DATA = {
       "6M": 3.95,
       "1Y": 2.43
     },
-    "calculated_at": "2026-12-18T12:19:50.860920"
+    "calculated_at": "2026-12-18T18:01:16.590217"
   },
   "sectors": [
     {
@@ -872,6 +872,126 @@ window.MITS_EOD_DATA = {
       ]
     },
     {
+      "id": "ENERGY",
+      "symbol": "NIFTY ENERGY",
+      "name": "Nifty Energy Index",
+      "category": "Energy / Utilities",
+      "quadrant": "IMPROVING",
+      "current_rs_ratio": 99.59,
+      "current_rs_momentum": 101.27,
+      "change_rs_ratio_1w": 1.37,
+      "change_rs_momentum_1w": 1.63,
+      "rotation_heading": 50,
+      "rotation_velocity": "Very High",
+      "weeks_in_quadrant": 1,
+      "consecutive_sessions_in_quadrant": 3,
+      "market_cap_weight_pct": 6.75,
+      "pe_ratio": 13.12,
+      "proximity_52w_high_pct": 97.5,
+      "advance_decline_ratio": "25:24",
+      "breadth": {
+        "pct_above_20dma": 36.7,
+        "pct_above_50dma": 40.8,
+        "pct_above_200dma": 32.6,
+        "participation_score": 43.9
+      },
+      "performance": {
+        "1D": 0.31,
+        "1W": -0.37,
+        "1M": -1.12,
+        "3M": -1.66,
+        "6M": -9.62,
+        "1Y": 5.22
+      },
+      "alpha": {
+        "1D": -0.07,
+        "1W": 0.06,
+        "1M": -3.2,
+        "3M": -8.72,
+        "6M": -13.57,
+        "1Y": 2.79
+      },
+      "composite_score": 49.5,
+      "scores": {
+        "composite_score": 49.5,
+        "rs_component_score": 45.9,
+        "momentum_component_score": 62.7,
+        "breadth_component_score": 43.9,
+        "performance_consistency_score": 45.3
+      },
+      "transition": {
+        "has_transitioned": true,
+        "previous_quadrant": "LAGGING",
+        "transition_signal": "LAGGING_TO_IMPROVING",
+        "transition_description": "Active quadrant rotation from LAGGING to IMPROVING"
+      },
+      "historical_trail": [
+        {
+          "week": "T-4",
+          "date": "2026-11-19",
+          "rs_ratio": 98.44,
+          "rs_momentum": 99.04
+        },
+        {
+          "week": "T-3",
+          "date": "2026-11-27",
+          "rs_ratio": 99.31,
+          "rs_momentum": 101.29
+        },
+        {
+          "week": "T-2",
+          "date": "2026-12-04",
+          "rs_ratio": 98.73,
+          "rs_momentum": 99.61
+        },
+        {
+          "week": "T-1",
+          "date": "2026-12-11",
+          "rs_ratio": 98.22,
+          "rs_momentum": 99.64
+        },
+        {
+          "week": "T-0",
+          "date": "2026-12-18",
+          "rs_ratio": 99.59,
+          "rs_momentum": 101.27
+        }
+      ],
+      "signal_evaluation": {
+        "symbol": "NIFTY ENERGY",
+        "raw_quadrant": "IMPROVING",
+        "consecutive_sessions": 3,
+        "persistence_threshold": 2,
+        "persistence_met": true,
+        "heading": {
+          "angle": 50.0,
+          "is_positive": true,
+          "direction_label": "North-East (Accelerating Alpha & Momentum)",
+          "confirmation_enabled": false,
+          "confirmed": true
+        },
+        "is_confirmed": true,
+        "confirmation_type": "PERSISTENCE_CONFIRMED",
+        "conviction_rating": "HIGH CONVICTION - CONFIRMED",
+        "quality_badge": "CONFIRMED (3d Streak + Positive Vector)"
+      },
+      "key_drivers": [
+        "Power demand grid peaking requirements",
+        "Renewable energy capacity additions",
+        "Refining margin stabilization"
+      ],
+      "institutional_flow": "Value & Yield Flow",
+      "top_performers": [
+        "AEGISLOG",
+        "CESC",
+        "NLCINDIA"
+      ],
+      "weak_performers": [
+        "VEDPOWER",
+        "VOGL"
+      ]
+    },
+    {
       "id": "COMMODITIES",
       "symbol": "NIFTY COMMODITIES",
       "name": "Nifty Commodities Index",
@@ -989,126 +1109,6 @@ window.MITS_EOD_DATA = {
       "weak_performers": [
         "VAML",
         "UPL"
-      ]
-    },
-    {
-      "id": "ENERGY",
-      "symbol": "NIFTY ENERGY",
-      "name": "Nifty Energy Index",
-      "category": "Energy / Utilities",
-      "quadrant": "IMPROVING",
-      "current_rs_ratio": 99.59,
-      "current_rs_momentum": 101.27,
-      "change_rs_ratio_1w": 1.37,
-      "change_rs_momentum_1w": 1.63,
-      "rotation_heading": 50,
-      "rotation_velocity": "Very High",
-      "weeks_in_quadrant": 1,
-      "consecutive_sessions_in_quadrant": 3,
-      "market_cap_weight_pct": 6.75,
-      "pe_ratio": 13.12,
-      "proximity_52w_high_pct": 97.5,
-      "advance_decline_ratio": "24:24",
-      "breadth": {
-        "pct_above_20dma": 35.4,
-        "pct_above_50dma": 39.6,
-        "pct_above_200dma": 31.1,
-        "participation_score": 42.7
-      },
-      "performance": {
-        "1D": 0.31,
-        "1W": -0.37,
-        "1M": -1.12,
-        "3M": -1.66,
-        "6M": -9.62,
-        "1Y": 5.22
-      },
-      "alpha": {
-        "1D": -0.07,
-        "1W": 0.06,
-        "1M": -3.2,
-        "3M": -8.72,
-        "6M": -13.57,
-        "1Y": 2.79
-      },
-      "composite_score": 49.2,
-      "scores": {
-        "composite_score": 49.2,
-        "rs_component_score": 45.9,
-        "momentum_component_score": 62.7,
-        "breadth_component_score": 42.7,
-        "performance_consistency_score": 45.3
-      },
-      "transition": {
-        "has_transitioned": true,
-        "previous_quadrant": "LAGGING",
-        "transition_signal": "LAGGING_TO_IMPROVING",
-        "transition_description": "Active quadrant rotation from LAGGING to IMPROVING"
-      },
-      "historical_trail": [
-        {
-          "week": "T-4",
-          "date": "2026-11-19",
-          "rs_ratio": 98.44,
-          "rs_momentum": 99.04
-        },
-        {
-          "week": "T-3",
-          "date": "2026-11-27",
-          "rs_ratio": 99.31,
-          "rs_momentum": 101.29
-        },
-        {
-          "week": "T-2",
-          "date": "2026-12-04",
-          "rs_ratio": 98.73,
-          "rs_momentum": 99.61
-        },
-        {
-          "week": "T-1",
-          "date": "2026-12-11",
-          "rs_ratio": 98.22,
-          "rs_momentum": 99.64
-        },
-        {
-          "week": "T-0",
-          "date": "2026-12-18",
-          "rs_ratio": 99.59,
-          "rs_momentum": 101.27
-        }
-      ],
-      "signal_evaluation": {
-        "symbol": "NIFTY ENERGY",
-        "raw_quadrant": "IMPROVING",
-        "consecutive_sessions": 3,
-        "persistence_threshold": 2,
-        "persistence_met": true,
-        "heading": {
-          "angle": 50.0,
-          "is_positive": true,
-          "direction_label": "North-East (Accelerating Alpha & Momentum)",
-          "confirmation_enabled": false,
-          "confirmed": true
-        },
-        "is_confirmed": true,
-        "confirmation_type": "PERSISTENCE_CONFIRMED",
-        "conviction_rating": "HIGH CONVICTION - CONFIRMED",
-        "quality_badge": "CONFIRMED (3d Streak + Positive Vector)"
-      },
-      "key_drivers": [
-        "Power demand grid peaking requirements",
-        "Renewable energy capacity additions",
-        "Refining margin stabilization"
-      ],
-      "institutional_flow": "Value & Yield Flow",
-      "top_performers": [
-        "CESC",
-        "NLCINDIA",
-        "POWERINDIA"
-      ],
-      "weak_performers": [
-        "VEDPOWER",
-        "VOGL"
       ]
     },
     {
@@ -1980,7 +1980,7 @@ window.MITS_EOD_DATA = {
   "metadata": {
     "system": "MITS 360\u00b0 Stock Leadership Engine",
     "phase": "PHASE 3 - QUANTITATIVE CALCULATIONS",
-    "total_stocks_tracked": 492,
+    "total_stocks_tracked": 493,
     "latest_trade_date": "2026-12-18",
     "last_updated": "2026-12-18T15:30:00+05:30",
     "data_source": "Official NSE UDiFF EOD Bhavcopy"
@@ -4649,6 +4649,24 @@ window.MITS_EOD_DATA = {
       "leadership_status": "CONSOLIDATION",
       "proximity_52w_high": 92.8,
       "above_20dma": false
+    },
+    {
+      "symbol": "AEGISLOG",
+      "name": "Aegis Logistics Ltd.",
+      "industry": "Oil Gas & Consumable Fuels",
+      "sector_id": "ENERGY",
+      "sector_name": "Nifty Energy",
+      "price": 1468.6,
+      "change_1d": 5.18,
+      "change_1w": 5.04,
+      "change_1m": 24.82,
+      "rs_score": 105.1,
+      "momentum_score": 105.1,
+      "volume_ratio_20d": 1.52,
+      "volume_trend": "Institutional Accumulation",
+      "leadership_status": "BREAKOUT LEADER",
+      "proximity_52w_high": 99.3,
+      "above_20dma": true
     },
     {
       "symbol": "AEGISVOPAK",
@@ -10871,7 +10889,7 @@ window.MITS_EOD_DATA = {
           "rs_ratio": 99.59,
           "rs_momentum": 101.27,
           "signal": "Improving Quadrant Acceleration (+1.63 w/w)",
-          "summary": "Nifty Energy Index displays strong relative momentum expansion (+1.63 w/w), with 35.4% of constituents trading above their 20-day SMA. Advance/decline ratio of 24:24 signals broad institutional participation.",
+          "summary": "Nifty Energy Index displays strong relative momentum expansion (+1.63 w/w), with 36.7% of constituents trading above their 20-day SMA. Advance/decline ratio of 25:24 signals broad institutional participation.",
           "conviction": "CONFIRMED (3d Streak + Positive Vector)",
           "signal_quality": {
             "symbol": "NIFTY ENERGY",
@@ -11094,12 +11112,12 @@ window.MITS_EOD_DATA = {
     "system": "MITS 360\u00b0 Sector Forward Outlook Engine",
     "version": "1.0.0",
     "product": "Sector Forward Outlook Intelligence",
-    "generated_at": "2026-12-18T12:19:50.856114",
+    "generated_at": "2026-12-18T18:01:16.584536",
     "latest_trade_date": "2026-12-18",
     "benchmark": "NIFTY 500",
     "total_sectors_evaluated": 16,
     "historical_sessions_analyzed": 260,
-    "execution_time_seconds": 1.93,
+    "execution_time_seconds": 2.73,
     "data_status": "AUTHENTIC_QUANTITATIVE_OUTLOOK",
     "disclaimer": "Forward outlooks represent historical-data-based probabilistic estimates, not guaranteed future performance forecasts."
   },
@@ -11311,7 +11329,7 @@ window.MITS_EOD_DATA = {
           "rationale": {
             "rs_driver": "Mild relative discount (RS-Ratio 99.6 < 100), consolidating near benchmark equilibrium.",
             "momentum_driver": "Rotation vector points North-East (Accelerating) at 50.0\u00b0 with velocity of 2.13. RS-Momentum stands at 101.3.",
-            "breadth_driver": "Narrow constituent breadth; only 35.4% above 20 DMA, reflecting distribution (A/D: 24:24).",
+            "breadth_driver": "Narrow constituent breadth; only 36.7% above 20 DMA, reflecting distribution (A/D: 25:24).",
             "horizon_synthesis": "Nifty Energy shows constructive momentum improvement. Favorable risk/reward for Short-Term (1 Week) rotation continuation."
           },
           "rank": 4
@@ -12019,7 +12037,7 @@ window.MITS_EOD_DATA = {
           "rationale": {
             "rs_driver": "Mild relative discount (RS-Ratio 99.6 < 100), consolidating near benchmark equilibrium.",
             "momentum_driver": "Rotation vector points North-East (Accelerating) at 50.0\u00b0 with velocity of 2.13. RS-Momentum stands at 101.3.",
-            "breadth_driver": "Narrow constituent breadth; only 35.4% above 20 DMA, reflecting distribution (A/D: 24:24).",
+            "breadth_driver": "Narrow constituent breadth; only 36.7% above 20 DMA, reflecting distribution (A/D: 25:24).",
             "horizon_synthesis": "Nifty Energy shows constructive momentum improvement. Favorable risk/reward for Medium-Term (1 Month) rotation continuation."
           },
           "rank": 11
@@ -12363,7 +12381,7 @@ window.MITS_EOD_DATA = {
           "rationale": {
             "rs_driver": "Mild relative discount (RS-Ratio 99.6 < 100), consolidating near benchmark equilibrium.",
             "momentum_driver": "Rotation vector points North-East (Accelerating) at 50.0\u00b0 with velocity of 2.13. RS-Momentum stands at 101.3.",
-            "breadth_driver": "Narrow constituent breadth; only 35.4% above 20 DMA, reflecting distribution (A/D: 24:24).",
+            "breadth_driver": "Narrow constituent breadth; only 36.7% above 20 DMA, reflecting distribution (A/D: 25:24).",
             "horizon_synthesis": "Nifty Energy shows constructive momentum improvement. Favorable risk/reward for Long-Term (3 Months) rotation continuation."
           },
           "rank": 4

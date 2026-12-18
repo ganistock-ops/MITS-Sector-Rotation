@@ -2,7 +2,7 @@
   "metadata": {
     "system": "MITS 360\u00b0 Stock Leadership Engine",
     "phase": "PHASE 3 - QUANTITATIVE CALCULATIONS",
-    "total_stocks_tracked": 492,
+    "total_stocks_tracked": 493,
     "latest_trade_date": "2026-12-18",
     "last_updated": "2026-12-18T15:30:00+05:30",
     "data_source": "Official NSE UDiFF EOD Bhavcopy"
@@ -2671,6 +2671,24 @@
       "leadership_status": "CONSOLIDATION",
       "proximity_52w_high": 92.8,
       "above_20dma": false
+    },
+    {
+      "symbol": "AEGISLOG",
+      "name": "Aegis Logistics Ltd.",
+      "industry": "Oil Gas & Consumable Fuels",
+      "sector_id": "ENERGY",
+      "sector_name": "Nifty Energy",
+      "price": 1468.6,
+      "change_1d": 5.18,
+      "change_1w": 5.04,
+      "change_1m": 24.82,
+      "rs_score": 105.1,
+      "momentum_score": 105.1,
+      "volume_ratio_20d": 1.52,
+      "volume_trend": "Institutional Accumulation",
+      "leadership_status": "BREAKOUT LEADER",
+      "proximity_52w_high": 99.3,
+      "above_20dma": true
     },
     {
       "symbol": "AEGISVOPAK",

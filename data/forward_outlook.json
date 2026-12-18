@@ -3,12 +3,12 @@
     "system": "MITS 360\u00b0 Sector Forward Outlook Engine",
     "version": "1.0.0",
     "product": "Sector Forward Outlook Intelligence",
-    "generated_at": "2026-12-18T12:19:50.856114",
+    "generated_at": "2026-12-18T18:01:16.584536",
     "latest_trade_date": "2026-12-18",
     "benchmark": "NIFTY 500",
     "total_sectors_evaluated": 16,
     "historical_sessions_analyzed": 260,
-    "execution_time_seconds": 1.93,
+    "execution_time_seconds": 2.73,
     "data_status": "AUTHENTIC_QUANTITATIVE_OUTLOOK",
     "disclaimer": "Forward outlooks represent historical-data-based probabilistic estimates, not guaranteed future performance forecasts."
   },
@@ -220,7 +220,7 @@
           "rationale": {
             "rs_driver": "Mild relative discount (RS-Ratio 99.6 < 100), consolidating near benchmark equilibrium.",
             "momentum_driver": "Rotation vector points North-East (Accelerating) at 50.0\u00b0 with velocity of 2.13. RS-Momentum stands at 101.3.",
-            "breadth_driver": "Narrow constituent breadth; only 35.4% above 20 DMA, reflecting distribution (A/D: 24:24).",
+            "breadth_driver": "Narrow constituent breadth; only 36.7% above 20 DMA, reflecting distribution (A/D: 25:24).",
             "horizon_synthesis": "Nifty Energy shows constructive momentum improvement. Favorable risk/reward for Short-Term (1 Week) rotation continuation."
           },
           "rank": 4
@@ -928,7 +928,7 @@
           "rationale": {
             "rs_driver": "Mild relative discount (RS-Ratio 99.6 < 100), consolidating near benchmark equilibrium.",
             "momentum_driver": "Rotation vector points North-East (Accelerating) at 50.0\u00b0 with velocity of 2.13. RS-Momentum stands at 101.3.",
-            "breadth_driver": "Narrow constituent breadth; only 35.4% above 20 DMA, reflecting distribution (A/D: 24:24).",
+            "breadth_driver": "Narrow constituent breadth; only 36.7% above 20 DMA, reflecting distribution (A/D: 25:24).",
             "horizon_synthesis": "Nifty Energy shows constructive momentum improvement. Favorable risk/reward for Medium-Term (1 Month) rotation continuation."
           },
           "rank": 11
@@ -1272,7 +1272,7 @@
           "rationale": {
             "rs_driver": "Mild relative discount (RS-Ratio 99.6 < 100), consolidating near benchmark equilibrium.",
             "momentum_driver": "Rotation vector points North-East (Accelerating) at 50.0\u00b0 with velocity of 2.13. RS-Momentum stands at 101.3.",
-            "breadth_driver": "Narrow constituent breadth; only 35.4% above 20 DMA, reflecting distribution (A/D: 24:24).",
+            "breadth_driver": "Narrow constituent breadth; only 36.7% above 20 DMA, reflecting distribution (A/D: 25:24).",
             "horizon_synthesis": "Nifty Energy shows constructive momentum improvement. Favorable risk/reward for Long-Term (3 Months) rotation continuation."
           },
           "rank": 4
