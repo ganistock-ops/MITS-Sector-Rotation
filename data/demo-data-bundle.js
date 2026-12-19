@@ -28,7 +28,7 @@ window.MITS_EOD_DATA = {
       "6M": 3.95,
       "1Y": 2.43
     },
-    "calculated_at": "2026-12-18T18:01:16.590217"
+    "calculated_at": "2026-12-19T09:45:32.587593"
   },
   "sectors": [
     {
@@ -1848,12 +1848,12 @@ window.MITS_EOD_DATA = {
       "market_cap_weight_pct": 1.33,
       "pe_ratio": 39.06,
       "proximity_52w_high_pct": 94.4,
-      "advance_decline_ratio": "3:8",
+      "advance_decline_ratio": "3:10",
       "breadth": {
-        "pct_above_20dma": 30.8,
-        "pct_above_50dma": 92.3,
+        "pct_above_20dma": 23.1,
+        "pct_above_50dma": 84.6,
         "pct_above_200dma": 69.2,
-        "participation_score": 29.0
+        "participation_score": 23.1
       },
       "performance": {
         "1D": -1.83,
@@ -1871,12 +1871,12 @@ window.MITS_EOD_DATA = {
         "6M": 9.4,
         "1Y": 4.04
       },
-      "composite_score": 31.5,
+      "composite_score": 30.1,
       "scores": {
-        "composite_score": 31.5,
+        "composite_score": 30.1,
         "rs_component_score": 29.8,
         "momentum_component_score": 28.3,
-        "breadth_component_score": 29.0,
+        "breadth_component_score": 23.1,
         "performance_consistency_score": 45.3
       },
       "transition": {
@@ -10686,16 +10686,16 @@ window.MITS_EOD_DATA = {
       "industry": "Realty",
       "sector_id": "REALTY",
       "sector_name": "Nifty Realty",
-      "price": 318.61,
-      "change_1d": 0.0,
-      "change_1w": 1.38,
-      "change_1m": -0.36,
-      "rs_score": 101.0,
-      "momentum_score": 95.7,
-      "volume_ratio_20d": 0.0,
-      "volume_trend": "Low Volume Consolidation",
+      "price": 317.84,
+      "change_1d": -0.24,
+      "change_1w": 1.14,
+      "change_1m": -0.6,
+      "rs_score": 100.7,
+      "momentum_score": 104.3,
+      "volume_ratio_20d": 1.75,
+      "volume_trend": "Institutional Distribution",
       "leadership_status": "TREND CONTINUATION",
-      "proximity_52w_high": 98.5,
+      "proximity_52w_high": 98.3,
       "above_20dma": true
     },
     {
@@ -10722,17 +10722,17 @@ window.MITS_EOD_DATA = {
       "industry": "Realty",
       "sector_id": "REALTY",
       "sector_name": "Nifty Realty",
-      "price": 424.7,
-      "change_1d": 0.0,
-      "change_1w": -1.7,
-      "change_1m": 0.62,
-      "rs_score": 98.8,
-      "momentum_score": 94.2,
-      "volume_ratio_20d": 0.0,
-      "volume_trend": "Low Volume Consolidation",
+      "price": 421.79,
+      "change_1d": -0.69,
+      "change_1w": -2.37,
+      "change_1m": -0.07,
+      "rs_score": 98.1,
+      "momentum_score": 105.8,
+      "volume_ratio_20d": 2.4,
+      "volume_trend": "Institutional Distribution",
       "leadership_status": "CONSOLIDATION",
-      "proximity_52w_high": 97.7,
-      "above_20dma": true
+      "proximity_52w_high": 97.0,
+      "above_20dma": false
     },
     {
       "symbol": "GODREJPROP",
@@ -11112,12 +11112,12 @@ window.MITS_EOD_DATA = {
     "system": "MITS 360\u00b0 Sector Forward Outlook Engine",
     "version": "1.0.0",
     "product": "Sector Forward Outlook Intelligence",
-    "generated_at": "2026-12-18T18:01:16.584536",
+    "generated_at": "2026-12-19T09:45:32.582991",
     "latest_trade_date": "2026-12-18",
     "benchmark": "NIFTY 500",
     "total_sectors_evaluated": 16,
     "historical_sessions_analyzed": 260,
-    "execution_time_seconds": 2.73,
+    "execution_time_seconds": 2.79,
     "data_status": "AUTHENTIC_QUANTITATIVE_OUTLOOK",
     "disclaimer": "Forward outlooks represent historical-data-based probabilistic estimates, not guaranteed future performance forecasts."
   },
@@ -11589,7 +11589,7 @@ window.MITS_EOD_DATA = {
           "rationale": {
             "rs_driver": "Structural relative underperformance (RS-Ratio 98.0 < 100), trailing NIFTY 500.",
             "momentum_driver": "Rotation vector points South-West (Exhaustion / Lagging) at 229.9\u00b0 with velocity of 2.77. RS-Momentum stands at 97.8.",
-            "breadth_driver": "Narrow constituent breadth; only 30.8% above 20 DMA, reflecting distribution (A/D: 3:8).",
+            "breadth_driver": "Narrow constituent breadth; only 23.1% above 20 DMA, reflecting distribution (A/D: 3:10).",
             "horizon_synthesis": "Nifty Realty exhibits balanced consolidation. Forward relative performance expected to track close to NIFTY 500."
           },
           "rank": 14
@@ -12063,7 +12063,7 @@ window.MITS_EOD_DATA = {
           "rationale": {
             "rs_driver": "Structural relative underperformance (RS-Ratio 98.0 < 100), trailing NIFTY 500.",
             "momentum_driver": "Rotation vector points South-West (Exhaustion / Lagging) at 229.9\u00b0 with velocity of 2.77. RS-Momentum stands at 97.8.",
-            "breadth_driver": "Narrow constituent breadth; only 30.8% above 20 DMA, reflecting distribution (A/D: 3:8).",
+            "breadth_driver": "Narrow constituent breadth; only 23.1% above 20 DMA, reflecting distribution (A/D: 3:10).",
             "horizon_synthesis": "Nifty Realty shows constructive momentum improvement. Favorable risk/reward for Medium-Term (1 Month) rotation continuation."
           },
           "rank": 12
@@ -12641,7 +12641,7 @@ window.MITS_EOD_DATA = {
           "rationale": {
             "rs_driver": "Structural relative underperformance (RS-Ratio 98.0 < 100), trailing NIFTY 500.",
             "momentum_driver": "Rotation vector points South-West (Exhaustion / Lagging) at 229.9\u00b0 with velocity of 2.77. RS-Momentum stands at 97.8.",
-            "breadth_driver": "Narrow constituent breadth; only 30.8% above 20 DMA, reflecting distribution (A/D: 3:8).",
+            "breadth_driver": "Narrow constituent breadth; only 23.1% above 20 DMA, reflecting distribution (A/D: 3:10).",
             "horizon_synthesis": "Nifty Realty exhibits balanced consolidation. Forward relative performance expected to track close to NIFTY 500."
           },
           "rank": 14

@@ -23,7 +23,7 @@
       "6M": 3.95,
       "1Y": 2.43
     },
-    "calculated_at": "2026-12-18T18:01:16.590217"
+    "calculated_at": "2026-12-19T09:45:32.587593"
   },
   "sectors": [
     {
@@ -1843,12 +1843,12 @@
       "market_cap_weight_pct": 1.33,
       "pe_ratio": 39.06,
       "proximity_52w_high_pct": 94.4,
-      "advance_decline_ratio": "3:8",
+      "advance_decline_ratio": "3:10",
       "breadth": {
-        "pct_above_20dma": 30.8,
-        "pct_above_50dma": 92.3,
+        "pct_above_20dma": 23.1,
+        "pct_above_50dma": 84.6,
         "pct_above_200dma": 69.2,
-        "participation_score": 29.0
+        "participation_score": 23.1
       },
       "performance": {
         "1D": -1.83,
@@ -1866,12 +1866,12 @@
         "6M": 9.4,
         "1Y": 4.04
       },
-      "composite_score": 31.5,
+      "composite_score": 30.1,
       "scores": {
-        "composite_score": 31.5,
+        "composite_score": 30.1,
         "rs_component_score": 29.8,
         "momentum_component_score": 28.3,
-        "breadth_component_score": 29.0,
+        "breadth_component_score": 23.1,
         "performance_consistency_score": 45.3
       },
       "transition": {
