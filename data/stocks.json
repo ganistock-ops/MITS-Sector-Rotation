@@ -2,7 +2,7 @@
   "metadata": {
     "system": "MITS 360\u00b0 Stock Leadership Engine",
     "phase": "PHASE 3 - QUANTITATIVE CALCULATIONS",
-    "total_stocks_tracked": 491,
+    "total_stocks_tracked": 493,
     "latest_trade_date": "2026-12-21",
     "last_updated": "2026-12-21T15:30:00+05:30",
     "data_source": "Official NSE UDiFF EOD Bhavcopy"
@@ -1950,6 +1950,24 @@
       "volume_trend": "Low Volume Consolidation",
       "leadership_status": "LAGGING",
       "proximity_52w_high": 90.5,
+      "above_20dma": false
+    },
+    {
+      "symbol": "AMBER",
+      "name": "Amber Enterprises India Ltd.",
+      "industry": "Consumer Durables",
+      "sector_id": "CONSUMER_DURABLES",
+      "sector_name": "Nifty Consumer Durables",
+      "price": 6425.5,
+      "change_1d": -1.37,
+      "change_1w": -5.18,
+      "change_1m": -4.05,
+      "rs_score": 96.0,
+      "momentum_score": 95.2,
+      "volume_ratio_20d": 0.55,
+      "volume_trend": "Low Volume Consolidation",
+      "leadership_status": "LAGGING",
+      "proximity_52w_high": 89.3,
       "above_20dma": false
     },
     {
@@ -8088,6 +8106,24 @@
       "volume_trend": "Institutional Accumulation",
       "leadership_status": "TREND CONTINUATION",
       "proximity_52w_high": 99.1,
+      "above_20dma": true
+    },
+    {
+      "symbol": "AJANTPHARM",
+      "name": "Ajanta Pharmaceuticals Ltd.",
+      "industry": "Healthcare",
+      "sector_id": "PHARMA",
+      "sector_name": "Nifty Pharma",
+      "price": 3330.8,
+      "change_1d": -0.79,
+      "change_1w": -0.21,
+      "change_1m": 1.85,
+      "rs_score": 99.6,
+      "momentum_score": 98.6,
+      "volume_ratio_20d": 0.74,
+      "volume_trend": "Normal Liquidity",
+      "leadership_status": "CONSOLIDATION",
+      "proximity_52w_high": 97.1,
       "above_20dma": true
     },
     {

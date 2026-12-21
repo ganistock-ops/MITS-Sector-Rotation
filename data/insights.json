@@ -153,7 +153,7 @@
           "rs_ratio": 101.3,
           "rs_momentum": 99.11,
           "signal": "Weakening Rollover (RS-Momentum: 99.11)",
-          "summary": "Nifty Pharma Index is undergoing momentum deceleration (RS-Momentum: 99.11). While RS-Ratio remains above 100 (101.30), breadth is contracting with only 69.2% of constituents above their 20 DMA.",
+          "summary": "Nifty Pharma Index is undergoing momentum deceleration (RS-Momentum: 99.11). While RS-Ratio remains above 100 (101.30), breadth is contracting with only 70.0% of constituents above their 20 DMA.",
           "conviction": "EARLY SIGNAL (1d - Pending Streak Confirmation)",
           "signal_quality": {
             "symbol": "NIFTY PHARMA",

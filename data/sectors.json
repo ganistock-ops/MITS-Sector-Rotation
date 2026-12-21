@@ -23,7 +23,7 @@
       "6M": 3.34,
       "1Y": 0.8
     },
-    "calculated_at": "2026-12-21T12:25:37.809783"
+    "calculated_at": "2026-12-21T21:33:27.286133"
   },
   "sectors": [
     {
@@ -163,12 +163,12 @@
       "market_cap_weight_pct": 5.47,
       "pe_ratio": 50.23,
       "proximity_52w_high_pct": 98.5,
-      "advance_decline_ratio": "6:33",
+      "advance_decline_ratio": "6:34",
       "breadth": {
-        "pct_above_20dma": 69.2,
-        "pct_above_50dma": 84.6,
-        "pct_above_200dma": 84.6,
-        "participation_score": 42.3
+        "pct_above_20dma": 70.0,
+        "pct_above_50dma": 82.5,
+        "pct_above_200dma": 85.0,
+        "participation_score": 42.5
       },
       "performance": {
         "1D": -1.47,
@@ -191,7 +191,7 @@
         "composite_score": 53.9,
         "rs_component_score": 63.0,
         "momentum_component_score": 41.1,
-        "breadth_component_score": 42.3,
+        "breadth_component_score": 42.5,
         "performance_consistency_score": 73.1
       },
       "transition": {
@@ -763,12 +763,12 @@
       "market_cap_weight_pct": 3.97,
       "pe_ratio": 57.72,
       "proximity_52w_high_pct": 96.3,
-      "advance_decline_ratio": "13:24",
+      "advance_decline_ratio": "13:25",
       "breadth": {
-        "pct_above_20dma": 37.8,
-        "pct_above_50dma": 56.8,
-        "pct_above_200dma": 56.8,
-        "participation_score": 36.5
+        "pct_above_20dma": 36.8,
+        "pct_above_50dma": 55.3,
+        "pct_above_200dma": 55.3,
+        "participation_score": 35.5
       },
       "performance": {
         "1D": -1.2,
@@ -786,12 +786,12 @@
         "6M": -2.08,
         "1Y": 1.58
       },
-      "composite_score": 42.4,
+      "composite_score": 42.1,
       "scores": {
-        "composite_score": 42.4,
+        "composite_score": 42.1,
         "rs_component_score": 42.9,
         "momentum_component_score": 45.0,
-        "breadth_component_score": 36.5,
+        "breadth_component_score": 35.5,
         "performance_consistency_score": 46.5
       },
       "transition": {

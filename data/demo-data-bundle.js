@@ -28,7 +28,7 @@ window.MITS_EOD_DATA = {
       "6M": 3.34,
       "1Y": 0.8
     },
-    "calculated_at": "2026-12-21T12:25:37.809783"
+    "calculated_at": "2026-12-21T21:33:27.286133"
   },
   "sectors": [
     {
@@ -168,12 +168,12 @@ window.MITS_EOD_DATA = {
       "market_cap_weight_pct": 5.47,
       "pe_ratio": 50.23,
       "proximity_52w_high_pct": 98.5,
-      "advance_decline_ratio": "6:33",
+      "advance_decline_ratio": "6:34",
       "breadth": {
-        "pct_above_20dma": 69.2,
-        "pct_above_50dma": 84.6,
-        "pct_above_200dma": 84.6,
-        "participation_score": 42.3
+        "pct_above_20dma": 70.0,
+        "pct_above_50dma": 82.5,
+        "pct_above_200dma": 85.0,
+        "participation_score": 42.5
       },
       "performance": {
         "1D": -1.47,
@@ -196,7 +196,7 @@ window.MITS_EOD_DATA = {
         "composite_score": 53.9,
         "rs_component_score": 63.0,
         "momentum_component_score": 41.1,
-        "breadth_component_score": 42.3,
+        "breadth_component_score": 42.5,
         "performance_consistency_score": 73.1
       },
       "transition": {
@@ -768,12 +768,12 @@ window.MITS_EOD_DATA = {
       "market_cap_weight_pct": 3.97,
       "pe_ratio": 57.72,
       "proximity_52w_high_pct": 96.3,
-      "advance_decline_ratio": "13:24",
+      "advance_decline_ratio": "13:25",
       "breadth": {
-        "pct_above_20dma": 37.8,
-        "pct_above_50dma": 56.8,
-        "pct_above_200dma": 56.8,
-        "participation_score": 36.5
+        "pct_above_20dma": 36.8,
+        "pct_above_50dma": 55.3,
+        "pct_above_200dma": 55.3,
+        "participation_score": 35.5
       },
       "performance": {
         "1D": -1.2,
@@ -791,12 +791,12 @@ window.MITS_EOD_DATA = {
         "6M": -2.08,
         "1Y": 1.58
       },
-      "composite_score": 42.4,
+      "composite_score": 42.1,
       "scores": {
-        "composite_score": 42.4,
+        "composite_score": 42.1,
         "rs_component_score": 42.9,
         "momentum_component_score": 45.0,
-        "breadth_component_score": 36.5,
+        "breadth_component_score": 35.5,
         "performance_consistency_score": 46.5
       },
       "transition": {
@@ -1978,7 +1978,7 @@ window.MITS_EOD_DATA = {
   "metadata": {
     "system": "MITS 360\u00b0 Stock Leadership Engine",
     "phase": "PHASE 3 - QUANTITATIVE CALCULATIONS",
-    "total_stocks_tracked": 491,
+    "total_stocks_tracked": 493,
     "latest_trade_date": "2026-12-21",
     "last_updated": "2026-12-21T15:30:00+05:30",
     "data_source": "Official NSE UDiFF EOD Bhavcopy"
@@ -3926,6 +3926,24 @@ window.MITS_EOD_DATA = {
       "volume_trend": "Low Volume Consolidation",
       "leadership_status": "LAGGING",
       "proximity_52w_high": 90.5,
+      "above_20dma": false
+    },
+    {
+      "symbol": "AMBER",
+      "name": "Amber Enterprises India Ltd.",
+      "industry": "Consumer Durables",
+      "sector_id": "CONSUMER_DURABLES",
+      "sector_name": "Nifty Consumer Durables",
+      "price": 6425.5,
+      "change_1d": -1.37,
+      "change_1w": -5.18,
+      "change_1m": -4.05,
+      "rs_score": 96.0,
+      "momentum_score": 95.2,
+      "volume_ratio_20d": 0.55,
+      "volume_trend": "Low Volume Consolidation",
+      "leadership_status": "LAGGING",
+      "proximity_52w_high": 89.3,
       "above_20dma": false
     },
     {
@@ -10067,6 +10085,24 @@ window.MITS_EOD_DATA = {
       "above_20dma": true
     },
     {
+      "symbol": "AJANTPHARM",
+      "name": "Ajanta Pharmaceuticals Ltd.",
+      "industry": "Healthcare",
+      "sector_id": "PHARMA",
+      "sector_name": "Nifty Pharma",
+      "price": 3330.8,
+      "change_1d": -0.79,
+      "change_1w": -0.21,
+      "change_1m": 1.85,
+      "rs_score": 99.6,
+      "momentum_score": 98.6,
+      "volume_ratio_20d": 0.74,
+      "volume_trend": "Normal Liquidity",
+      "leadership_status": "CONSOLIDATION",
+      "proximity_52w_high": 97.1,
+      "above_20dma": true
+    },
+    {
       "symbol": "ANTHEM",
       "name": "Anthem Biosciences Ltd.",
       "industry": "Healthcare",
@@ -10979,7 +11015,7 @@ window.MITS_EOD_DATA = {
           "rs_ratio": 101.3,
           "rs_momentum": 99.11,
           "signal": "Weakening Rollover (RS-Momentum: 99.11)",
-          "summary": "Nifty Pharma Index is undergoing momentum deceleration (RS-Momentum: 99.11). While RS-Ratio remains above 100 (101.30), breadth is contracting with only 69.2% of constituents above their 20 DMA.",
+          "summary": "Nifty Pharma Index is undergoing momentum deceleration (RS-Momentum: 99.11). While RS-Ratio remains above 100 (101.30), breadth is contracting with only 70.0% of constituents above their 20 DMA.",
           "conviction": "EARLY SIGNAL (1d - Pending Streak Confirmation)",
           "signal_quality": {
             "symbol": "NIFTY PHARMA",
@@ -11074,12 +11110,12 @@ window.MITS_EOD_DATA = {
     "system": "MITS 360\u00b0 Sector Forward Outlook Engine",
     "version": "1.0.0",
     "product": "Sector Forward Outlook Intelligence",
-    "generated_at": "2026-12-21T12:25:37.776343",
+    "generated_at": "2026-12-21T21:33:27.281721",
     "latest_trade_date": "2026-12-21",
     "benchmark": "NIFTY 500",
     "total_sectors_evaluated": 16,
     "historical_sessions_analyzed": 260,
-    "execution_time_seconds": 1.63,
+    "execution_time_seconds": 1.69,
     "data_status": "AUTHENTIC_QUANTITATIVE_OUTLOOK",
     "disclaimer": "Forward outlooks represent historical-data-based probabilistic estimates, not guaranteed future performance forecasts."
   },
@@ -11395,7 +11431,7 @@ window.MITS_EOD_DATA = {
           "rationale": {
             "rs_driver": "Mild relative discount (RS-Ratio 99.3 < 100), consolidating near benchmark equilibrium.",
             "momentum_driver": "Rotation vector points North-East (Accelerating) at 42.6\u00b0 with velocity of 0.49. RS-Momentum stands at 99.5.",
-            "breadth_driver": "Narrow constituent breadth; only 37.8% above 20 DMA, reflecting distribution (A/D: 13:24).",
+            "breadth_driver": "Narrow constituent breadth; only 36.8% above 20 DMA, reflecting distribution (A/D: 13:25).",
             "horizon_synthesis": "Nifty Consumer Durables exhibits balanced consolidation. Forward relative performance expected to track close to NIFTY 500."
           },
           "rank": 8
@@ -11499,7 +11535,7 @@ window.MITS_EOD_DATA = {
           "rationale": {
             "rs_driver": "Positive relative strength baseline (RS-Ratio 101.3), holding above the 100.0 benchmark threshold.",
             "momentum_driver": "Rotation vector points South-West (Exhaustion / Lagging) at 258.2\u00b0 with velocity of 3.71. RS-Momentum stands at 99.1.",
-            "breadth_driver": "Selective constituent participation with 69.2% above 20 DMA (A/D: 6:33).",
+            "breadth_driver": "Broad constituent breadth with 70.0% of sector stocks trading above their 20 DMA (A/D: 6:34).",
             "horizon_synthesis": "Nifty Pharma exhibits balanced consolidation. Forward relative performance expected to track close to NIFTY 500."
           },
           "rank": 12
@@ -12025,7 +12061,7 @@ window.MITS_EOD_DATA = {
           "rationale": {
             "rs_driver": "Mild relative discount (RS-Ratio 99.3 < 100), consolidating near benchmark equilibrium.",
             "momentum_driver": "Rotation vector points North-East (Accelerating) at 42.6\u00b0 with velocity of 0.49. RS-Momentum stands at 99.5.",
-            "breadth_driver": "Narrow constituent breadth; only 37.8% above 20 DMA, reflecting distribution (A/D: 13:24).",
+            "breadth_driver": "Narrow constituent breadth; only 36.8% above 20 DMA, reflecting distribution (A/D: 13:25).",
             "horizon_synthesis": "Nifty Consumer Durables shows constructive momentum improvement. Favorable risk/reward for Medium-Term (1 Month) rotation continuation."
           },
           "rank": 12
@@ -12103,7 +12139,7 @@ window.MITS_EOD_DATA = {
           "rationale": {
             "rs_driver": "Positive relative strength baseline (RS-Ratio 101.3), holding above the 100.0 benchmark threshold.",
             "momentum_driver": "Rotation vector points South-West (Exhaustion / Lagging) at 258.2\u00b0 with velocity of 3.71. RS-Momentum stands at 99.1.",
-            "breadth_driver": "Selective constituent participation with 69.2% above 20 DMA (A/D: 6:33).",
+            "breadth_driver": "Broad constituent breadth with 70.0% of sector stocks trading above their 20 DMA (A/D: 6:34).",
             "horizon_synthesis": "Nifty Pharma exhibits balanced consolidation. Forward relative performance expected to track close to NIFTY 500."
           },
           "rank": 15
@@ -12421,7 +12457,7 @@ window.MITS_EOD_DATA = {
           "rationale": {
             "rs_driver": "Mild relative discount (RS-Ratio 99.3 < 100), consolidating near benchmark equilibrium.",
             "momentum_driver": "Rotation vector points North-East (Accelerating) at 42.6\u00b0 with velocity of 0.49. RS-Momentum stands at 99.5.",
-            "breadth_driver": "Narrow constituent breadth; only 37.8% above 20 DMA, reflecting distribution (A/D: 13:24).",
+            "breadth_driver": "Narrow constituent breadth; only 36.8% above 20 DMA, reflecting distribution (A/D: 13:25).",
             "horizon_synthesis": "Nifty Consumer Durables shows constructive momentum improvement. Favorable risk/reward for Long-Term (3 Months) rotation continuation."
           },
           "rank": 7
@@ -12655,7 +12691,7 @@ window.MITS_EOD_DATA = {
           "rationale": {
             "rs_driver": "Positive relative strength baseline (RS-Ratio 101.3), holding above the 100.0 benchmark threshold.",
             "momentum_driver": "Rotation vector points South-West (Exhaustion / Lagging) at 258.2\u00b0 with velocity of 3.71. RS-Momentum stands at 99.1.",
-            "breadth_driver": "Selective constituent participation with 69.2% above 20 DMA (A/D: 6:33).",
+            "breadth_driver": "Broad constituent breadth with 70.0% of sector stocks trading above their 20 DMA (A/D: 6:34).",
             "horizon_synthesis": "Nifty Pharma exhibits balanced consolidation. Forward relative performance expected to track close to NIFTY 500."
           },
           "rank": 16
