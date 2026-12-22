@@ -28,7 +28,7 @@ window.MITS_EOD_DATA = {
       "6M": 2.27,
       "1Y": 0.27
     },
-    "calculated_at": "2026-12-22T12:28:53.812804"
+    "calculated_at": "2026-12-22T19:51:56.791809"
   },
   "sectors": [
     {
@@ -1368,12 +1368,12 @@ window.MITS_EOD_DATA = {
       "market_cap_weight_pct": 13.68,
       "pe_ratio": 16.63,
       "proximity_52w_high_pct": 97.3,
-      "advance_decline_ratio": "11:70",
+      "advance_decline_ratio": "11:69",
       "breadth": {
-        "pct_above_20dma": 16.0,
-        "pct_above_50dma": 37.0,
-        "pct_above_200dma": 33.3,
-        "participation_score": 14.8
+        "pct_above_20dma": 15.0,
+        "pct_above_50dma": 36.2,
+        "pct_above_200dma": 32.5,
+        "participation_score": 14.4
       },
       "performance": {
         "1D": -0.66,
@@ -1391,12 +1391,12 @@ window.MITS_EOD_DATA = {
         "6M": 3.99,
         "1Y": 2.08
       },
-      "composite_score": 37.3,
+      "composite_score": 37.2,
       "scores": {
-        "composite_score": 37.3,
+        "composite_score": 37.2,
         "rs_component_score": 45.0,
         "momentum_component_score": 42.8,
-        "breadth_component_score": 14.8,
+        "breadth_component_score": 14.4,
         "performance_consistency_score": 47.6
       },
       "transition": {
@@ -1488,12 +1488,12 @@ window.MITS_EOD_DATA = {
       "market_cap_weight_pct": 11.52,
       "pe_ratio": 21.27,
       "proximity_52w_high_pct": 95.2,
-      "advance_decline_ratio": "39:84",
+      "advance_decline_ratio": "39:85",
       "breadth": {
-        "pct_above_20dma": 29.8,
-        "pct_above_50dma": 36.3,
-        "pct_above_200dma": 33.3,
-        "participation_score": 30.8
+        "pct_above_20dma": 29.6,
+        "pct_above_50dma": 36.0,
+        "pct_above_200dma": 33.1,
+        "participation_score": 30.5
       },
       "performance": {
         "1D": -0.6,
@@ -1511,12 +1511,12 @@ window.MITS_EOD_DATA = {
         "6M": -5.8,
         "1Y": -3.79
       },
-      "composite_score": 37.2,
+      "composite_score": 37.1,
       "scores": {
-        "composite_score": 37.2,
+        "composite_score": 37.1,
         "rs_component_score": 34.4,
         "momentum_component_score": 43.0,
-        "breadth_component_score": 30.8,
+        "breadth_component_score": 30.5,
         "performance_consistency_score": 44.5
       },
       "transition": {
@@ -1587,7 +1587,7 @@ window.MITS_EOD_DATA = {
         "PTCIL"
       ],
       "weak_performers": [
-        "PREMIERENE",
+        "ACC",
         "WAAREEENER"
       ]
     },
@@ -1979,7 +1979,7 @@ window.MITS_EOD_DATA = {
   "metadata": {
     "system": "MITS 360\u00b0 Stock Leadership Engine",
     "phase": "PHASE 3 - QUANTITATIVE CALCULATIONS",
-    "total_stocks_tracked": 492,
+    "total_stocks_tracked": 493,
     "latest_trade_date": "2026-12-22",
     "last_updated": "2026-12-22T15:30:00+05:30",
     "data_source": "Official NSE UDiFF EOD Bhavcopy"
@@ -5340,16 +5340,16 @@ window.MITS_EOD_DATA = {
       "sector_id": "FIN_SERVICE",
       "sector_name": "Nifty Financial Services",
       "price": 2487.9,
-      "change_1d": -0.88,
-      "change_1w": 3.04,
-      "change_1m": 4.72,
-      "rs_score": 101.9,
-      "momentum_score": 101.4,
-      "volume_ratio_20d": 0.98,
+      "change_1d": 0.0,
+      "change_1w": 0.0,
+      "change_1m": 0.0,
+      "rs_score": 100.0,
+      "momentum_score": 195.0,
+      "volume_ratio_20d": 20.0,
       "volume_trend": "Normal Liquidity",
-      "leadership_status": "TREND CONTINUATION",
-      "proximity_52w_high": 96.3,
-      "above_20dma": true
+      "leadership_status": "CONSOLIDATION",
+      "proximity_52w_high": 100.0,
+      "above_20dma": false
     },
     {
       "symbol": "ANGELONE",
@@ -7456,6 +7456,24 @@ window.MITS_EOD_DATA = {
       "leadership_status": "TREND CONTINUATION",
       "proximity_52w_high": 98.3,
       "above_20dma": true
+    },
+    {
+      "symbol": "ACC",
+      "name": "ACC Ltd.",
+      "industry": "Construction Materials",
+      "sector_id": "INFRA",
+      "sector_name": "Nifty Infrastructure",
+      "price": 1029.5,
+      "change_1d": -1.99,
+      "change_1w": -10.77,
+      "change_1m": -19.38,
+      "rs_score": 91.9,
+      "momentum_score": 110.1,
+      "volume_ratio_20d": 4.1,
+      "volume_trend": "Institutional Distribution",
+      "leadership_status": "LAGGING",
+      "proximity_52w_high": 80.2,
+      "above_20dma": false
     },
     {
       "symbol": "ACE",
@@ -11121,12 +11139,12 @@ window.MITS_EOD_DATA = {
     "system": "MITS 360\u00b0 Sector Forward Outlook Engine",
     "version": "1.0.0",
     "product": "Sector Forward Outlook Intelligence",
-    "generated_at": "2026-12-22T12:28:53.801326",
+    "generated_at": "2026-12-22T19:51:56.786473",
     "latest_trade_date": "2026-12-22",
     "benchmark": "NIFTY 500",
     "total_sectors_evaluated": 16,
     "historical_sessions_analyzed": 260,
-    "execution_time_seconds": 1.65,
+    "execution_time_seconds": 2.57,
     "data_status": "AUTHENTIC_QUANTITATIVE_OUTLOOK",
     "disclaimer": "Forward outlooks represent historical-data-based probabilistic estimates, not guaranteed future performance forecasts."
   },
@@ -11416,7 +11434,7 @@ window.MITS_EOD_DATA = {
           "rationale": {
             "rs_driver": "Mild relative discount (RS-Ratio 98.4 < 100), consolidating near benchmark equilibrium.",
             "momentum_driver": "Rotation vector points South-West (Exhaustion / Lagging) at 258.3\u00b0 with velocity of 2.37. RS-Momentum stands at 99.3.",
-            "breadth_driver": "Narrow constituent breadth; only 29.8% above 20 DMA, reflecting distribution (A/D: 39:84).",
+            "breadth_driver": "Narrow constituent breadth; only 29.6% above 20 DMA, reflecting distribution (A/D: 39:85).",
             "horizon_synthesis": "Nifty Infrastructure exhibits balanced consolidation. Forward relative performance expected to track close to NIFTY 500."
           },
           "rank": 7
@@ -11468,7 +11486,7 @@ window.MITS_EOD_DATA = {
           "rationale": {
             "rs_driver": "Mild relative discount (RS-Ratio 99.5 < 100), consolidating near benchmark equilibrium.",
             "momentum_driver": "Rotation vector points South-West (Exhaustion / Lagging) at 211.9\u00b0 with velocity of 1.47. RS-Momentum stands at 99.3.",
-            "breadth_driver": "Narrow constituent breadth; only 16.0% above 20 DMA, reflecting distribution (A/D: 11:70).",
+            "breadth_driver": "Narrow constituent breadth; only 15.0% above 20 DMA, reflecting distribution (A/D: 11:69).",
             "horizon_synthesis": "Nifty Financial Services exhibits balanced consolidation. Forward relative performance expected to track close to NIFTY 500."
           },
           "rank": 9
@@ -11890,7 +11908,7 @@ window.MITS_EOD_DATA = {
           "rationale": {
             "rs_driver": "Mild relative discount (RS-Ratio 98.4 < 100), consolidating near benchmark equilibrium.",
             "momentum_driver": "Rotation vector points South-West (Exhaustion / Lagging) at 258.3\u00b0 with velocity of 2.37. RS-Momentum stands at 99.3.",
-            "breadth_driver": "Narrow constituent breadth; only 29.8% above 20 DMA, reflecting distribution (A/D: 39:84).",
+            "breadth_driver": "Narrow constituent breadth; only 29.6% above 20 DMA, reflecting distribution (A/D: 39:85).",
             "horizon_synthesis": "Nifty Infrastructure shows constructive momentum improvement. Favorable risk/reward for Medium-Term (1 Month) rotation continuation."
           },
           "rank": 5
@@ -11916,7 +11934,7 @@ window.MITS_EOD_DATA = {
           "rationale": {
             "rs_driver": "Mild relative discount (RS-Ratio 99.5 < 100), consolidating near benchmark equilibrium.",
             "momentum_driver": "Rotation vector points South-West (Exhaustion / Lagging) at 211.9\u00b0 with velocity of 1.47. RS-Momentum stands at 99.3.",
-            "breadth_driver": "Narrow constituent breadth; only 16.0% above 20 DMA, reflecting distribution (A/D: 11:70).",
+            "breadth_driver": "Narrow constituent breadth; only 15.0% above 20 DMA, reflecting distribution (A/D: 11:69).",
             "horizon_synthesis": "Nifty Financial Services shows constructive momentum improvement. Favorable risk/reward for Medium-Term (1 Month) rotation continuation."
           },
           "rank": 6
@@ -12442,7 +12460,7 @@ window.MITS_EOD_DATA = {
           "rationale": {
             "rs_driver": "Mild relative discount (RS-Ratio 98.4 < 100), consolidating near benchmark equilibrium.",
             "momentum_driver": "Rotation vector points South-West (Exhaustion / Lagging) at 258.3\u00b0 with velocity of 2.37. RS-Momentum stands at 99.3.",
-            "breadth_driver": "Narrow constituent breadth; only 29.8% above 20 DMA, reflecting distribution (A/D: 39:84).",
+            "breadth_driver": "Narrow constituent breadth; only 29.6% above 20 DMA, reflecting distribution (A/D: 39:85).",
             "horizon_synthesis": "Nifty Infrastructure shows constructive momentum improvement. Favorable risk/reward for Long-Term (3 Months) rotation continuation."
           },
           "rank": 6
@@ -12624,7 +12642,7 @@ window.MITS_EOD_DATA = {
           "rationale": {
             "rs_driver": "Mild relative discount (RS-Ratio 99.5 < 100), consolidating near benchmark equilibrium.",
             "momentum_driver": "Rotation vector points South-West (Exhaustion / Lagging) at 211.9\u00b0 with velocity of 1.47. RS-Momentum stands at 99.3.",
-            "breadth_driver": "Narrow constituent breadth; only 16.0% above 20 DMA, reflecting distribution (A/D: 11:70).",
+            "breadth_driver": "Narrow constituent breadth; only 15.0% above 20 DMA, reflecting distribution (A/D: 11:69).",
             "horizon_synthesis": "Nifty Financial Services shows constructive momentum improvement. Favorable risk/reward for Long-Term (3 Months) rotation continuation."
           },
           "rank": 13

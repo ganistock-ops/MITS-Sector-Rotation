@@ -2,7 +2,7 @@
   "metadata": {
     "system": "MITS 360\u00b0 Stock Leadership Engine",
     "phase": "PHASE 3 - QUANTITATIVE CALCULATIONS",
-    "total_stocks_tracked": 492,
+    "total_stocks_tracked": 493,
     "latest_trade_date": "2026-12-22",
     "last_updated": "2026-12-22T15:30:00+05:30",
     "data_source": "Official NSE UDiFF EOD Bhavcopy"
@@ -3363,16 +3363,16 @@
       "sector_id": "FIN_SERVICE",
       "sector_name": "Nifty Financial Services",
       "price": 2487.9,
-      "change_1d": -0.88,
-      "change_1w": 3.04,
-      "change_1m": 4.72,
-      "rs_score": 101.9,
-      "momentum_score": 101.4,
-      "volume_ratio_20d": 0.98,
+      "change_1d": 0.0,
+      "change_1w": 0.0,
+      "change_1m": 0.0,
+      "rs_score": 100.0,
+      "momentum_score": 195.0,
+      "volume_ratio_20d": 20.0,
       "volume_trend": "Normal Liquidity",
-      "leadership_status": "TREND CONTINUATION",
-      "proximity_52w_high": 96.3,
-      "above_20dma": true
+      "leadership_status": "CONSOLIDATION",
+      "proximity_52w_high": 100.0,
+      "above_20dma": false
     },
     {
       "symbol": "ANGELONE",
@@ -5479,6 +5479,24 @@
       "leadership_status": "TREND CONTINUATION",
       "proximity_52w_high": 98.3,
       "above_20dma": true
+    },
+    {
+      "symbol": "ACC",
+      "name": "ACC Ltd.",
+      "industry": "Construction Materials",
+      "sector_id": "INFRA",
+      "sector_name": "Nifty Infrastructure",
+      "price": 1029.5,
+      "change_1d": -1.99,
+      "change_1w": -10.77,
+      "change_1m": -19.38,
+      "rs_score": 91.9,
+      "momentum_score": 110.1,
+      "volume_ratio_20d": 4.1,
+      "volume_trend": "Institutional Distribution",
+      "leadership_status": "LAGGING",
+      "proximity_52w_high": 80.2,
+      "above_20dma": false
     },
     {
       "symbol": "ACE",

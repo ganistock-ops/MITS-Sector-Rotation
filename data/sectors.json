@@ -23,7 +23,7 @@
       "6M": 2.27,
       "1Y": 0.27
     },
-    "calculated_at": "2026-12-22T12:28:53.812804"
+    "calculated_at": "2026-12-22T19:51:56.791809"
   },
   "sectors": [
     {
@@ -1363,12 +1363,12 @@
       "market_cap_weight_pct": 13.68,
       "pe_ratio": 16.63,
       "proximity_52w_high_pct": 97.3,
-      "advance_decline_ratio": "11:70",
+      "advance_decline_ratio": "11:69",
       "breadth": {
-        "pct_above_20dma": 16.0,
-        "pct_above_50dma": 37.0,
-        "pct_above_200dma": 33.3,
-        "participation_score": 14.8
+        "pct_above_20dma": 15.0,
+        "pct_above_50dma": 36.2,
+        "pct_above_200dma": 32.5,
+        "participation_score": 14.4
       },
       "performance": {
         "1D": -0.66,
@@ -1386,12 +1386,12 @@
         "6M": 3.99,
         "1Y": 2.08
       },
-      "composite_score": 37.3,
+      "composite_score": 37.2,
       "scores": {
-        "composite_score": 37.3,
+        "composite_score": 37.2,
         "rs_component_score": 45.0,
         "momentum_component_score": 42.8,
-        "breadth_component_score": 14.8,
+        "breadth_component_score": 14.4,
         "performance_consistency_score": 47.6
       },
       "transition": {
@@ -1483,12 +1483,12 @@
       "market_cap_weight_pct": 11.52,
       "pe_ratio": 21.27,
       "proximity_52w_high_pct": 95.2,
-      "advance_decline_ratio": "39:84",
+      "advance_decline_ratio": "39:85",
       "breadth": {
-        "pct_above_20dma": 29.8,
-        "pct_above_50dma": 36.3,
-        "pct_above_200dma": 33.3,
-        "participation_score": 30.8
+        "pct_above_20dma": 29.6,
+        "pct_above_50dma": 36.0,
+        "pct_above_200dma": 33.1,
+        "participation_score": 30.5
       },
       "performance": {
         "1D": -0.6,
@@ -1506,12 +1506,12 @@
         "6M": -5.8,
         "1Y": -3.79
       },
-      "composite_score": 37.2,
+      "composite_score": 37.1,
       "scores": {
-        "composite_score": 37.2,
+        "composite_score": 37.1,
         "rs_component_score": 34.4,
         "momentum_component_score": 43.0,
-        "breadth_component_score": 30.8,
+        "breadth_component_score": 30.5,
         "performance_consistency_score": 44.5
       },
       "transition": {
@@ -1582,7 +1582,7 @@
         "PTCIL"
       ],
       "weak_performers": [
-        "PREMIERENE",
+        "ACC",
         "WAAREEENER"
       ]
     },
