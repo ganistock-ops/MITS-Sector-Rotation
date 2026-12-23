@@ -28,7 +28,7 @@ window.MITS_EOD_DATA = {
       "6M": 3.77,
       "1Y": 1.31
     },
-    "calculated_at": "2026-12-23T12:22:31.752238"
+    "calculated_at": "2026-12-23T19:30:41.775099"
   },
   "sectors": [
     {
@@ -1128,12 +1128,12 @@ window.MITS_EOD_DATA = {
       "market_cap_weight_pct": 13.04,
       "pe_ratio": 16.7,
       "proximity_52w_high_pct": 97.7,
-      "advance_decline_ratio": "51:29",
+      "advance_decline_ratio": "52:29",
       "breadth": {
-        "pct_above_20dma": 16.2,
-        "pct_above_50dma": 36.2,
-        "pct_above_200dma": 32.5,
-        "participation_score": 40.0
+        "pct_above_20dma": 16.0,
+        "pct_above_50dma": 37.0,
+        "pct_above_200dma": 33.3,
+        "participation_score": 40.1
       },
       "performance": {
         "1D": 0.45,
@@ -1151,12 +1151,12 @@ window.MITS_EOD_DATA = {
         "6M": 4.01,
         "1Y": 2.32
       },
-      "composite_score": 45.9,
+      "composite_score": 46.0,
       "scores": {
-        "composite_score": 45.9,
+        "composite_score": 46.0,
         "rs_component_score": 48.0,
         "momentum_component_score": 46.6,
-        "breadth_component_score": 40.0,
+        "breadth_component_score": 40.1,
         "performance_consistency_score": 50.0
       },
       "transition": {
@@ -1978,7 +1978,7 @@ window.MITS_EOD_DATA = {
   "metadata": {
     "system": "MITS 360\u00b0 Stock Leadership Engine",
     "phase": "PHASE 3 - QUANTITATIVE CALCULATIONS",
-    "total_stocks_tracked": 492,
+    "total_stocks_tracked": 493,
     "latest_trade_date": "2026-12-23",
     "last_updated": "2026-12-23T15:30:00+05:30",
     "data_source": "Official NSE UDiFF EOD Bhavcopy"
@@ -5349,6 +5349,24 @@ window.MITS_EOD_DATA = {
       "leadership_status": "TREND CONTINUATION",
       "proximity_52w_high": 96.8,
       "above_20dma": true
+    },
+    {
+      "symbol": "ANGELONE",
+      "name": "Angel One Ltd.",
+      "industry": "Financial Services",
+      "sector_id": "FIN_SERVICE",
+      "sector_name": "Nifty Financial Services",
+      "price": 379.0,
+      "change_1d": 0.19,
+      "change_1w": -3.68,
+      "change_1m": 12.46,
+      "rs_score": 97.5,
+      "momentum_score": 96.2,
+      "volume_ratio_20d": 0.6,
+      "volume_trend": "Low Volume Consolidation",
+      "leadership_status": "LAGGING",
+      "proximity_52w_high": 92.2,
+      "above_20dma": false
     },
     {
       "symbol": "APTUS",
@@ -11120,12 +11138,12 @@ window.MITS_EOD_DATA = {
     "system": "MITS 360\u00b0 Sector Forward Outlook Engine",
     "version": "1.0.0",
     "product": "Sector Forward Outlook Intelligence",
-    "generated_at": "2026-12-23T12:22:31.733027",
+    "generated_at": "2026-12-23T19:30:41.770488",
     "latest_trade_date": "2026-12-23",
     "benchmark": "NIFTY 500",
     "total_sectors_evaluated": 16,
     "historical_sessions_analyzed": 260,
-    "execution_time_seconds": 1.13,
+    "execution_time_seconds": 2.49,
     "data_status": "AUTHENTIC_QUANTITATIVE_OUTLOOK",
     "disclaimer": "Forward outlooks represent historical-data-based probabilistic estimates, not guaranteed future performance forecasts."
   },
@@ -11389,7 +11407,7 @@ window.MITS_EOD_DATA = {
           "rationale": {
             "rs_driver": "Mild relative discount (RS-Ratio 99.8 < 100), consolidating near benchmark equilibrium.",
             "momentum_driver": "Rotation vector points North-West (Momentum Surge) at 152.3\u00b0 with velocity of 0.36. RS-Momentum stands at 99.7.",
-            "breadth_driver": "Narrow constituent breadth; only 16.2% above 20 DMA, reflecting distribution (A/D: 51:29).",
+            "breadth_driver": "Narrow constituent breadth; only 16.0% above 20 DMA, reflecting distribution (A/D: 52:29).",
             "horizon_synthesis": "Nifty Financial Services exhibits balanced consolidation. Forward relative performance expected to track close to NIFTY 500."
           },
           "rank": 6
@@ -11705,7 +11723,7 @@ window.MITS_EOD_DATA = {
           "rationale": {
             "rs_driver": "Mild relative discount (RS-Ratio 99.8 < 100), consolidating near benchmark equilibrium.",
             "momentum_driver": "Rotation vector points North-West (Momentum Surge) at 152.3\u00b0 with velocity of 0.36. RS-Momentum stands at 99.7.",
-            "breadth_driver": "Narrow constituent breadth; only 16.2% above 20 DMA, reflecting distribution (A/D: 51:29).",
+            "breadth_driver": "Narrow constituent breadth; only 16.0% above 20 DMA, reflecting distribution (A/D: 52:29).",
             "horizon_synthesis": "Nifty Financial Services shows constructive momentum improvement. Favorable risk/reward for Medium-Term (1 Month) rotation continuation."
           },
           "rank": 1
@@ -11785,7 +11803,7 @@ window.MITS_EOD_DATA = {
           "rationale": {
             "rs_driver": "Mild relative discount (RS-Ratio 99.8 < 100), consolidating near benchmark equilibrium.",
             "momentum_driver": "Rotation vector points North-West (Momentum Surge) at 152.3\u00b0 with velocity of 0.36. RS-Momentum stands at 99.7.",
-            "breadth_driver": "Narrow constituent breadth; only 16.2% above 20 DMA, reflecting distribution (A/D: 51:29).",
+            "breadth_driver": "Narrow constituent breadth; only 16.0% above 20 DMA, reflecting distribution (A/D: 52:29).",
             "horizon_synthesis": "Nifty Financial Services shows constructive momentum improvement. Favorable risk/reward for Medium-Term (1 Month) rotation continuation."
           },
           "rank": 1
@@ -12467,7 +12485,7 @@ window.MITS_EOD_DATA = {
           "rationale": {
             "rs_driver": "Mild relative discount (RS-Ratio 99.8 < 100), consolidating near benchmark equilibrium.",
             "momentum_driver": "Rotation vector points North-West (Momentum Surge) at 152.3\u00b0 with velocity of 0.36. RS-Momentum stands at 99.7.",
-            "breadth_driver": "Narrow constituent breadth; only 16.2% above 20 DMA, reflecting distribution (A/D: 51:29).",
+            "breadth_driver": "Narrow constituent breadth; only 16.0% above 20 DMA, reflecting distribution (A/D: 52:29).",
             "horizon_synthesis": "Nifty Financial Services shows constructive momentum improvement. Favorable risk/reward for Long-Term (3 Months) rotation continuation."
           },
           "rank": 7

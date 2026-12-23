@@ -2,7 +2,7 @@
   "metadata": {
     "system": "MITS 360\u00b0 Stock Leadership Engine",
     "phase": "PHASE 3 - QUANTITATIVE CALCULATIONS",
-    "total_stocks_tracked": 492,
+    "total_stocks_tracked": 493,
     "latest_trade_date": "2026-12-23",
     "last_updated": "2026-12-23T15:30:00+05:30",
     "data_source": "Official NSE UDiFF EOD Bhavcopy"
@@ -3373,6 +3373,24 @@
       "leadership_status": "TREND CONTINUATION",
       "proximity_52w_high": 96.8,
       "above_20dma": true
+    },
+    {
+      "symbol": "ANGELONE",
+      "name": "Angel One Ltd.",
+      "industry": "Financial Services",
+      "sector_id": "FIN_SERVICE",
+      "sector_name": "Nifty Financial Services",
+      "price": 379.0,
+      "change_1d": 0.19,
+      "change_1w": -3.68,
+      "change_1m": 12.46,
+      "rs_score": 97.5,
+      "momentum_score": 96.2,
+      "volume_ratio_20d": 0.6,
+      "volume_trend": "Low Volume Consolidation",
+      "leadership_status": "LAGGING",
+      "proximity_52w_high": 92.2,
+      "above_20dma": false
     },
     {
       "symbol": "APTUS",
