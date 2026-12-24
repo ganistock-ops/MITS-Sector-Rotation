@@ -28,7 +28,7 @@ window.MITS_EOD_DATA = {
       "6M": 3.77,
       "1Y": 1.31
     },
-    "calculated_at": "2026-12-23T19:30:41.775099"
+    "calculated_at": "2026-12-24T13:00:12.090197"
   },
   "sectors": [
     {
@@ -392,6 +392,126 @@ window.MITS_EOD_DATA = {
       ]
     },
     {
+      "id": "REALTY",
+      "symbol": "NIFTY REALTY",
+      "name": "Nifty Realty Index",
+      "category": "Real Estate / High Beta",
+      "quadrant": "LEADING",
+      "current_rs_ratio": 100.05,
+      "current_rs_momentum": 100.55,
+      "change_rs_ratio_1w": -0.62,
+      "change_rs_momentum_1w": -0.13,
+      "rotation_heading": 192,
+      "rotation_velocity": "Moderate",
+      "weeks_in_quadrant": 1,
+      "consecutive_sessions_in_quadrant": 1,
+      "market_cap_weight_pct": 1.45,
+      "pe_ratio": 39.23,
+      "proximity_52w_high_pct": 94.8,
+      "advance_decline_ratio": "10:3",
+      "breadth": {
+        "pct_above_20dma": 38.5,
+        "pct_above_50dma": 69.2,
+        "pct_above_200dma": 61.5,
+        "participation_score": 57.7
+      },
+      "performance": {
+        "1D": 1.02,
+        "1W": -1.66,
+        "1M": -0.84,
+        "3M": 9.38,
+        "6M": 15.86,
+        "1Y": 6.76
+      },
+      "alpha": {
+        "1D": 0.65,
+        "1W": -1.15,
+        "1M": -1.39,
+        "3M": 4.93,
+        "6M": 12.09,
+        "1Y": 5.45
+      },
+      "composite_score": 52.7,
+      "scores": {
+        "composite_score": 52.7,
+        "rs_component_score": 50.5,
+        "momentum_component_score": 55.5,
+        "breadth_component_score": 57.7,
+        "performance_consistency_score": 45.0
+      },
+      "transition": {
+        "has_transitioned": false,
+        "previous_quadrant": "LEADING",
+        "transition_signal": "LEADING_CONTINUATION",
+        "transition_description": "Sustained trend continuation inside LEADING quadrant"
+      },
+      "historical_trail": [
+        {
+          "week": "T-4",
+          "date": "2026-11-25",
+          "rs_ratio": 100.86,
+          "rs_momentum": 99.63
+        },
+        {
+          "week": "T-3",
+          "date": "2026-12-02",
+          "rs_ratio": 100.47,
+          "rs_momentum": 98.81
+        },
+        {
+          "week": "T-2",
+          "date": "2026-12-09",
+          "rs_ratio": 98.92,
+          "rs_momentum": 99.05
+        },
+        {
+          "week": "T-1",
+          "date": "2026-12-16",
+          "rs_ratio": 100.67,
+          "rs_momentum": 100.68
+        },
+        {
+          "week": "T-0",
+          "date": "2026-12-23",
+          "rs_ratio": 100.05,
+          "rs_momentum": 100.55
+        }
+      ],
+      "signal_evaluation": {
+        "symbol": "NIFTY REALTY",
+        "raw_quadrant": "LEADING",
+        "consecutive_sessions": 1,
+        "persistence_threshold": 2,
+        "persistence_met": false,
+        "heading": {
+          "angle": 192.0,
+          "is_positive": false,
+          "direction_label": "Rotational (192.0\u00b0)",
+          "confirmation_enabled": false,
+          "confirmed": true
+        },
+        "is_confirmed": false,
+        "confirmation_type": "UNCONFIRMED_EARLY",
+        "conviction_rating": "EARLY PROVISIONAL",
+        "quality_badge": "EARLY SIGNAL (1d - Pending Streak Confirmation)"
+      },
+      "key_drivers": [
+        "Multi-year residential sales supercycle",
+        "Inventory absorption at record highs",
+        "Commercial office leasing absorption"
+      ],
+      "institutional_flow": "High Beta Capital Allocation",
+      "top_performers": [
+        "ABREL",
+        "ANANTRAJ",
+        "PHOENIXLTD"
+      ],
+      "weak_performers": [
+        "SOBHA",
+        "BRIGADE"
+      ]
+    },
+    {
       "id": "FMCG",
       "symbol": "NIFTY FMCG",
       "name": "Nifty FMCG Index",
@@ -509,126 +629,6 @@ window.MITS_EOD_DATA = {
       "weak_performers": [
         "CUPID",
         "PATANJALI"
-      ]
-    },
-    {
-      "id": "REALTY",
-      "symbol": "NIFTY REALTY",
-      "name": "Nifty Realty Index",
-      "category": "Real Estate / High Beta",
-      "quadrant": "LEADING",
-      "current_rs_ratio": 100.05,
-      "current_rs_momentum": 100.55,
-      "change_rs_ratio_1w": -0.62,
-      "change_rs_momentum_1w": -0.13,
-      "rotation_heading": 192,
-      "rotation_velocity": "Moderate",
-      "weeks_in_quadrant": 1,
-      "consecutive_sessions_in_quadrant": 1,
-      "market_cap_weight_pct": 1.45,
-      "pe_ratio": 39.23,
-      "proximity_52w_high_pct": 94.8,
-      "advance_decline_ratio": "8:3",
-      "breadth": {
-        "pct_above_20dma": 23.1,
-        "pct_above_50dma": 61.5,
-        "pct_above_200dma": 61.5,
-        "participation_score": 47.9
-      },
-      "performance": {
-        "1D": 1.02,
-        "1W": -1.66,
-        "1M": -0.84,
-        "3M": 9.38,
-        "6M": 15.86,
-        "1Y": 6.76
-      },
-      "alpha": {
-        "1D": 0.65,
-        "1W": -1.15,
-        "1M": -1.39,
-        "3M": 4.93,
-        "6M": 12.09,
-        "1Y": 5.45
-      },
-      "composite_score": 50.3,
-      "scores": {
-        "composite_score": 50.3,
-        "rs_component_score": 50.5,
-        "momentum_component_score": 55.5,
-        "breadth_component_score": 47.9,
-        "performance_consistency_score": 45.0
-      },
-      "transition": {
-        "has_transitioned": false,
-        "previous_quadrant": "LEADING",
-        "transition_signal": "LEADING_CONTINUATION",
-        "transition_description": "Sustained trend continuation inside LEADING quadrant"
-      },
-      "historical_trail": [
-        {
-          "week": "T-4",
-          "date": "2026-11-25",
-          "rs_ratio": 100.86,
-          "rs_momentum": 99.63
-        },
-        {
-          "week": "T-3",
-          "date": "2026-12-02",
-          "rs_ratio": 100.47,
-          "rs_momentum": 98.81
-        },
-        {
-          "week": "T-2",
-          "date": "2026-12-09",
-          "rs_ratio": 98.92,
-          "rs_momentum": 99.05
-        },
-        {
-          "week": "T-1",
-          "date": "2026-12-16",
-          "rs_ratio": 100.67,
-          "rs_momentum": 100.68
-        },
-        {
-          "week": "T-0",
-          "date": "2026-12-23",
-          "rs_ratio": 100.05,
-          "rs_momentum": 100.55
-        }
-      ],
-      "signal_evaluation": {
-        "symbol": "NIFTY REALTY",
-        "raw_quadrant": "LEADING",
-        "consecutive_sessions": 1,
-        "persistence_threshold": 2,
-        "persistence_met": false,
-        "heading": {
-          "angle": 192.0,
-          "is_positive": false,
-          "direction_label": "Rotational (192.0\u00b0)",
-          "confirmation_enabled": false,
-          "confirmed": true
-        },
-        "is_confirmed": false,
-        "confirmation_type": "UNCONFIRMED_EARLY",
-        "conviction_rating": "EARLY PROVISIONAL",
-        "quality_badge": "EARLY SIGNAL (1d - Pending Streak Confirmation)"
-      },
-      "key_drivers": [
-        "Multi-year residential sales supercycle",
-        "Inventory absorption at record highs",
-        "Commercial office leasing absorption"
-      ],
-      "institutional_flow": "High Beta Capital Allocation",
-      "top_performers": [
-        "ABREL",
-        "ANANTRAJ",
-        "PHOENIXLTD"
-      ],
-      "weak_performers": [
-        "SOBHA",
-        "BRIGADE"
       ]
     },
     {
@@ -1955,8 +1955,8 @@ window.MITS_EOD_DATA = {
   "leadership": {
     "strongest": [
       "NIFTY AUTO",
-      "NIFTY FMCG",
-      "NIFTY REALTY"
+      "NIFTY REALTY",
+      "NIFTY FMCG"
     ],
     "emerging": [
       "NIFTY ENERGY",
@@ -10684,17 +10684,17 @@ window.MITS_EOD_DATA = {
       "industry": "Realty",
       "sector_id": "REALTY",
       "sector_name": "Nifty Realty",
-      "price": 316.41,
-      "change_1d": 0.0,
-      "change_1w": -0.15,
-      "change_1m": -1.1,
-      "rs_score": 99.9,
-      "momentum_score": 94.9,
-      "volume_ratio_20d": 0.0,
+      "price": 316.72,
+      "change_1d": 0.1,
+      "change_1w": -0.05,
+      "change_1m": -1.0,
+      "rs_score": 100.0,
+      "momentum_score": 96.5,
+      "volume_ratio_20d": 0.3,
       "volume_trend": "Low Volume Consolidation",
       "leadership_status": "CONSOLIDATION",
-      "proximity_52w_high": 98.5,
-      "above_20dma": false
+      "proximity_52w_high": 98.6,
+      "above_20dma": true
     },
     {
       "symbol": "BRIGADE",
@@ -10720,17 +10720,17 @@ window.MITS_EOD_DATA = {
       "industry": "Realty",
       "sector_id": "REALTY",
       "sector_name": "Nifty Realty",
-      "price": 420.23,
-      "change_1d": 0.0,
-      "change_1w": -2.05,
-      "change_1m": 0.06,
-      "rs_score": 98.6,
-      "momentum_score": 94.0,
-      "volume_ratio_20d": 0.0,
+      "price": 427.95,
+      "change_1d": 1.84,
+      "change_1w": -0.25,
+      "change_1m": 1.9,
+      "rs_score": 100.4,
+      "momentum_score": 97.1,
+      "volume_ratio_20d": 0.44,
       "volume_trend": "Low Volume Consolidation",
       "leadership_status": "CONSOLIDATION",
-      "proximity_52w_high": 96.7,
-      "above_20dma": false
+      "proximity_52w_high": 98.4,
+      "above_20dma": true
     },
     {
       "symbol": "GODREJPROP",
@@ -10873,7 +10873,7 @@ window.MITS_EOD_DATA = {
       "positive_heading_range": "0.0\u00b0 to 90.0\u00b0"
     }
   },
-  "executive_summary": "Market rotation dynamics on 2026-12-23 reflect active capital reallocation across benchmark sectors. Primary institutional leadership is anchored in NIFTY AUTO, NIFTY FMCG, NIFTY REALTY, supported by robust 20-DMA breadth participation. Concurrently, early-stage momentum acceleration is evident in NIFTY ENERGY, NIFTY PSU BANK, presenting attractive risk/reward rotational entry opportunities as relative strength curves inflect higher against NIFTY 500.",
+  "executive_summary": "Market rotation dynamics on 2026-12-23 reflect active capital reallocation across benchmark sectors. Primary institutional leadership is anchored in NIFTY AUTO, NIFTY REALTY, NIFTY FMCG, supported by robust 20-DMA breadth participation. Concurrently, early-stage momentum acceleration is evident in NIFTY ENERGY, NIFTY PSU BANK, presenting attractive risk/reward rotational entry opportunities as relative strength curves inflect higher against NIFTY 500.",
   "categories": [
     {
       "id": "EMERGING_LEADERSHIP",
@@ -11102,23 +11102,23 @@ window.MITS_EOD_DATA = {
           "institutional_action": "Maintain core institutional overweight; hold primary breakout winners."
         },
         {
-          "sector": "NIFTY FMCG",
-          "heading_angle": "319\u00b0 (Vector)",
-          "rs_ratio": 100.52,
-          "rs_momentum": 100.71,
-          "signal": "Leading Quadrant Confirmation (Score: 51.0)",
-          "summary": "Nifty FMCG Index anchors primary sector leadership with a Composite Strength Score of 51.0/100. RS-Ratio (100.52) and RS-Momentum (100.71) are mutually supportive. Participation breadth stands at 39.3%.",
+          "sector": "NIFTY REALTY",
+          "heading_angle": "192\u00b0 (Vector)",
+          "rs_ratio": 100.05,
+          "rs_momentum": 100.55,
+          "signal": "Leading Quadrant Confirmation (Score: 52.7)",
+          "summary": "Nifty Realty Index anchors primary sector leadership with a Composite Strength Score of 52.7/100. RS-Ratio (100.05) and RS-Momentum (100.55) are mutually supportive. Participation breadth stands at 57.7%.",
           "conviction": "EARLY SIGNAL (1d - Pending Streak Confirmation)",
           "signal_quality": {
-            "symbol": "NIFTY FMCG",
+            "symbol": "NIFTY REALTY",
             "raw_quadrant": "LEADING",
             "consecutive_sessions": 1,
             "persistence_threshold": 2,
             "persistence_met": false,
             "heading": {
-              "angle": 319.0,
+              "angle": 192.0,
               "is_positive": false,
-              "direction_label": "Rotational (319.0\u00b0)",
+              "direction_label": "Rotational (192.0\u00b0)",
               "confirmation_enabled": false,
               "confirmed": true
             },
@@ -11138,12 +11138,12 @@ window.MITS_EOD_DATA = {
     "system": "MITS 360\u00b0 Sector Forward Outlook Engine",
     "version": "1.0.0",
     "product": "Sector Forward Outlook Intelligence",
-    "generated_at": "2026-12-23T19:30:41.770488",
+    "generated_at": "2026-12-24T13:00:12.086848",
     "latest_trade_date": "2026-12-23",
     "benchmark": "NIFTY 500",
     "total_sectors_evaluated": 16,
     "historical_sessions_analyzed": 260,
-    "execution_time_seconds": 2.49,
+    "execution_time_seconds": 1.56,
     "data_status": "AUTHENTIC_QUANTITATIVE_OUTLOOK",
     "disclaimer": "Forward outlooks represent historical-data-based probabilistic estimates, not guaranteed future performance forecasts."
   },
@@ -11433,7 +11433,7 @@ window.MITS_EOD_DATA = {
           "rationale": {
             "rs_driver": "Positive relative strength baseline (RS-Ratio 100.1), holding above the 100.0 benchmark threshold.",
             "momentum_driver": "Rotation vector points South-West (Exhaustion / Lagging) at 192.3\u00b0 with velocity of 0.63. RS-Momentum stands at 100.5.",
-            "breadth_driver": "Narrow constituent breadth; only 23.1% above 20 DMA, reflecting distribution (A/D: 8:3).",
+            "breadth_driver": "Narrow constituent breadth; only 38.5% above 20 DMA, reflecting distribution (A/D: 10:3).",
             "horizon_synthesis": "Nifty Realty exhibits balanced consolidation. Forward relative performance expected to track close to NIFTY 500."
           },
           "rank": 7
@@ -11749,7 +11749,7 @@ window.MITS_EOD_DATA = {
           "rationale": {
             "rs_driver": "Positive relative strength baseline (RS-Ratio 100.1), holding above the 100.0 benchmark threshold.",
             "momentum_driver": "Rotation vector points South-West (Exhaustion / Lagging) at 192.3\u00b0 with velocity of 0.63. RS-Momentum stands at 100.5.",
-            "breadth_driver": "Narrow constituent breadth; only 23.1% above 20 DMA, reflecting distribution (A/D: 8:3).",
+            "breadth_driver": "Narrow constituent breadth; only 38.5% above 20 DMA, reflecting distribution (A/D: 10:3).",
             "horizon_synthesis": "Nifty Realty shows constructive momentum improvement. Favorable risk/reward for Medium-Term (1 Month) rotation continuation."
           },
           "rank": 2
@@ -11829,7 +11829,7 @@ window.MITS_EOD_DATA = {
           "rationale": {
             "rs_driver": "Positive relative strength baseline (RS-Ratio 100.1), holding above the 100.0 benchmark threshold.",
             "momentum_driver": "Rotation vector points South-West (Exhaustion / Lagging) at 192.3\u00b0 with velocity of 0.63. RS-Momentum stands at 100.5.",
-            "breadth_driver": "Narrow constituent breadth; only 23.1% above 20 DMA, reflecting distribution (A/D: 8:3).",
+            "breadth_driver": "Narrow constituent breadth; only 38.5% above 20 DMA, reflecting distribution (A/D: 10:3).",
             "horizon_synthesis": "Nifty Realty shows constructive momentum improvement. Favorable risk/reward for Medium-Term (1 Month) rotation continuation."
           },
           "rank": 2
@@ -12589,7 +12589,7 @@ window.MITS_EOD_DATA = {
           "rationale": {
             "rs_driver": "Positive relative strength baseline (RS-Ratio 100.1), holding above the 100.0 benchmark threshold.",
             "momentum_driver": "Rotation vector points South-West (Exhaustion / Lagging) at 192.3\u00b0 with velocity of 0.63. RS-Momentum stands at 100.5.",
-            "breadth_driver": "Narrow constituent breadth; only 23.1% above 20 DMA, reflecting distribution (A/D: 8:3).",
+            "breadth_driver": "Narrow constituent breadth; only 38.5% above 20 DMA, reflecting distribution (A/D: 10:3).",
             "horizon_synthesis": "Nifty Realty shows constructive momentum improvement. Favorable risk/reward for Long-Term (3 Months) rotation continuation."
           },
           "rank": 11

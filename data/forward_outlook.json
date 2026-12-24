@@ -3,12 +3,12 @@
     "system": "MITS 360\u00b0 Sector Forward Outlook Engine",
     "version": "1.0.0",
     "product": "Sector Forward Outlook Intelligence",
-    "generated_at": "2026-12-23T19:30:41.770488",
+    "generated_at": "2026-12-24T13:00:12.086848",
     "latest_trade_date": "2026-12-23",
     "benchmark": "NIFTY 500",
     "total_sectors_evaluated": 16,
     "historical_sessions_analyzed": 260,
-    "execution_time_seconds": 2.49,
+    "execution_time_seconds": 1.56,
     "data_status": "AUTHENTIC_QUANTITATIVE_OUTLOOK",
     "disclaimer": "Forward outlooks represent historical-data-based probabilistic estimates, not guaranteed future performance forecasts."
   },
@@ -298,7 +298,7 @@
           "rationale": {
             "rs_driver": "Positive relative strength baseline (RS-Ratio 100.1), holding above the 100.0 benchmark threshold.",
             "momentum_driver": "Rotation vector points South-West (Exhaustion / Lagging) at 192.3\u00b0 with velocity of 0.63. RS-Momentum stands at 100.5.",
-            "breadth_driver": "Narrow constituent breadth; only 23.1% above 20 DMA, reflecting distribution (A/D: 8:3).",
+            "breadth_driver": "Narrow constituent breadth; only 38.5% above 20 DMA, reflecting distribution (A/D: 10:3).",
             "horizon_synthesis": "Nifty Realty exhibits balanced consolidation. Forward relative performance expected to track close to NIFTY 500."
           },
           "rank": 7
@@ -614,7 +614,7 @@
           "rationale": {
             "rs_driver": "Positive relative strength baseline (RS-Ratio 100.1), holding above the 100.0 benchmark threshold.",
             "momentum_driver": "Rotation vector points South-West (Exhaustion / Lagging) at 192.3\u00b0 with velocity of 0.63. RS-Momentum stands at 100.5.",
-            "breadth_driver": "Narrow constituent breadth; only 23.1% above 20 DMA, reflecting distribution (A/D: 8:3).",
+            "breadth_driver": "Narrow constituent breadth; only 38.5% above 20 DMA, reflecting distribution (A/D: 10:3).",
             "horizon_synthesis": "Nifty Realty shows constructive momentum improvement. Favorable risk/reward for Medium-Term (1 Month) rotation continuation."
           },
           "rank": 2
@@ -694,7 +694,7 @@
           "rationale": {
             "rs_driver": "Positive relative strength baseline (RS-Ratio 100.1), holding above the 100.0 benchmark threshold.",
             "momentum_driver": "Rotation vector points South-West (Exhaustion / Lagging) at 192.3\u00b0 with velocity of 0.63. RS-Momentum stands at 100.5.",
-            "breadth_driver": "Narrow constituent breadth; only 23.1% above 20 DMA, reflecting distribution (A/D: 8:3).",
+            "breadth_driver": "Narrow constituent breadth; only 38.5% above 20 DMA, reflecting distribution (A/D: 10:3).",
             "horizon_synthesis": "Nifty Realty shows constructive momentum improvement. Favorable risk/reward for Medium-Term (1 Month) rotation continuation."
           },
           "rank": 2
@@ -1454,7 +1454,7 @@
           "rationale": {
             "rs_driver": "Positive relative strength baseline (RS-Ratio 100.1), holding above the 100.0 benchmark threshold.",
             "momentum_driver": "Rotation vector points South-West (Exhaustion / Lagging) at 192.3\u00b0 with velocity of 0.63. RS-Momentum stands at 100.5.",
-            "breadth_driver": "Narrow constituent breadth; only 23.1% above 20 DMA, reflecting distribution (A/D: 8:3).",
+            "breadth_driver": "Narrow constituent breadth; only 38.5% above 20 DMA, reflecting distribution (A/D: 10:3).",
             "horizon_synthesis": "Nifty Realty shows constructive momentum improvement. Favorable risk/reward for Long-Term (3 Months) rotation continuation."
           },
           "rank": 11

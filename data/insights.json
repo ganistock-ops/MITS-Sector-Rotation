@@ -11,7 +11,7 @@
       "positive_heading_range": "0.0\u00b0 to 90.0\u00b0"
     }
   },
-  "executive_summary": "Market rotation dynamics on 2026-12-23 reflect active capital reallocation across benchmark sectors. Primary institutional leadership is anchored in NIFTY AUTO, NIFTY FMCG, NIFTY REALTY, supported by robust 20-DMA breadth participation. Concurrently, early-stage momentum acceleration is evident in NIFTY ENERGY, NIFTY PSU BANK, presenting attractive risk/reward rotational entry opportunities as relative strength curves inflect higher against NIFTY 500.",
+  "executive_summary": "Market rotation dynamics on 2026-12-23 reflect active capital reallocation across benchmark sectors. Primary institutional leadership is anchored in NIFTY AUTO, NIFTY REALTY, NIFTY FMCG, supported by robust 20-DMA breadth participation. Concurrently, early-stage momentum acceleration is evident in NIFTY ENERGY, NIFTY PSU BANK, presenting attractive risk/reward rotational entry opportunities as relative strength curves inflect higher against NIFTY 500.",
   "categories": [
     {
       "id": "EMERGING_LEADERSHIP",
@@ -240,23 +240,23 @@
           "institutional_action": "Maintain core institutional overweight; hold primary breakout winners."
         },
         {
-          "sector": "NIFTY FMCG",
-          "heading_angle": "319\u00b0 (Vector)",
-          "rs_ratio": 100.52,
-          "rs_momentum": 100.71,
-          "signal": "Leading Quadrant Confirmation (Score: 51.0)",
-          "summary": "Nifty FMCG Index anchors primary sector leadership with a Composite Strength Score of 51.0/100. RS-Ratio (100.52) and RS-Momentum (100.71) are mutually supportive. Participation breadth stands at 39.3%.",
+          "sector": "NIFTY REALTY",
+          "heading_angle": "192\u00b0 (Vector)",
+          "rs_ratio": 100.05,
+          "rs_momentum": 100.55,
+          "signal": "Leading Quadrant Confirmation (Score: 52.7)",
+          "summary": "Nifty Realty Index anchors primary sector leadership with a Composite Strength Score of 52.7/100. RS-Ratio (100.05) and RS-Momentum (100.55) are mutually supportive. Participation breadth stands at 57.7%.",
           "conviction": "EARLY SIGNAL (1d - Pending Streak Confirmation)",
           "signal_quality": {
-            "symbol": "NIFTY FMCG",
+            "symbol": "NIFTY REALTY",
             "raw_quadrant": "LEADING",
             "consecutive_sessions": 1,
             "persistence_threshold": 2,
             "persistence_met": false,
             "heading": {
-              "angle": 319.0,
+              "angle": 192.0,
               "is_positive": false,
-              "direction_label": "Rotational (319.0\u00b0)",
+              "direction_label": "Rotational (192.0\u00b0)",
               "confirmation_enabled": false,
               "confirmed": true
             },

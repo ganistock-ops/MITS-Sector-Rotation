@@ -23,7 +23,7 @@
       "6M": 3.77,
       "1Y": 1.31
     },
-    "calculated_at": "2026-12-23T19:30:41.775099"
+    "calculated_at": "2026-12-24T13:00:12.090197"
   },
   "sectors": [
     {
@@ -387,6 +387,126 @@
       ]
     },
     {
+      "id": "REALTY",
+      "symbol": "NIFTY REALTY",
+      "name": "Nifty Realty Index",
+      "category": "Real Estate / High Beta",
+      "quadrant": "LEADING",
+      "current_rs_ratio": 100.05,
+      "current_rs_momentum": 100.55,
+      "change_rs_ratio_1w": -0.62,
+      "change_rs_momentum_1w": -0.13,
+      "rotation_heading": 192,
+      "rotation_velocity": "Moderate",
+      "weeks_in_quadrant": 1,
+      "consecutive_sessions_in_quadrant": 1,
+      "market_cap_weight_pct": 1.45,
+      "pe_ratio": 39.23,
+      "proximity_52w_high_pct": 94.8,
+      "advance_decline_ratio": "10:3",
+      "breadth": {
+        "pct_above_20dma": 38.5,
+        "pct_above_50dma": 69.2,
+        "pct_above_200dma": 61.5,
+        "participation_score": 57.7
+      },
+      "performance": {
+        "1D": 1.02,
+        "1W": -1.66,
+        "1M": -0.84,
+        "3M": 9.38,
+        "6M": 15.86,
+        "1Y": 6.76
+      },
+      "alpha": {
+        "1D": 0.65,
+        "1W": -1.15,
+        "1M": -1.39,
+        "3M": 4.93,
+        "6M": 12.09,
+        "1Y": 5.45
+      },
+      "composite_score": 52.7,
+      "scores": {
+        "composite_score": 52.7,
+        "rs_component_score": 50.5,
+        "momentum_component_score": 55.5,
+        "breadth_component_score": 57.7,
+        "performance_consistency_score": 45.0
+      },
+      "transition": {
+        "has_transitioned": false,
+        "previous_quadrant": "LEADING",
+        "transition_signal": "LEADING_CONTINUATION",
+        "transition_description": "Sustained trend continuation inside LEADING quadrant"
+      },
+      "historical_trail": [
+        {
+          "week": "T-4",
+          "date": "2026-11-25",
+          "rs_ratio": 100.86,
+          "rs_momentum": 99.63
+        },
+        {
+          "week": "T-3",
+          "date": "2026-12-02",
+          "rs_ratio": 100.47,
+          "rs_momentum": 98.81
+        },
+        {
+          "week": "T-2",
+          "date": "2026-12-09",
+          "rs_ratio": 98.92,
+          "rs_momentum": 99.05
+        },
+        {
+          "week": "T-1",
+          "date": "2026-12-16",
+          "rs_ratio": 100.67,
+          "rs_momentum": 100.68
+        },
+        {
+          "week": "T-0",
+          "date": "2026-12-23",
+          "rs_ratio": 100.05,
+          "rs_momentum": 100.55
+        }
+      ],
+      "signal_evaluation": {
+        "symbol": "NIFTY REALTY",
+        "raw_quadrant": "LEADING",
+        "consecutive_sessions": 1,
+        "persistence_threshold": 2,
+        "persistence_met": false,
+        "heading": {
+          "angle": 192.0,
+          "is_positive": false,
+          "direction_label": "Rotational (192.0\u00b0)",
+          "confirmation_enabled": false,
+          "confirmed": true
+        },
+        "is_confirmed": false,
+        "confirmation_type": "UNCONFIRMED_EARLY",
+        "conviction_rating": "EARLY PROVISIONAL",
+        "quality_badge": "EARLY SIGNAL (1d - Pending Streak Confirmation)"
+      },
+      "key_drivers": [
+        "Multi-year residential sales supercycle",
+        "Inventory absorption at record highs",
+        "Commercial office leasing absorption"
+      ],
+      "institutional_flow": "High Beta Capital Allocation",
+      "top_performers": [
+        "ABREL",
+        "ANANTRAJ",
+        "PHOENIXLTD"
+      ],
+      "weak_performers": [
+        "SOBHA",
+        "BRIGADE"
+      ]
+    },
+    {
       "id": "FMCG",
       "symbol": "NIFTY FMCG",
       "name": "Nifty FMCG Index",
@@ -504,126 +624,6 @@
       "weak_performers": [
         "CUPID",
         "PATANJALI"
-      ]
-    },
-    {
-      "id": "REALTY",
-      "symbol": "NIFTY REALTY",
-      "name": "Nifty Realty Index",
-      "category": "Real Estate / High Beta",
-      "quadrant": "LEADING",
-      "current_rs_ratio": 100.05,
-      "current_rs_momentum": 100.55,
-      "change_rs_ratio_1w": -0.62,
-      "change_rs_momentum_1w": -0.13,
-      "rotation_heading": 192,
-      "rotation_velocity": "Moderate",
-      "weeks_in_quadrant": 1,
-      "consecutive_sessions_in_quadrant": 1,
-      "market_cap_weight_pct": 1.45,
-      "pe_ratio": 39.23,
-      "proximity_52w_high_pct": 94.8,
-      "advance_decline_ratio": "8:3",
-      "breadth": {
-        "pct_above_20dma": 23.1,
-        "pct_above_50dma": 61.5,
-        "pct_above_200dma": 61.5,
-        "participation_score": 47.9
-      },
-      "performance": {
-        "1D": 1.02,
-        "1W": -1.66,
-        "1M": -0.84,
-        "3M": 9.38,
-        "6M": 15.86,
-        "1Y": 6.76
-      },
-      "alpha": {
-        "1D": 0.65,
-        "1W": -1.15,
-        "1M": -1.39,
-        "3M": 4.93,
-        "6M": 12.09,
-        "1Y": 5.45
-      },
-      "composite_score": 50.3,
-      "scores": {
-        "composite_score": 50.3,
-        "rs_component_score": 50.5,
-        "momentum_component_score": 55.5,
-        "breadth_component_score": 47.9,
-        "performance_consistency_score": 45.0
-      },
-      "transition": {
-        "has_transitioned": false,
-        "previous_quadrant": "LEADING",
-        "transition_signal": "LEADING_CONTINUATION",
-        "transition_description": "Sustained trend continuation inside LEADING quadrant"
-      },
-      "historical_trail": [
-        {
-          "week": "T-4",
-          "date": "2026-11-25",
-          "rs_ratio": 100.86,
-          "rs_momentum": 99.63
-        },
-        {
-          "week": "T-3",
-          "date": "2026-12-02",
-          "rs_ratio": 100.47,
-          "rs_momentum": 98.81
-        },
-        {
-          "week": "T-2",
-          "date": "2026-12-09",
-          "rs_ratio": 98.92,
-          "rs_momentum": 99.05
-        },
-        {
-          "week": "T-1",
-          "date": "2026-12-16",
-          "rs_ratio": 100.67,
-          "rs_momentum": 100.68
-        },
-        {
-          "week": "T-0",
-          "date": "2026-12-23",
-          "rs_ratio": 100.05,
-          "rs_momentum": 100.55
-        }
-      ],
-      "signal_evaluation": {
-        "symbol": "NIFTY REALTY",
-        "raw_quadrant": "LEADING",
-        "consecutive_sessions": 1,
-        "persistence_threshold": 2,
-        "persistence_met": false,
-        "heading": {
-          "angle": 192.0,
-          "is_positive": false,
-          "direction_label": "Rotational (192.0\u00b0)",
-          "confirmation_enabled": false,
-          "confirmed": true
-        },
-        "is_confirmed": false,
-        "confirmation_type": "UNCONFIRMED_EARLY",
-        "conviction_rating": "EARLY PROVISIONAL",
-        "quality_badge": "EARLY SIGNAL (1d - Pending Streak Confirmation)"
-      },
-      "key_drivers": [
-        "Multi-year residential sales supercycle",
-        "Inventory absorption at record highs",
-        "Commercial office leasing absorption"
-      ],
-      "institutional_flow": "High Beta Capital Allocation",
-      "top_performers": [
-        "ABREL",
-        "ANANTRAJ",
-        "PHOENIXLTD"
-      ],
-      "weak_performers": [
-        "SOBHA",
-        "BRIGADE"
       ]
     },
     {
@@ -1950,8 +1950,8 @@
   "leadership": {
     "strongest": [
       "NIFTY AUTO",
-      "NIFTY FMCG",
-      "NIFTY REALTY"
+      "NIFTY REALTY",
+      "NIFTY FMCG"
     ],
     "emerging": [
       "NIFTY ENERGY",
