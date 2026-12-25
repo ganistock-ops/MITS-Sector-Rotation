@@ -23,7 +23,7 @@
       "6M": 2.33,
       "1Y": 0.72
     },
-    "calculated_at": "2026-12-24T19:27:23.983874"
+    "calculated_at": "2026-12-25T19:15:24.591429"
   },
   "sectors": [
     {
@@ -1363,12 +1363,12 @@
       "market_cap_weight_pct": 0.88,
       "pe_ratio": 38.47,
       "proximity_52w_high_pct": 93.0,
-      "advance_decline_ratio": "0:11",
+      "advance_decline_ratio": "1:12",
       "breadth": {
         "pct_above_20dma": 23.1,
         "pct_above_50dma": 69.2,
         "pct_above_200dma": 46.2,
-        "participation_score": 11.6
+        "participation_score": 15.4
       },
       "performance": {
         "1D": -1.94,
@@ -1386,12 +1386,12 @@
         "6M": 8.87,
         "1Y": 4.85
       },
-      "composite_score": 33.7,
+      "composite_score": 34.7,
       "scores": {
-        "composite_score": 33.7,
+        "composite_score": 34.7,
         "rs_component_score": 39.4,
         "momentum_component_score": 41.9,
-        "breadth_component_score": 11.6,
+        "breadth_component_score": 15.4,
         "performance_consistency_score": 43.6
       },
       "transition": {
@@ -1458,8 +1458,8 @@
       "institutional_flow": "High Beta Capital Allocation",
       "top_performers": [
         "EMBASSY",
-        "PHOENIXLTD",
-        "ABREL"
+        "BIRET",
+        "PHOENIXLTD"
       ],
       "weak_performers": [
         "SOBHA",
