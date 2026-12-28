@@ -2,7 +2,7 @@
   "metadata": {
     "system": "MITS 360\u00b0 Stock Leadership Engine",
     "phase": "PHASE 3 - QUANTITATIVE CALCULATIONS",
-    "total_stocks_tracked": 492,
+    "total_stocks_tracked": 493,
     "latest_trade_date": "2026-12-28",
     "last_updated": "2026-12-28T15:30:00+05:30",
     "data_source": "Official NSE UDiFF EOD Bhavcopy"
@@ -1968,6 +1968,24 @@
       "volume_trend": "Low Volume Consolidation",
       "leadership_status": "LAGGING",
       "proximity_52w_high": 88.8,
+      "above_20dma": false
+    },
+    {
+      "symbol": "ASIANPAINT",
+      "name": "Asian Paints Ltd.",
+      "industry": "Consumer Durables",
+      "sector_id": "CONSUMER_DURABLES",
+      "sector_name": "Nifty Consumer Durables",
+      "price": 2477.9,
+      "change_1d": 0.32,
+      "change_1w": -2.32,
+      "change_1m": -2.56,
+      "rs_score": 98.5,
+      "momentum_score": 95.5,
+      "volume_ratio_20d": 0.33,
+      "volume_trend": "Low Volume Consolidation",
+      "leadership_status": "LAGGING",
+      "proximity_52w_high": 93.3,
       "above_20dma": false
     },
     {

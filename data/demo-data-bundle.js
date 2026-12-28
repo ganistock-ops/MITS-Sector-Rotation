@@ -28,7 +28,7 @@ window.MITS_EOD_DATA = {
       "6M": 2.7,
       "1Y": 1.05
     },
-    "calculated_at": "2026-12-28T12:24:43.586530"
+    "calculated_at": "2026-12-28T23:16:08.103259"
   },
   "sectors": [
     {
@@ -1368,12 +1368,12 @@ window.MITS_EOD_DATA = {
       "market_cap_weight_pct": 2.34,
       "pe_ratio": 57.21,
       "proximity_52w_high_pct": 95.4,
-      "advance_decline_ratio": "20:16",
+      "advance_decline_ratio": "21:16",
       "breadth": {
-        "pct_above_20dma": 27.0,
-        "pct_above_50dma": 48.6,
-        "pct_above_200dma": 45.9,
-        "participation_score": 41.3
+        "pct_above_20dma": 26.3,
+        "pct_above_50dma": 47.4,
+        "pct_above_200dma": 44.7,
+        "participation_score": 41.5
       },
       "performance": {
         "1D": 0.25,
@@ -1396,7 +1396,7 @@ window.MITS_EOD_DATA = {
         "composite_score": 39.5,
         "rs_component_score": 35.0,
         "momentum_component_score": 38.7,
-        "breadth_component_score": 41.3,
+        "breadth_component_score": 41.5,
         "performance_consistency_score": 48.0
       },
       "transition": {
@@ -1981,7 +1981,7 @@ window.MITS_EOD_DATA = {
   "metadata": {
     "system": "MITS 360\u00b0 Stock Leadership Engine",
     "phase": "PHASE 3 - QUANTITATIVE CALCULATIONS",
-    "total_stocks_tracked": 492,
+    "total_stocks_tracked": 493,
     "latest_trade_date": "2026-12-28",
     "last_updated": "2026-12-28T15:30:00+05:30",
     "data_source": "Official NSE UDiFF EOD Bhavcopy"
@@ -3947,6 +3947,24 @@ window.MITS_EOD_DATA = {
       "volume_trend": "Low Volume Consolidation",
       "leadership_status": "LAGGING",
       "proximity_52w_high": 88.8,
+      "above_20dma": false
+    },
+    {
+      "symbol": "ASIANPAINT",
+      "name": "Asian Paints Ltd.",
+      "industry": "Consumer Durables",
+      "sector_id": "CONSUMER_DURABLES",
+      "sector_name": "Nifty Consumer Durables",
+      "price": 2477.9,
+      "change_1d": 0.32,
+      "change_1w": -2.32,
+      "change_1m": -2.56,
+      "rs_score": 98.5,
+      "momentum_score": 95.5,
+      "volume_ratio_20d": 0.33,
+      "volume_trend": "Low Volume Consolidation",
+      "leadership_status": "LAGGING",
+      "proximity_52w_high": 93.3,
       "above_20dma": false
     },
     {
@@ -11123,12 +11141,12 @@ window.MITS_EOD_DATA = {
     "system": "MITS 360\u00b0 Sector Forward Outlook Engine",
     "version": "1.0.0",
     "product": "Sector Forward Outlook Intelligence",
-    "generated_at": "2026-12-28T12:24:43.582531",
+    "generated_at": "2026-12-28T23:16:08.098573",
     "latest_trade_date": "2026-12-28",
     "benchmark": "NIFTY 500",
     "total_sectors_evaluated": 16,
     "historical_sessions_analyzed": 260,
-    "execution_time_seconds": 1.37,
+    "execution_time_seconds": 2.03,
     "data_status": "AUTHENTIC_QUANTITATIVE_OUTLOOK",
     "disclaimer": "Forward outlooks represent historical-data-based probabilistic estimates, not guaranteed future performance forecasts."
   },
@@ -11522,7 +11540,7 @@ window.MITS_EOD_DATA = {
           "rationale": {
             "rs_driver": "Mild relative discount (RS-Ratio 98.5 < 100), consolidating near benchmark equilibrium.",
             "momentum_driver": "Rotation vector points South-West (Exhaustion / Lagging) at 225.9\u00b0 with velocity of 1.83. RS-Momentum stands at 98.9.",
-            "breadth_driver": "Narrow constituent breadth; only 27.0% above 20 DMA, reflecting distribution (A/D: 20:16).",
+            "breadth_driver": "Narrow constituent breadth; only 26.3% above 20 DMA, reflecting distribution (A/D: 21:16).",
             "horizon_synthesis": "Nifty Consumer Durables exhibits balanced consolidation. Forward relative performance expected to track close to NIFTY 500."
           },
           "rank": 11
@@ -11944,7 +11962,7 @@ window.MITS_EOD_DATA = {
           "rationale": {
             "rs_driver": "Mild relative discount (RS-Ratio 98.5 < 100), consolidating near benchmark equilibrium.",
             "momentum_driver": "Rotation vector points South-West (Exhaustion / Lagging) at 225.9\u00b0 with velocity of 1.83. RS-Momentum stands at 98.9.",
-            "breadth_driver": "Narrow constituent breadth; only 27.0% above 20 DMA, reflecting distribution (A/D: 20:16).",
+            "breadth_driver": "Narrow constituent breadth; only 26.3% above 20 DMA, reflecting distribution (A/D: 21:16).",
             "horizon_synthesis": "Nifty Consumer Durables shows constructive momentum improvement. Favorable risk/reward for Medium-Term (1 Month) rotation continuation."
           },
           "rank": 7
@@ -12548,7 +12566,7 @@ window.MITS_EOD_DATA = {
           "rationale": {
             "rs_driver": "Mild relative discount (RS-Ratio 98.5 < 100), consolidating near benchmark equilibrium.",
             "momentum_driver": "Rotation vector points South-West (Exhaustion / Lagging) at 225.9\u00b0 with velocity of 1.83. RS-Momentum stands at 98.9.",
-            "breadth_driver": "Narrow constituent breadth; only 27.0% above 20 DMA, reflecting distribution (A/D: 20:16).",
+            "breadth_driver": "Narrow constituent breadth; only 26.3% above 20 DMA, reflecting distribution (A/D: 21:16).",
             "horizon_synthesis": "Nifty Consumer Durables shows constructive momentum improvement. Favorable risk/reward for Long-Term (3 Months) rotation continuation."
           },
           "rank": 10
