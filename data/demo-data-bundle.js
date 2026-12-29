@@ -28,7 +28,7 @@ window.MITS_EOD_DATA = {
       "6M": 2.86,
       "1Y": -0.09
     },
-    "calculated_at": "2026-12-29T12:11:10.724016"
+    "calculated_at": "2026-12-29T20:40:56.263438"
   },
   "sectors": [
     {
@@ -11110,7 +11110,7 @@ window.MITS_EOD_DATA = {
     "system": "MITS 360\u00b0 Sector Forward Outlook Engine",
     "version": "1.0.0",
     "product": "Sector Forward Outlook Intelligence",
-    "generated_at": "2026-12-29T12:11:10.719520",
+    "generated_at": "2026-12-29T20:40:56.241598",
     "latest_trade_date": "2026-12-29",
     "benchmark": "NIFTY 500",
     "total_sectors_evaluated": 16,
